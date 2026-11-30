@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" font-family="sans-serif" font-size="14">
+  <title>Skizze: Regal-Baustein bei 360 px (Seite a-Deklination, Wort puella)</title>
+  <rect x="0" y="0" width="360" height="520" fill="#fff"/>
+  <text x="12" y="24" font-weight="bold">Drehregler</text>
+  <!-- dials as select-like buttons -->
+  <g>
+    <rect x="12" y="34" width="104" height="44" rx="6" fill="#eef" stroke="#447"/>
+    <text x="20" y="52" font-size="11">Fall (Kasus)</text><text x="20" y="70">◀ Akk. ▶</text>
+    <rect x="128" y="34" width="104" height="44" rx="6" fill="#eef" stroke="#447"/>
+    <text x="136" y="52" font-size="11">Zahl (Numerus)</text><text x="136" y="70">◀ Sg. ▶</text>
+    <rect x="244" y="34" width="104" height="44" rx="6" fill="#eee" stroke="#999" stroke-dasharray="4 3"/>
+    <text x="252" y="52" font-size="11">Geschl. (Genus)</text><text x="252" y="70">f. 🔒</text>
+  </g>
+  <text x="12" y="98" font-size="11">Genus gesperrt: steht im Wörterbuch fest (puella, puellae f.)</text>
+  <!-- form built from blocks -->
+  <text x="12" y="128" font-weight="bold">Die Form</text>
+  <rect x="12" y="138" width="110" height="44" fill="#d9c7a3" stroke="#6b5435"/>
+  <text x="38" y="166" font-size="20">puell</text>
+  <rect x="124" y="138" width="60" height="44" fill="#9fd3c7" stroke="#2d6b5e" stroke-dasharray="6 3"/>
+  <text x="138" y="166" font-size="20">am</text>
+  <text x="196" y="156" font-size="11">Stamm = fester Baustein (voll)</text>
+  <text x="196" y="172" font-size="11">Endung = austauschbar (gestrichelt)</text>
+  <text x="12" y="204" font-size="12">puellam: Akkusativ Singular, feminin – Wen?</text>
+  <!-- shelf -->
+  <text x="12" y="236" font-weight="bold">Das Regal (Singular)</text>
+  <rect x="12" y="244" width="336" height="250" fill="none" stroke="#6b5435" stroke-width="3"/>
+  <line x1="110" y1="244" x2="110" y2="494" stroke="#6b5435" stroke-width="2"/>
+  <line x1="190" y1="244" x2="190" y2="494" stroke="#6b5435" stroke-width="2"/>
+  <line x1="270" y1="244" x2="270" y2="494" stroke="#6b5435" stroke-width="2"/>
+  <text x="120" y="262" font-weight="bold">a-Fach</text>
+  <text x="200" y="262" fill="#999">o-Fach</text>
+  <text x="280" y="262" fill="#999">3. Fach</text>
+  <g font-size="13">
+    <text x="18" y="288">Nom.</text><text x="130" y="288">-a</text>
+    <text x="18" y="322">Gen.</text><text x="130" y="322">-ae</text>
+    <text x="18" y="356">Dat.</text><text x="130" y="356">-ae</text>
+    <rect x="12" y="364" width="336" height="30" fill="#9fd3c7" opacity="0.4"/>
+    <text x="18" y="384" font-weight="bold">Akk. ◀</text><text x="130" y="384" font-weight="bold">-am</text>
+    <text x="18" y="418">Abl.</text><text x="130" y="418">-ā</text>
+    <text x="18" y="452">Vok.</text><text x="130" y="452">-a</text>
+  </g>
+  <text x="196" y="380" font-size="11" fill="#999">(noch leer:</text>
+  <text x="196" y="396" font-size="11" fill="#999">füllt sich auf</text>
+  <text x="196" y="412" font-size="11" fill="#999">späteren Seiten)</text>
+  <text x="12" y="512" font-size="11">Zeile = Fall, Fach = Deklination; der Numerus-Regler schaltet auf Plural.</text>
+</svg>

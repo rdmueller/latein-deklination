@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks. Never change a key or a value by hand.
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
-archetype: null
+archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
 phase: explore
 # prePushFailures: failed pre-push runs, written by the hook.
@@ -25,15 +25,61 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners do, what they learn. -->
+Lernende der Klassen 6 bis 8 (Latein als 2. Fremdsprache, 1. und 2. Lernjahr) zerlegen lateinische Nomen in Stamm und Endung, lesen an der Endung Fall (Kasus), Zahl (Numerus) und Geschlecht (Genus) ab und bilden und bestimmen Nomen der a-, o- und 3. Deklination sowie Adjektive der a-/o-Deklination. Bild dafür ist ein Regal mit Deklinationsfächern, das von Kapitel zu Kapitel wächst.
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
+- Archetyp explainer: Lernende brauchen erst Erklärung und Bild (Regal, Stamm + Endung), dann Übungen; der Creator gibt explainer vor. quiz fällt weg, weil jede Seite erst erklären muss; interactive fällt weg, weil kein Spiel und kein Drill gefragt ist.
+- Strang-App `latein/formenlehre`, erste Version nur Kapitel 1 (Stufe 5-6), spätere Kapitel als `increment/<stufe>` (creator).
+- Ein Vue-Baustein „Regal“ mit drei Drehreglern (Kasus, Numerus, Genus): Kein eingebauter Block lässt Lernende eine Form einstellen und dabei sehen, dass der Stamm bleibt und nur die Endung wechselt. Er zeigt und prüft nichts; die Übungen sind eingebaute Blöcke. Die Endungstabellen stehen einmal im Logikmodul; spätere Kapitel fügen dort neue Fächer an (guess).
+- Genus-Regler: bei Nomen gesperrt, er zeigt das Genus aus dem Wörterbuch („steht fest, nicht raten“); erst bei den Adjektiven drehbar (guess).
+- Sprache: nur Deutsch (guess, wie latein-wortbaum).
+- Geschichte: keine Figuren; ein Rundgang durch ein ausgedachtes Römermuseum, jede Seite beginnt an einem Ausstellungsstück mit lateinischem Schild (guess).
+- Kasusreihenfolge Nom., Gen., Dat., Akk., Abl., Vok.; Deklinationstabellen bei 360 px als zwei Tabellen (Singular, Plural) (creator).
+- Schreibaufgaben verlangen keine Makrons (`form: { accents: ok }`), der Aufgabentext sagt das (creator).
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+### Strang und Kompetenzen
+
+- Strang `latein/formenlehre` (map/latein.yaml, `explainerFocus: competency`, hier als Strang-App). Alle fünf Kompetenzen von Kapitel 1 sind Lücken (`practisedBy` leer).
+- Kapitel 1 `stamm-und-endung` (5-6), Reihenfolge nach `place.step`:
+  0. Wiederholung „Das brauchst du hier“ – `recap: [latein/wortarten]` (Schritt 1; geübt in latein-wortbaum, https://rdmueller.github.io/latein-wortbaum/). Laut Karte die einzige Voraussetzung von außen: `kasus-numerus-genus` braucht `wortarten`, alle anderen brauchen nur Kompetenzen dieses Kapitels.
+  1. `kasus-numerus-genus` (Schritt 2, öffnet 89)
+  2. `a-deklination` (Schritt 3, öffnet 50)
+  3. `o-deklination` (Schritt 3, öffnet 50)
+  4. `dritte-deklination` (Schritt 3, öffnet 14)
+  5. `adjektive-a-o-deklination` (Schritt 4, öffnet 46; braucht a- und o-Deklination; nach der 3. Deklination, damit `rēx bonus` die KNG-Kongruenz ohne gleiche Endung zeigt)
+- Später (nicht in Version 1): Kap. 2 `u-deklination`, `e-deklination`, `dritte-deklination-i-staemme`, `zahlwoerter`; Kap. 3 `adjektive-dritte-deklination`, `adverbien-bilden`; Kap. 4 `komparation-adjektive`, `komparation-adverbien`.
+
+### Wie Lernende hinkommen und welche Fehlvorstellung das Feedback fängt
+
+- `kasus-numerus-genus`: Sie fragen im deutschen Satz nach dem Fall (Wer? Wessen? Wem? Wen?) und sehen, dass Latein keinen Artikel hat: die Endung übernimmt seine Arbeit. Ablativ (Womit? Wodurch? Wann? Wo?) und Vokativ (Anrede) sind neu. Fehlvorstellung: „Das Genus erkennt man am Ding“ (das Wort hat ein Genus, nicht die Sache: templum n., deutsch der Tempel) und „ein Wort hat genau einen Fall“.
+- `a-deklination`: Sie drehen am Regal puella durch alle Fälle und leiten die Endungen ab: Stamm puell- bleibt, Endung wechselt. Fehlvorstellungen: -ae ist nur Plural (auch Gen./Dat. Sg.); -a und -ā sind gleich (Nom. vs. Abl. Sg.); alle Wörter auf -a sind f. (agricola, nauta m.).
+- `o-deklination`: Drei Wortgruppen (-us, -er, -um), ein Fach mit gleichen Endungen ab Gen. Sg. Vokativ domine, fīlī. Neutrumregel (Nom. = Akk., Pl. -a). Fehlvorstellungen: -um ist immer Neutrum (auch Akk. Sg. m.); -a ist immer a-Deklination (auch Nom./Akk. Pl. n.); -us ist immer m. (Bäume f.: fāgus); puer und ager verlieren beide das e (puer behält es, ager nicht: der Genitiv zeigt es).
+- `dritte-deklination`: Der Nominativ verrät den Stamm nicht; erst der Genitiv zeigt ihn (rēx, rēgis → rēg-). Darum Nom. + Gen. + Genus zusammen lernen. Fehlvorstellungen: Genus aus der Endung raten (corpus n., nicht m.); -ēs nur Nominativ (auch Akk. und Vok. Pl.); -ibus nur Dativ.
+- `adjektive-a-o-deklination`: Das Adjektiv richtet sich in Kasus, Numerus und Genus (KNG) nach dem Nomen; am Regal dreht der Genus-Regler jetzt mit. Fehlvorstellung: „gleiche Endung = passt zusammen“ (agricola bonus, rēx bonus passen; puella bonus nicht).
+- Alle Seiten: „Bestimmen heißt alle Möglichkeiten nennen“: Mehrfachauswahl bei -ae, -ī, -īs, -um, -ō, -ēs, -ibus.
+
+### Üben (Muster)
+
+- Kinds of exercise wechseln von Seite zu Seite: Zuordnen (`matching`), Reihenfolge (`ordering`), Mehrfachauswahl für mehrdeutige Endungen, Formentabelle mit Lücken (`language-task` mode `table`), Form bilden aus Hinweis (mode `write` mit `cue`), Form wählen in einer Lücke (mode `choice`), wahr/falsch mit `hint` für Genusregeln.
+- Kein Hören und Sprechen: Für Latein gibt es keine Stimmen; Aussprache steht als Text („c wie k, ae wie ai, v wie w“) vor dem Wortblock.
+
+### Umfang
+
+- Drin (Version 1): sechs Kasus einschließlich Vokativ, a-, o- (-us, -er, -um, Vokativ -e und -ī) und konsonantische 3. Deklination (m., f., n.), Adjektive auf -us, -a, -um und -er, -(e)ra, -(e)rum.
+- Draußen: i-Stämme und Mischstämme (Kap. 2; darum nur Wörter mit Gen. Pl. -um, z. B. kein mare, urbs), u-/e-Deklination, Zahlwörter, Adverbien, Steigerung (spätere Kapitel); Pronomen (#530), Partizipien (#534), Kasusfunktionen im Satz (#533), römische Zahlzeichen (#540). Lokativ und Sonderformen (deus, -ābus, aquāī) bleiben weg.
+- Wortschatz: ca. 45 Wörter, alle mit Makrons nach Wiktionary, jedes mit Bedeutung in einem Wortblock vor den Übungen.
+- Sprache: Deutsch (Erklärungen), lateinische Beispiele.
+
+### Quellen
+
+- Lernlandkarte: map/latein.yaml in lernapps/apps (geklont) und https://lernapps.net/apps/map/latein.json (place, opens, practisedBy).
+- Wiktionary (en), Kopfzeilen `la-noun`/`la-adj`, geöffnet am 2026-11-30: puer, fēmina, templum, puella, via, īnsula, silva, agricola (M), nauta (m, f), aqua, dominus, ager/agr-, dōnum, servus, amīcus, fīlius (Vok. fīlī), liber/libr- und līber, fāgus (f), oppidum, bellum, rēx/rēg-, mīles/mīlit-, lēx/lēg- (f), vōx (f), pater (m), māter (f), corpus, nōmen, homō/homin- (m), labor, mercātor, magister/magistr-, bonus, magnus, parvus, laetus, longus, pulcher/pulchr-, miser, amīca.
+- Wikipedia (de) „Lateinische Grammatik“, Abschnitte Genus, Vokativ, Erste Deklination (nur Fakten, keine Sätze; CC BY-SA). Der Artikel „Lateinische Deklination“ antwortete mit einem Fehler: nicht geprüft.
+- latein-wortbaum (live), Startseite: Begriffe Wortart und Lernangabe für die Wiederholungsseite.
+- Kein Lehrplan nötig (Strang-App, Reihenfolge aus der Karte).
 
 ## Explore
 
@@ -44,33 +90,35 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
       their own address, free and public, and once listed as a copy on lernapps.net. Say that the technical part
       (GitHub) comes at the end and that you do it.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
       the content themselves (material, a word list, the pages): note under "Notes" which competencies of the map it
       covers. Else write the skill's assignment, with its story; the creator's yes answers the topics Content and
       Amount. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
+- [x] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
       creator in plain words what the chosen one can and cannot do. Write the archetype and its reason under "Key
       decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-<!-- archetype: explore -->
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+      archetype" under the topic "Look and feel" of "Answers".
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-<!-- archetype: explore-structure -->
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+      skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -78,19 +126,16 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Answers
 
-<!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
-
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+- Goal: „Ich weiß, dass ein lateinisches Nomen aus Stamm und Endung besteht und die Endung Kasus, Numerus und Genus zeigt, und kann Nomen und Adjektive aller Deklinationen bestimmen.“ (creator, Leitidee aus #529)
+- Learners: „Stufen 5-6, 7-8, 9-10 … Latein ist die 2. Fremdsprache am Gymnasium; eine Stufe ist ein Drittel des Lehrgangs (5-6 = 1. und 2. Lernjahr). Latein ist Reflexionssprache: keine Kommunikationssituationen.“ (creator)
+- Model and focus: „Ein Regal mit Deklinationsfächern, in jedem Fach Zeilen für die Kasus. Der Stamm ist ein fester Baustein, die Endung ein austauschbarer Baustein. Drei Drehregler (Kasus, Numerus, Genus) stellen die Form ein. Das Regal wächst von Kapitel zu Kapitel um neue Fächer.“ (creator) Vorbild im Katalog: latein-wortbaum (guess).
+- Hurdles: „Vokativ korrekt (domine, fīlī; sonst = Nominativ) … Genusregeln mit Ausnahmen ehrlich (agricola, nauta m.; Bäume f.). 3. Deklination: Nominativ + Genitiv zusammen lernen (rēx, rēgis), Genus nicht aus der Endung raten. Neutrumregel (Nom. = Akk., Pl. auf -a). KNG-Kongruenz bei Adjektiven (agricola bonus). Zweideutige Endungen (-ae, -ī, -īs, -um) gezielt üben: Formen bestimmen heißt alle Möglichkeiten nennen.“ (creator)
+- Content: „Was du aus Issue, Karte und diesen Regeln ableiten kannst, entscheidest du selbst“ (creator); der Assistent schreibt die Inhalte aus Karte und Quellen, jedes Lemma mit Längen nach Wiktionary.
+- Amount: „Erste Version = nur Kapitel 1 (5-6). Lege das Regal so an, dass spätere Kapitel daran anbauen können.“ (creator)
+- Languages: nur Deutsch (guess; im Checkpoint gefragt).
+- Look and feel: fixed by the archetype.
+- Terms: Regal, Fach (Deklinationsfach), Stamm, Endung, Baustein, Drehregler; Fall (Kasus), Zahl (Numerus), Geschlecht (Genus) (creator: „deutsch mit lateinischem Namen in Klammern“).
+- Finding the app: Latein Deklination, Kasus bestimmen, a-Deklination, o-Deklination, 3. Deklination, Adjektive KNG, Latein 1. Lernjahr (guess; im Checkpoint gefragt).
 
 ## Plan
 
@@ -101,10 +146,11 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-<archetype>-design` says, and write the result under
+- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
 - [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-<!-- archetype: plan -->
+- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+      opening task, the change of activity, the reward, the story.
 - [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
@@ -117,9 +163,35 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- archetype: content-method -->
+**Aufbau.** Ein Kapitel `stamm-und-endung`, sechs Seiten (Wiederholung + 5 Kompetenzen, je eine Seite, Reihenfolge wie unter Notes). Abschnitts-IDs auf jeder Seite gleich: `einstieg`, `erklaerung`, `merke` (wo nötig), `woerter`, `uebung`, `rueckblick`. Titel sagen, was der Abschnitt auf der Seite tut.
+
+**Der Regal-Baustein (Vue `Regal`, kein Übungsbaustein).** Er zeigt oben drei Drehregler (Fall (Kasus), Zahl (Numerus), Geschlecht (Genus)) als Knopfpaare ◀ ▶ mit Beschriftung, darunter die Form aus zwei Bausteinen (Stamm voll umrandet, Endung gestrichelt, dazu die Bestimmung als Satz), darunter das Regal: eine Spalte pro Fach, eine Zeile pro Fall in Schulbuchreihenfolge, die Zeile des gewählten Falls markiert (Farbe + Pfeil). Lernhandlung: Sie drehen am Kasus-Regler und sehen, dass der Stamm stehen bleibt und nur die Endung wechselt; am Numerus-Regler schalten sie das Regal auf Plural; der Genus-Regler ist bei Nomen gesperrt und zeigt das Genus aus dem Wörterbuch, auf der Adjektivseite dreht er mit und wechselt das Fach (bonus o-Fach, bona a-Fach, bonum o-Fach Neutrum). Startzustand: Nominativ Singular. Leere Fächer stehen grau mit „kommt später“: so wächst das Regal von Seite zu Seite und später von Kapitel zu Kapitel. Die Endungen stehen einmal in `src/data/faecher.yaml` (ein Datensatz pro Fach und Genus, mit Endungen Sg./Pl.); spätere Kapitel fügen dort Fächer an (u, e, i-Stämme, 3. Dekl. Adjektive). `nojs`: die beiden Tabellen Singular/Plural der Seite als Text. Er prüft nichts; jede Seite hat zusätzlich eingebaute Übungen. Warum kein Block: Kein Block lässt Lernende eine Form einstellen und dabei den festen Stamm und die wechselnde Endung sehen.
+
+**Bilder.** Seite 1 (`kasus-numerus-genus`) zeigt den Baustein mit leeren Fächern und den Fragen der Fälle (Wer? Wessen? Wem? Wen? Womit/Wodurch? Anrede). Jede weitere Seite öffnet ein Fach. Keine weiteren Bilder nötig; eine SVG-Übersicht „Dein Regal nach Kapitel 1“ im Rückblick der letzten Seite (selbst gezeichnet, Schrift ≥ 24 bei 640 px, unten rechts frei).
+
+**Muster (aus lernapps-exercise-patterns, Fremdsprachen).**
+- Formentabelle: `language-task` mode `table`, `form: { accents: ok }`, Singular und Plural getrennt; Beispiel: silva, Akk. Pl. `[silvās]`.
+- Form bilden: mode `write` mit `cue` („īnsula · Akk. Pl.“ → īnsulās), `mistakes` für Endung aus dem falschen Fach (īnsulōs), Nominativ statt Akkusativ.
+- Form wählen: mode `choice` in einer Lücke („nauta [laetus]“, distractors laeta, laetum).
+- Alle Möglichkeiten: `multiple-choice` („Bestimme viae: kreuze alle Möglichkeiten an“); jede Option mit `info` und Regel.
+- Zuordnen: `matching` (Form ↔ Bestimmung, Nom. ↔ Gen. in der 3. Dekl., Fall ↔ Frage); rechte Seite ≤ 35 Zeichen.
+- Reihenfolge: `ordering` (die sechs Fälle).
+- Wahr/falsch mit `hint` für Genusregeln (agricola, fāgus, corpus).
+- Keine `open-task` (dann kein `scope` nötig), kein `generated` (Formen sind keine Zahlen; Mehrdeutigkeit lässt sich mit `choice` nicht abbilden).
+
+**Pro Seite (Einstieg · Wechsel · Belohnung · Geschichte; Übungen leicht → schwer).**
+0. `das-brauchst-du` (recap latein/wortarten): Text „Kannst du das schon? Ich kann die Wortarten … unterscheiden“, Lernangaben eines Nomens (Wort, Genitiv, Genus) und eines Adjektivs (drei Endungen); 1 Übung (single-choice: Welche Lernangabe gehört zu einem Nomen?). Geschichte: Eingang des Römermuseums.
+1. `kasus-numerus-genus`: Einstieg deutscher Satz zu einem Ausstellungsstück, „Wem?“ fragen → Fall. Erklärung Fall/Zahl/Geschlecht, sechs Fälle mit Fragen, Latein ohne Artikel, Stamm + Endung am Baustein (leere Fächer). Wörter: puer, fēmina, templum (+ Aussprache). Übungen: matching Fall ↔ Frage; ordering sechs Fälle; single-choice Fall im deutschen Satz; true-false „Das Geschlecht steckt in der Sache“ (templum n., der Tempel); multiple-choice Stamm|Endung trennen. Belohnung: „Du kennst die sechs Zeilen jedes Fachs.“ Weiter: das a-Fach.
+2. `a-deklination`: Einstieg Mosaik-Schild „puellae“, wie viele? (nicht sicher). Erklärung puella am Baustein, Tabellen Sg./Pl.; Merke: -ae vierfach, -a/-ā, agricola/nauta m. Wörter: via, īnsula, silva, aqua, agricola, nauta. Übungen: matching Form ↔ Bestimmung; table silva; multiple-choice viae/aquīs alle Möglichkeiten; write cue īnsula/nauta; true-false agricola f.? Belohnung: a-Fach voll. Weiter: o-Fach.
+3. `o-deklination`: Einstieg Schild „dōna“ an einer Vitrine mit Geschenken: a-Deklination? (nein, Neutrum Pl.). Erklärung dominus, ager, dōnum am Baustein; Vokativ domine, fīlius → fīlī; Neutrumregel; puer behält e, ager nicht (Genitiv zeigt es). Wörter: servus, amīcus, magister, puer, oppidum, bellum, templum, fāgus. Übungen: choice Lücken; table oppidum; multiple-choice -ī/-um alle Möglichkeiten; write cue (magister Gen. Sg. → magistrī, amīcus Vok. → amīce); true-false fāgus (Bäume f.). Belohnung: zwei Fächer voll. Weiter: 3. Fach.
+4. `dritte-deklination`: Einstieg Statue mit Schild „rēx“ und Inschrift „rēgis“: Ist das dasselbe Wort? Erklärung: Stamm aus dem Genitiv, rēx/rēgis, nōmen/nōminis (Neutrumregel wieder), Endungen; Merke: Nom.+Gen.+Genus lernen, Genus nicht raten. Wörter: mīles, lēx, vōx, pater, māter, corpus, homō, mercātor. Übungen: matching Nom. ↔ Gen.; write Stamm aus dem Genitiv; table pater; multiple-choice -ēs/-ibus; true-false corpus m.?; write cue vōx Abl. Sg. Belohnung: drei Fächer. Weiter: Adjektive.
+5. `adjektive-a-o-deklination`: Einstieg Schild „agricola bonus“ – passt bonus zu agricola? Erklärung bonus/bona/bonum, Genus-Regler dreht jetzt mit; KNG; rēx bonus; pulcher, pulchra, pulchrum (e fällt weg) vs. miser, misera, miserum. Wörter: magnus, parvus, laetus, longus, pulcher, miser (+ Nomen der Seiten 2–4). Übungen: choice Lücken nach KNG; matching Nomen ↔ Adjektiv; multiple-choice welche Paare passen; write cue „silva · magnus · Abl. Pl.“ → silvīs magnīs; true-false gleiche Endung. Rückblick des Kapitels: Bild „Dein Regal nach Kapitel 1“, was noch fehlt (Ausblick Kap. 2).
+
+**Wortschatz.** Erklärwörter je Seite ≠ Übungswörter derselben Seite; jedes Wort vorher im Wortblock mit Bedeutung, Genitiv und Genus (`forms`, `gender`). Aussprachehinweise als Text vor dem Block. Bedeutungen: eine pro Wort, in der ganzen App gleich.
+
+**Später ein Kapitel anfügen.** Neuer Ordner `src/<kapitel>/`, neue Datensätze in `src/data/faecher.yaml` (ein Fach je Deklination und Genus), auf den neuen Seiten der Baustein mit den zusätzlichen Fach-IDs. Seiten bleiben eine Kompetenz je Seite; Recap nur für Voraussetzungen außerhalb der App.
+
+**Was die App nicht kann.** Kein Hören/Sprechen (keine Stimme für Latein); Schreibaufgaben prüfen nur Listen richtiger Antworten; der Regal-Baustein prüft nichts.
 
 ## Code
 
@@ -134,11 +206,16 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 ### Tasks
 
 - [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
-      `npx --no -- lernapps create --archetype <archetype>`.
+      `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-<archetype>`.
-<!-- archetype: code-start -->
+- [ ] Load skill `lernapps-explainer`.
+- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+      `.agents/skills/lernapps-explainer/references/blocks.md` and
+      `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
+      `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
+- [ ] Decide whether the app needs `scope`, as "`scope`" in
+      `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 <!-- tasks: pattern: the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
@@ -161,7 +238,8 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 
 ### Tasks
 
-<!-- archetype: commit-start -->
+- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+      decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
