@@ -261,14 +261,15 @@ Lernende der Klassen 6 bis 8 (Latein als 2. Fremdsprache, 1. und 2. Lernjahr) ze
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: Der Merge liegt jetzt beim Menschen (Squash).
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
+- [x] Fill the retrospective.
 - [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
@@ -310,12 +311,19 @@ fitness: { account: false, install: false, storage: device, thirdParty: none, ch
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; Recherche + Plan bestätigt, Musterseite bestätigt, veröffentlicht (PR #1 vom Menschen gemergt als Merge-Commit 97e2ea1, Pages-Lauf grün, https://rdmueller.github.io/latein-deklination/ antwortet). Listing-PR nicht durch mich (lernapps/apps gesperrt, macht der Creator).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+2: (1) Freigabe der Musterseite mit Hinweisen für o-Fach, 3. Dekl., Adjektive; (2) Bestätigung des Checkpoints Veröffentlichen, Merge durch den Menschen. Dazu eine Vorwarnung zum plan-file-Check (trat nicht auf).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Geschichte als Museumsrundgang ohne Figuren (bestätigt).
+- Regal als einziger Vue-Baustein, Genus-Regler bei Nomen gesperrt (bestätigt).
+- Kein `scope` (keine open-task).
+- Selbsteinschätzung: je Seite eine „alle Möglichkeiten“-Aufgabe und eine Schreibaufgabe.
+- Merke-Beispiele neu gewählt und in Wiktionary geprüft: poēta, mūrus, niger, tener; Recap-Wörter rosa, altus, laudāre, lūna, clārus.
+- Pages-Einstellung nicht über die API prüfbar (Proxy), nur über die Vorschau.
+- Veröffentlicht als Merge-Commit statt Squash (Entscheidung des Menschen beim Merge).
+- Plan-Abschluss auf main: Push auf main ist mir untersagt; der Plan liegt auf work, Weg nach main klärt der Creator.
