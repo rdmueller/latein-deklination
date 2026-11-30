@@ -144,7 +144,9 @@ Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü)
 3. Neue Fächer als Datensätze in `src/data/faecher.yaml` (id, Titel, Genus, Endungen Sg./Pl. in Kasusreihenfolge).
 4. Jede Seite nach „Content structure“, Regal mit den neuen Fach-ids in `zeigen`; neue Wörter erst in Wiktionary
    prüfen und in die Wortliste oben eintragen.
-5. Übungen nach „Exercise patterns“, Arten anders mischen als auf der Vorseite.
+5. Übungen nach „Exercise patterns“, Arten anders mischen als auf der Vorseite. 1 bis 3 ihrer Übungen in
+   `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (Kapitel 1: je Seite eine
+   „alle Möglichkeiten“-Aufgabe und eine Schreibaufgabe).
 6. `npx --no -- lernapps check`, 360-px-Durchsicht, Lernenden- und Fachprüfung, Commit auf `increment/<stufe>`.
 
 ## Rules learned from mistakes

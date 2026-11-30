@@ -3,3 +3,19 @@ title: Stamm und Endung
 summary: Die sechs Fälle, die a-, o- und 3. Deklination und die Adjektive auf -us, -a, -um.
 pages:
   [das-brauchst-du, kasus-numerus-genus, a-deklination, o-deklination, dritte-deklination, adjektive-a-o-deklination]
+selfAssessment:
+  pages:
+    - exercises:
+        - /stamm-und-endung/kasus-numerus-genus/#knf-fragen
+        - /stamm-und-endung/kasus-numerus-genus/#knf-reihenfolge
+        - /stamm-und-endung/a-deklination/#a-dekl-alle
+    - exercises:
+        - /stamm-und-endung/a-deklination/#a-dekl-bilden
+        - /stamm-und-endung/o-deklination/#o-dekl-alle
+        - /stamm-und-endung/o-deklination/#o-dekl-bilden
+    - exercises:
+        - /stamm-und-endung/dritte-deklination/#dritte-alle
+        - /stamm-und-endung/dritte-deklination/#dritte-bilden
+    - exercises:
+        - /stamm-und-endung/adjektive-a-o-deklination/#adj-zuordnen
+        - /stamm-und-endung/adjektive-a-o-deklination/#adj-bilden
