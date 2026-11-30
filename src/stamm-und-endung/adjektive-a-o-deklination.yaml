@@ -115,19 +115,18 @@ blocks:
         blocks:
           - type: text
             text: >-
-              **KNG heißt nicht: gleiche Endung.** Das Adjektiv nimmt die Endungen seines eigenen Fachs. Darum steht
-              neben einem Nomen aus dem 3. Fach ein Adjektiv mit Endungen aus dem a- oder o-Fach.
+              **KNG heißt nicht: gleiche Endung.** Das Adjektiv nimmt die Endungen seines eigenen Fachs. Darum kann neben einem Nomen aus dem 3. Fach ein Adjektiv wie *bonus* mit Endungen aus dem a- oder o-Fach stehen: *rēgis bonī*.
 
 
               **Adjektive auf -er:** Wie bei den Nomen bleibt das e manchmal, manchmal fällt es weg. Die Lernangabe
-              zeigt es: *niger, nigra, nigrum* (schwarz) verliert das e, *tener, tenera, tenerum* (zart) behält es.
+              zeigt es: *niger, nigra, nigrum* (schwarz) verliert das e, *tener, tenera, tenerum* (zart) behält es. Der Vokativ Singular ist bei ihnen wie der Nominativ: *niger*, *tener*.
   - type: section
     id: woerter
     title: Wörter für die Übungen
     blocks:
       - type: text
         text: >-
-          So sprichst du sie aus: c und ch wie k, ae wie „ai“. Also *pulcher* wie „pulker“, *laetus* wie „laitus“.
+          So sprichst du sie aus: c und ch wie k, ae wie „ai“, v wie w. Also *pulcher* wie „pulker“, *laetus* wie „laitus“.
           Adjektive lernst du mit allen drei Formen. Die Nomen der Übungen kennst du von den Seiten davor.
       - type: vocabulary
         caption: Wörter für die Übungen

@@ -33,7 +33,7 @@ blocks:
       - type: text
         text: >-
           Ein Nomen kann in verschiedenen **Fällen (Kasus)** stehen. Im Deutschen gibt es vier, im Lateinischen sechs.
-          Dazu kommen der **Ablativ** (Womit? Wodurch?) und der **Vokativ**, der Anredefall („He, Markus!“).
+          Dazu kommen der **Ablativ** (unter anderem Womit? Wodurch?) und der **Vokativ**, der Anredefall („He, Markus!“).
 
 
           Latein hat keinen Artikel. Den Fall zeigt die **Endung**: *amīc-us* (der Freund), *amīc-ī* (des Freundes),
@@ -95,7 +95,7 @@ blocks:
             text: >-
               Das Geschlecht gehört zum Wort, nicht zur Sache. Bei Personen passt es meist: *amīcus* (Freund) ist m.,
               *amīca* (Freundin) ist f. Bei Dingen musst du es lernen: *dōnum* (das Geschenk) ist n., *rosa* (die
-              Rose) ist f. – manchmal wie im Deutschen, oft aber nicht.
+              Rose) ist f. wie im Deutschen, aber *via* (der Weg) ist f. Oft passt es also nicht.
 
 
               Manche Endungen stehen in mehreren Zeilen. Dann nennst du beim Bestimmen alle Möglichkeiten.
@@ -104,7 +104,7 @@ blocks:
     title: Wörter für die Übungen
     blocks:
       - type: text
-        text: "So sprichst du sie aus: c wie k, ae wie „ai“. Also *fēminae* wie „femmi-nai“, mit langem e am Anfang."
+        text: "So sprichst du sie aus: c wie k, ae wie „ai“. Also *fēminae* wie „feh-mi-nai“."
       - type: vocabulary
         caption: Wörter für die Übungen
         languages: { source: de, target: la }

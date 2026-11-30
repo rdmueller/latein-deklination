@@ -149,4 +149,13 @@ Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü)
 
 ## Rules learned from mistakes
 
-None yet.
+- Das Fach eines Nomens immer am Genitiv festmachen (a: -ae, o: -ī, 3.: -is), nie am Nominativ (Fund Fachprüfung:
+  „Nominativ auf -a“ widersprach dōna und späteren Neutra wie poēma).
+- „Alle Möglichkeiten“ gilt auch in Fehlermeldungen: nie „-ae ist Dativ Singular“, sondern alle Fälle nennen oder
+  die Form des Worts benennen (Fund Fachprüfung).
+- -er- und -ius-Nomen brauchen im Regal `vokativ`, sonst erzeugt die Logik „puere“, „fīlie“ (Fund Fachprüfung).
+- Merke-Kästen nennen Regeln, nicht das Wort einer Übung derselben Seite (Fund Lernenden-Check: nauta im Merke
+  verriet die wahr/falsch-Aufgabe).
+- Fehlerantworten in `mistakes` so, wie Lernende sie wirklich schreiben (purī, nicht prī).
+- Tabellen immer mit allen sechs Fällen, auch in Übungen (Fund Fachprüfung).
+- Bilder: unten ein leerer Streifen für das Lizenz-Badge (Fund 360-px-Durchsicht).

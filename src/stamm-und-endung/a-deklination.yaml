@@ -40,7 +40,7 @@ blocks:
         text: >-
           Ein Nomen durch alle Fälle zu bilden heißt deklinieren. Wörter, die dieselben Endungen bekommen, gehören zu
           einer Deklination. Stell dir ein Regal vor: Jede Deklination hat ein eigenes Fach, jede Zeile im Fach ist ein
-          Fall (Kasus). Ins a-Fach kommen die Wörter, die im Nominativ auf *-a* enden. Der Stamm *puell-* ist ein fester
+          Fall (Kasus). Ins a-Fach kommen die Wörter mit dem Genitiv auf *-ae*; ihr Nominativ endet auf *-a*. Der Stamm *puell-* ist ein fester
           Baustein (voller Rahmen), die Endung ein austauschbarer Baustein (gestrichelter Rahmen). Ein Strich über
           einem Vokal (ā, ī) heißt: lang sprechen.
 
@@ -222,7 +222,7 @@ blocks:
             target: silvīs
             mistakes:
               - answer: silvae
-                message: "silvae ist im Dativ Singular. Der Dativ Plural im a-Fach endet auf -īs."
+                message: "silvae ist Genitiv oder Dativ Singular oder Nominativ oder Vokativ Plural. Der Dativ Plural im a-Fach endet auf -īs."
               - answer: silvās
                 message: "silvās ist Akkusativ Plural. Der Dativ Plural im a-Fach endet auf -īs."
           - cue: "nauta · Dativ Singular"

@@ -115,8 +115,7 @@ blocks:
         blocks:
           - type: text
             text: >-
-              **Geschlecht nicht raten:** Im 3. Fach verrät die Endung das Geschlecht nicht. Ein Wort auf -us kann
-              hier neutrum sein, ein Wort auf -or maskulin. Lerne es mit dem Wörterbuch.
+              **Geschlecht nicht raten:** Im 3. Fach verrät die Endung das Geschlecht nicht sicher. Ein Wort auf -us kann hier neutrum sein, und *lēx* und *vōx* sind feminin wie *māter*. Lerne es mit dem Wörterbuch.
 
 
               **-ēs** steht dreimal: Nominativ, Akkusativ und Vokativ Plural. **-ibus** steht zweimal: Dativ und
@@ -198,6 +197,7 @@ blocks:
             - [Dat., "[patrī]", "[patribus]"]
             - [Akk., "[patrem]", "[patrēs]"]
             - [Abl., "[patre]", "[patribus]"]
+            - [Vok., "[pater]", "[patrēs]"]
         hint: "Stamm patr-, dann die Endungen aus dem 3. Fach (m., f.)."
         explanation: "Alle Formen außer dem Nominativ bauen auf patr- auf."
       - type: multiple-choice

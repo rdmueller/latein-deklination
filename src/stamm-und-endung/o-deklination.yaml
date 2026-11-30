@@ -23,7 +23,7 @@ blocks:
         options:
           - text: "Ja: Es endet auf -a."
             correct: false
-            info: "Ins a-Fach kommen Wörter, die im Nominativ Singular auf -a enden. Der Nominativ ist hier dōnum."
+            info: "Ins a-Fach kommen Wörter mit dem Genitiv auf -ae. Der Genitiv ist hier dōnī."
           - text: "Nein: Der Nominativ heißt dōnum, nicht dōna."
             correct: true
             info: "Genau: dōna ist eine andere Form von dōnum. Welche, siehst du gleich im o-Fach."
@@ -36,7 +36,7 @@ blocks:
         text: >-
           Ins o-Fach kommen Wörter mit dem Genitiv auf *-ī*. Die eine Hälfte enden im Nominativ auf *-us* oder *-er*,
           wie *dominus* (Herr) und *ager* (Feld). Sie sind meist maskulin. Die andere Hälfte endet auf *-um*, wie
-          *dōnum*. Sie sind neutrum. Ab dem Genitiv Singular sind die Endungen beider Hälften fast gleich.
+          *dōnum*. Sie sind neutrum. Genitiv, Dativ und Ablativ sind in beiden Hälften gleich. Verschieden sind vor allem Nominativ, Akkusativ und Vokativ im Plural.
 
 
           Drück die Pfeile ◀ ▶ bei Fall und Zahl. Im ersten Regal steht *dominus*, im zweiten *dōnum*. Achte auf
@@ -133,11 +133,10 @@ blocks:
               **-a**. Darum ist *dōna* Plural von *dōnum* und gehört nicht ins a-Fach.
 
 
-              **-um** kann Nominativ oder Akkusativ eines Neutrums sein, aber auch Akkusativ von *dominus*. **-ī**
-              steht dreimal: Genitiv Singular, Nominativ und Vokativ Plural.
+              **-um** kann Nominativ, Akkusativ oder Vokativ Singular eines Neutrums sein, aber auch Akkusativ Singular von *dominus*. **-ī** steht bei *dominus* dreimal: Genitiv Singular, Nominativ und Vokativ Plural.
 
 
-              **Vokativ:** Aus *-us* wird *-e* (*domine*). Wörter auf *-ius* enden auf *-ī*: *fīlius* (Sohn) → *fīlī*.
+              **Vokativ:** Aus *-us* wird *-e* (*domine*). Nomen auf *-ius* enden auf *-ī*: *fīlius* (Sohn) → *fīlī*.
               Wörter auf *-er* bleiben, wie sie sind.
 
 
@@ -200,6 +199,7 @@ blocks:
             - [Dat., "[bellō]", "[bellīs]"]
             - [Akk., "[bellum]", "[bella]"]
             - [Abl., "[bellō]", "[bellīs]"]
+            - [Vok., "[bellum]", "[bella]"]
         hint: "Neutrum: Akkusativ wie Nominativ. Stell im zweiten Regal oben die Formen von dōnum ein."
         explanation: "Nominativ und Akkusativ sind gleich: bellum, im Plural bella."
       - type: multiple-choice
@@ -240,7 +240,7 @@ blocks:
           - cue: "puer · Genitiv Singular"
             target: puerī
             mistakes:
-              - answer: prī
+              - answer: purī
                 message: "puer behält sein e: Der Genitiv im Wörterbuch heißt puerī."
           - cue: "magister · Akkusativ Singular"
             target: magistrum

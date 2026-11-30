@@ -14,7 +14,7 @@ blocks:
     rows:
       - [Nomen, "rosa, rosae f. (die Rose): Wort, Genitiv, Geschlecht"]
       - [Adjektiv, "altus, alta, altum (hoch): drei Formen für die drei Geschlechter"]
-      - [Verb, "laudāre (loben): eine Grundform auf -re"]
+      - [Verb, "laudāre (loben): Infinitiv als Grundform, meist auf -re"]
   - type: text
     text: >-
       Ein Strich über einem Vokal (wie in *laudāre*) heißt: lang sprechen. Die Lernangabe brauchst du auf jeder
