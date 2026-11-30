@@ -250,7 +250,8 @@ function dreheGenus(schritt: 1 | -1): void {
                 'regal-aktiv': index === aktiveSpalte && !!wort,
               }"
             >
-              {{ f.titel }}<span v-if="!offen(f)" class="regal-spaeter">{{ texte.kommtSpaeter }}</span>
+              <span v-if="index === aktiveSpalte && !!wort" aria-hidden="true">▼ </span>{{ f.titel
+              }}<span v-if="!offen(f)" class="regal-spaeter">{{ texte.kommtSpaeter }}</span>
             </th>
           </tr>
         </thead>
@@ -267,6 +268,7 @@ function dreheGenus(schritt: 1 | -1): void {
                 'regal-zu': !offen(f),
                 'regal-fern': fern(index),
                 'regal-aktiv': index === aktiveSpalte && !!wort,
+                'regal-treffer': index === aktiveSpalte && !!wort && k - 1 === fall,
               }"
               lang="la"
             >
@@ -398,9 +400,14 @@ function dreheGenus(schritt: 1 | -1): void {
   color: var(--page-muted);
 }
 
-.regal-tabelle .regal-aktiv {
-  border-left: 3px solid var(--page-accent);
-  border-right: 3px solid var(--page-accent);
+.regal-tabelle th.regal-aktiv {
+  text-decoration: underline;
+}
+
+/* the cell of the form set: a thick frame */
+.regal-tabelle td.regal-treffer {
+  outline: 3px solid var(--page-accent);
+  outline-offset: -3px;
 }
 
 .regal-zeile th,

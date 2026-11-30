@@ -46,7 +46,7 @@ blocks:
 
           Drück beim Regler **Fall (Kasus)** auf ◀ oder ▶ und schau, welche Endung an *puell-* kommt. Mit **Zahl
           (Numerus)** schaltest du auf Plural. Das Geschlecht (Genus) steht fest: *puella* ist feminin, das steht im
-          Wörterbuch. Im Regal zeigt ▶ den eingestellten Fall, das Fach deines Worts ist blau umrandet. Die anderen
+          Wörterbuch. Im Regal zeigt ▶ den eingestellten Fall und ▼ das Fach deines Worts; das Feld deiner Endung ist blau umrandet. Die anderen
           Fächer öffnest du auf den nächsten Seiten.
       - type: vue-component
         id: regal-puella
