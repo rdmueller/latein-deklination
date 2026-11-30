@@ -191,7 +191,7 @@ Keine Wiederholungsseite nötig: alle Voraussetzungen stehen in Kapitel 1 oder f
 - [x] Slice 2: Seite neue-faecher/e-deklination (rēs, diēs); selbst
 - [x] Slice 3: Seite neue-faecher/dritte-deklination-i-staemme (urbs, mare); selbst
 - [x] Slice 4: Seite neue-faecher/zahlwoerter (Zahlenstrahl, ūnus/duo/trēs, prīmus–decimus); selbst
-- [ ] Slice 5: Kapitel adjektive-und-adverbien mit Seite adjektive-dritte-deklination (fortis, fēlīx, ācer); selbst
+- [x] Slice 5: Kapitel adjektive-und-adverbien mit Seite adjektive-dritte-deklination (fortis, fēlīx, ācer); selbst
 - [ ] Slice 6: Seite adjektive-und-adverbien/adverbien-bilden (-ē, -iter, -nter, bene, facile); selbst
 <!-- tasks: slices (6 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to

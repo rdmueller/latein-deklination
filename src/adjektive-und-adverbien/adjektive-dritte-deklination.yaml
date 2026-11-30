@@ -1,0 +1,251 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Adjektive der 3. Deklination
+description: "Ein-, zwei- und dreiendige Adjektive wie fēlīx, fortis und ācer bilden und zum Nomen stellen."
+competencies: [adjektive-dritte-deklination]
+blocks:
+  - type: section
+    id: einstieg
+    title: "Am Siegerkranz: ein tapferer Soldat"
+    blocks:
+      - type: text
+        text: >-
+          Im nächsten Saal hängt ein Siegerkranz aus Lorbeer. Auf dem Schild steht *mīles fortis*: ein tapferer Soldat.
+          Nach dieser Seite kannst du Adjektive wie *fortis* bilden und zum passenden Nomen stellen. Du brauchst dafür
+          die Adjektive auf -us, -a, -um und die i-Stämme aus dem Kapitel „Neue Fächer im Regal“.
+      - type: figure
+        image: images/schild-fortis.svg
+        alt: Ein Siegerkranz aus Lorbeer, darunter ein Schild mit den Wörtern mīles fortis.
+        caption: Das Schild am Siegerkranz.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: adj3-einstieg
+        text: "Im Wörterbuch steht: fortis, forte (tapfer). Zu welchem Fach gehören seine Endungen?"
+        options:
+          - text: zum a- und o-Fach, wie bonus
+            correct: false
+            info: "Nein: bonus hat drei Formen auf -us, -a, -um. fortis hat zwei auf -is und -e."
+          - text: zum 3. Fach
+            correct: true
+            info: "Genau: -is wie hostis. Die Endungen kommen aus dem 3. Fach."
+          - text: zum u-Fach
+            correct: false
+            info: "Nein: Das u-Fach hat im Nominativ -us, nicht -is."
+        explanation: "fortis gehört zu den Adjektiven der 3. Deklination."
+  - type: section
+    id: erklaerung
+    title: Adjektive mit drei, zwei oder einer Endung
+    blocks:
+      - type: text
+        text: >-
+          Die Adjektive der 3. Deklination unterscheidest du an der Lernangabe, also an ihren Formen im Nominativ:
+          **dreiendig** wie *ācer, ācris, ācre* (scharf) mit einer Form für jedes Geschlecht, **zweiendig** wie
+          *fortis, forte* mit *-is* für m. und f. und *-e* für n., **einendig** wie *fēlīx, fēlīcis* (glücklich) mit
+          einer Form für alle. Bei den einendigen steht der Genitiv dabei: Er zeigt den Stamm.
+
+
+          Alle drei Arten bekommen die Endungen der i-Stämme: Ablativ Singular *-ī*, Genitiv Plural *-ium*, Neutrum
+          Plural *-ia*. Im Regal steht *fortis*. Dreh jetzt auch am Regler **Geschlecht (Genus)**: Maskulin und feminin
+          sind gleich, das Neutrum wechselt ins Fach der Neutra.
+      - type: vue-component
+        id: regal-fortis
+        component: Regal
+        props:
+          faecher: { data: faecher }
+          zeigen: [a, o-mf, o-n, k-mf, k-n, u-mf, u-n, e, k-mix, k-i-n, k-i-adj]
+          kasus: [Nominativ, Genitiv, Dativ, Akkusativ, Ablativ, Vokativ]
+          kasusKurz: [Nom., Gen., Dat., Akk., Abl., Vok.]
+          wort:
+            stamm: fort
+            bedeutung: tapfer
+            varianten:
+              - { genus: m, fach: k-i-adj, nominativ: fortis }
+              - { genus: f, fach: k-i-adj, nominativ: fortis }
+              - { genus: n, fach: k-i-n, nominativ: forte }
+          texte:
+            fall: Fall (Kasus)
+            spalteFall: Fall
+            zahl: Zahl (Numerus)
+            geschlecht: Geschlecht (Genus)
+            zurueck: zurück
+            weiter: weiter
+            singular: Singular
+            plural: Plural
+            genera: [maskulin, feminin, neutrum]
+            genusFest: steht im Wörterbuch fest
+            form: Die Form
+            stamm: Stamm
+            endung: Endung
+            ohneEndung: Diese Form hat keine Endung.
+            lernform: "Diese Form zeigt den Stamm nicht: Lerne sie mit dem Genitiv."
+            ansage: "{form}: {kasus} {numerus}, {genus}."
+            gleich: "Dieselbe Form auch: {liste}."
+            einzig: Diese Form gibt es in diesem Fach nur einmal.
+            regal: "Das Regal: {numerus}"
+            kommtSpaeter: kommt später
+            wieNom: wie Nom.
+            nomLernen: Nom. lernen
+            ohneWort: Hier steht bald ein Wort.
+        nojs: |
+          Das Regal zeigt das Adjektiv fortis, forte (tapfer), Stamm fort-. Maskulin und feminin: fortis, fortis, fortī, fortem, fortī, fortis; Plural fortēs, fortium, fortibus, fortēs, fortibus, fortēs. Neutrum: forte, fortis, fortī, forte, fortī, forte; Plural fortia, fortium, fortibus, fortia, fortibus, fortia.
+      - type: table
+        caption: "Zum Nachlesen: Singular"
+        header: [Fall, m. und f., n.]
+        rows:
+          - [Nom., fortis, forte]
+          - [Gen., "fort**is**", "fort**is**"]
+          - [Dat., "fort**ī**", "fort**ī**"]
+          - [Akk., "fort**em**", forte]
+          - [Abl., "fort**ī**", "fort**ī**"]
+          - [Vok., fortis, forte]
+      - type: table
+        caption: "Zum Nachlesen: Plural"
+        header: [Fall, m. und f., n.]
+        rows:
+          - [Nom., "fort**ēs**", "fort**ia**"]
+          - [Gen., "fort**ium**", "fort**ium**"]
+          - [Dat., "fort**ibus**", "fort**ibus**"]
+          - [Akk., "fort**ēs**", "fort**ia**"]
+          - [Abl., "fort**ibus**", "fort**ibus**"]
+          - [Vok., "fort**ēs**", "fort**ia**"]
+  - type: section
+    id: merke
+    title: Stolpersteine bei diesen Adjektiven
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              **KNG über die Fächer hinweg:** Das Adjektiv nimmt die Endungen seines eigenen Fachs, egal in welchem Fach
+              das Nomen steht: *puella fortis*, *dōnum forte*, *agricola fortis*.
+
+
+              **Ablativ auf -ī:** *fortī*, nicht *forte*. Bei Nomen wie *rēx* heißt der Ablativ *rēge*, beim Adjektiv
+              nicht. Wenige Adjektive haben doch -e; sie kommen hier nicht vor.
+
+
+              **Das e bei -er:** *ācer, ācris* verliert es, *celer, celeris* behält es. Die Lernangabe zeigt es.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du sie aus: c wie k. Also *facilis* wie „fakilis“, *celer* wie „keler“. Ein Strich heißt: lang
+          sprechen. Die Nomen der Übungen kennst du von den Seiten davor.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: facilis, forms: [facile], source: leicht }
+          - { target: trīstis, forms: [trīste], source: traurig }
+          - { target: ingēns, forms: [ingentis], source: riesig }
+          - { target: celer, forms: [celeris, celere], source: schnell }
+          - { target: magnus, forms: [magna, magnum], source: groß }
+  - type: section
+    id: uebung
+    title: Adjektive bilden und zuordnen
+    blocks:
+      - type: matching
+        id: adj3-arten
+        text: Ordne jeder Lernangabe zu, was für ein Adjektiv es ist.
+        pairs:
+          - { left: "facilis, facile", right: "3. Dekl., zweiendig" }
+          - { left: "ingēns, ingentis", right: "3. Dekl., einendig" }
+          - { left: "celer, celeris, celere", right: "3. Dekl., dreiendig" }
+          - { left: "magnus, magna, magnum", right: a-/o-Deklination }
+        explanation: "Die Lernangabe zeigt es: drei Formen auf -us, -a, -um, oder auf -er, -is, -e; zwei auf -is, -e; eine mit Genitiv."
+      - type: language-task
+        id: adj3-kng
+        task: Wähle die Form des Adjektivs, die in Kasus, Numerus und Genus zum Nomen passt.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - cue: "puella (Nom.) · traurig"
+            target: "puella [trīstis]"
+            distractors: [[trīste, trīstia]]
+          - cue: "dōnum (Nom.) · leicht"
+            target: "dōnum [facile]"
+            distractors: [[facilis, facilī]]
+          - cue: "agricolae (Nom. Pl.) · riesig"
+            target: "agricolae [ingentēs]"
+            distractors: [[ingentia, ingentium]]
+          - cue: "templa (Nom. Pl.) · riesig"
+            target: "templa [ingentia]"
+            distractors: [[ingentēs, ingentī]]
+        hint: "Welches Geschlecht und welche Zahl hat das Nomen?"
+        explanation: "puella f. (trīstis), dōnum n. (facile), agricolae m. Plural (ingentēs), templa n. Plural (ingentia)."
+      - type: language-task
+        id: adj3-tabelle
+        task: "Fülle die Singular-Formen von celer (schnell) im Maskulinum aus. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok }
+        table:
+          caption: celer, celeris, celere – maskulin, Singular
+          header: [Fall, Form]
+          rows:
+            - [Nominativ, celer]
+            - [Genitiv, "[celeris]"]
+            - [Dativ, "[celerī]"]
+            - [Akkusativ, "[celerem]"]
+            - [Ablativ, "[celerī]"]
+            - [Vokativ, "[celer]"]
+        hint: "celer behält das e: Stamm celer-. Ablativ wie bei fortis."
+        explanation: "celer, celeris, celerī, celerem, celerī, celer. Der Ablativ endet auf -ī."
+      - type: multiple-choice
+        id: adj3-alle
+        text: "Bestimme ingentī (ingēns heißt riesig). Kreuze alle Möglichkeiten an."
+        options:
+          - text: Dativ Singular
+            correct: true
+            info: "Ja: in allen drei Geschlechtern."
+          - text: Nominativ Plural
+            correct: false
+            info: "Nein: Nominativ Plural ist ingentēs oder ingentia."
+          - text: Ablativ Singular
+            correct: true
+            info: "Ja: Adjektive der 3. Deklination haben den Ablativ auf -ī."
+          - text: Genitiv Singular
+            correct: false
+            info: "Nein: Genitiv Singular ist ingentis."
+        explanation: "ingentī ist Dativ oder Ablativ Singular, in allen drei Geschlechtern."
+      - type: language-task
+        id: adj3-bilden
+        task: "Bilde Nomen und Adjektiv in der verlangten Form. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok }
+        items:
+          - cue: "vōx + celer · Ablativ Singular"
+            target: vōce celerī
+            mistakes:
+              - answer: voce celere
+                message: "Das Nomen hat den Ablativ auf -e, das Adjektiv der 3. Deklination auf -ī: celerī."
+          - cue: "corpus + ingēns · Nominativ Plural"
+            target: corpora ingentia
+            mistakes:
+              - answer: corpora ingentes
+                message: "corpus ist neutrum: Das Adjektiv braucht den Neutrum-Plural auf -ia."
+          - cue: "mīles + trīstis · Genitiv Plural"
+            target: mīlitum trīstium
+            mistakes:
+              - answer: militium tristium
+                message: "mīles ist kein Mischstamm: mīlitum. Das Adjektiv hat trotzdem -ium."
+        hint: "Bilde Nomen und Adjektiv getrennt, jedes in seinem eigenen Fach."
+        explanation: "vōce celerī, corpora ingentia, mīlitum trīstium."
+      - type: true-false
+        id: adj3-kng-regel
+        text: Ein Adjektiv der 3. Deklination passt nur zu Nomen aus dem 3. Fach.
+        answer: false
+        hint: Denk an ein Nomen aus dem a-Fach.
+        explanation: "Die Aussage stimmt nicht: Es kommt auf Kasus, Numerus und Genus an, zum Beispiel puella fortis."
+  - type: section
+    id: rueckblick
+    title: Adjektive aus dem 3. Fach
+    blocks:
+      - type: text
+        text: >-
+          Du kannst jetzt Adjektive mit drei, zwei oder einer Endung erkennen und bilden und sie nach der KNG-Regel zu
+          jedem Nomen stellen. Im letzten Saal zeigt ein Relief ein Wagenrennen. Dort machst du aus Adjektiven Adverbien.

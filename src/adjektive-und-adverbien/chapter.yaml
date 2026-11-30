@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Adjektive der 3. Deklination und Adverbien
+summary: Adjektive wie fortis, fēlīx und ācer bilden und Adverbien aus Adjektiven ableiten.
+pages: [adjektive-dritte-deklination]
