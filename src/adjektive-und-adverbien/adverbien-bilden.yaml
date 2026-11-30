@@ -1,0 +1,201 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Adverbien bilden
+description: "Aus Adjektiven Adverbien bilden: laetē aus laetus, fortiter aus fortis, prūdenter aus prūdēns."
+competencies: [adverbien-bilden]
+blocks:
+  - type: section
+    id: einstieg
+    title: "Am Wagenrennen: wie fährt der Wagen?"
+    blocks:
+      - type: text
+        text: >-
+          Im letzten Saal zeigt ein Relief ein Wagenrennen. Auf dem Schild steht *celeriter*. Nach dieser Seite kannst
+          du aus Adjektiven Adverbien bilden. Du brauchst dafür die Adjektive der a-/o-Deklination und die Adjektive der
+          3. Deklination von der Seite davor.
+      - type: figure
+        image: images/schild-celeriter.svg
+        alt: Ein Relief mit einem Rennwagen und einem Pferd, darunter ein Schild mit dem Wort celeriter.
+        caption: Das Schild am Relief.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: adv-einstieg
+        text: "celeriter kommt von celer (schnell). Was beschreibt celeriter auf dem Schild?"
+        options:
+          - text: welcher Wagen gemeint ist, der schnelle
+            correct: false
+            info: "Das wäre das Adjektiv celer, das zu einem Nomen gehört."
+          - text: wie der Wagen fährt, nämlich schnell
+            correct: true
+            info: "Genau: celeriter sagt, wie etwas geschieht. So ein Wort heißt Adverb."
+          - text: wie viele Wagen fahren
+            correct: false
+            info: "Nein: celeriter sagt nichts über eine Zahl."
+        explanation: "Ein Adjektiv sagt, wie jemand oder etwas ist. Ein Adverb sagt, wie etwas geschieht."
+  - type: section
+    id: erklaerung
+    title: Stamm plus Adverb-Endung
+    blocks:
+      - type: text
+        text: >-
+          Im Deutschen sieht ein Adverb oft aus wie das Adjektiv: „der schnelle Wagen“, „er fährt schnell“. Im
+          Lateinischen bekommt das Adverb eine eigene Endung. Es wird nicht dekliniert: Es hat nur diese eine Form.
+
+
+          Du baust es aus dem Stamm des Adjektivs, wie im Regal aus festem Baustein und Endung. Den Stamm findest du
+          wie immer am Genitiv. Die Tabelle zeigt die drei Regeln und zwei Ausnahmen.
+      - type: table
+        caption: So baust du ein Adverb
+        header: [Adjektiv, Adverb]
+        rows:
+          - ["a-/o-Deklination: laetus (froh)", "laet + **ē** → laetē"]
+          - ["3. Deklination: fortis", "fort + **iter** → fortiter"]
+          - ["3. Deklination: ācer, ācris", "ācr + **iter** → ācriter"]
+          - ["Stamm auf -nt-: prūdēns, prūdentis (klug)", "prūdent + **er** → prūdenter"]
+          - ["Ausnahme: bonus", bene]
+          - ["Ausnahme: facilis", facile]
+  - type: section
+    id: merke
+    title: Stolpersteine beim Adverb
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              **Nicht verwechseln:** *laetē* (froh, als Adverb) und *laetae* (Formen des Adjektivs) klingen fast gleich.
+              Das Adverb hat ein langes ē und passt zu keinem Nomen.
+
+
+              **Den Stamm vom Genitiv nehmen:** bei einendigen Adjektiven steckt er nicht im Nominativ: *fēlīx,
+              fēlīcis*.
+
+
+              **Ausnahmen lernen:** Manche Adverbien bilden sich anders. Das Wörterbuch nennt sie.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du sie aus: c wie k, ae wie „ai“. Also *fēlīciter* wie „feeliikiter“. Ein Strich heißt: lang
+          sprechen.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: miser, forms: [misera, miserum], source: "arm, elend" }
+          - { target: pulcher, forms: [pulchra, pulchrum], source: schön }
+          - { target: fēlīx, forms: [fēlīcis], source: glücklich }
+          - { target: sapiēns, forms: [sapientis], source: weise }
+  - type: section
+    id: uebung
+    title: Adverbien bilden und erkennen
+    blocks:
+      - type: multiple-choice
+        id: adv-erkennen
+        text: Welche Wörter sind Adverbien? Kreuze alle an.
+        options:
+          - text: miserē
+            correct: true
+            info: "Ja: Stamm miser- und -ē."
+          - text: misera
+            correct: false
+            info: "Nein: Das ist eine Form des Adjektivs (feminin)."
+          - text: fēlīciter
+            correct: true
+            info: "Ja: Stamm fēlīc- und -iter."
+          - text: fēlīcis
+            correct: false
+            info: "Nein: Das ist der Genitiv des Adjektivs."
+          - text: sapienter
+            correct: true
+            info: "Ja: Stamm auf -nt- und -er."
+          - text: pulchrae
+            correct: false
+            info: "Nein: Das ist eine Form des Adjektivs, kein Adverb auf -ē."
+        explanation: "Adverbien enden auf -ē, -iter oder -er und passen zu keinem Nomen."
+      - type: language-task
+        id: adv-waehlen
+        task: Adjektiv oder Adverb? Wähle die passende Form.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - cue: "ein schöner Tempel (Nominativ)"
+            target: "templum [pulchrum]"
+            distractors: [[pulchrē, pulcher]]
+          - cue: "Wie singen sie? schön"
+            target: "[pulchrē]"
+            distractors: [[pulchrum, pulchra]]
+          - cue: "eine glückliche Frau (Nominativ)"
+            target: "fēmina [fēlīx]"
+            distractors: [[fēlīciter, fēlīcis]]
+          - cue: "Wie leben sie? glücklich"
+            target: "[fēlīciter]"
+            distractors: [[fēlīx, fēlīcī]]
+        hint: "Gehört das Wort zu einem Nomen, oder sagt es, wie etwas geschieht?"
+        explanation: "Zum Nomen gehört das Adjektiv (pulchrum, fēlīx). Wie etwas geschieht, sagt das Adverb (pulchrē, fēlīciter)."
+      - type: language-task
+        id: adv-bilden
+        task: "Bilde das Adverb. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok }
+        items:
+          - cue: "pulcher, pulchra, pulchrum"
+            target: pulchrē
+            mistakes:
+              - answer: pulchere
+                message: "pulcher verliert das e, wie pulchra zeigt: Stamm pulchr-."
+          - cue: "fēlīx, fēlīcis"
+            target: fēlīciter
+            mistakes:
+              - answer: felixiter
+                message: "Der Stamm kommt aus dem Genitiv fēlīcis: fēlīc-."
+          - cue: "sapiēns, sapientis"
+            target: sapienter
+            mistakes:
+              - answer: sapientiter
+                message: "Bei einem Stamm auf -nt- kommt nur -er an: sapienter."
+          - cue: "miser, misera, miserum"
+            target: (miserē|miseriter)
+            mistakes:
+              - answer: miserum
+                message: "miserum ist eine Form des Adjektivs. Das Adverb bekommt -ē: miserē."
+        hint: "Erst den Stamm finden, dann prüfen: a-/o-Deklination, 3. Deklination oder Stamm auf -nt-?"
+        explanation: "pulchrē, fēlīciter, sapienter, miserē (selten auch miseriter)."
+      - type: single-choice
+        id: adv-ausnahme
+        text: "Das Adverb zu bonus heißt bene. Was folgt daraus?"
+        options:
+          - text: Alle Adverbien auf -ē sind Ausnahmen.
+            correct: false
+            info: "Nein: laetē folgt der Regel. bene ist eine einzelne Ausnahme."
+          - text: Manche Adverbien muss man einzeln lernen.
+            correct: true
+            info: "Genau: bene und facile bilden sich anders als nach der Regel."
+          - text: bonus hat kein Adverb.
+            correct: false
+            info: "Doch: Das Adverb heißt bene, nur nicht nach der Regel gebildet."
+        explanation: "Die Regeln gelten für die meisten Adjektive. Ausnahmen wie bene lernst du einzeln."
+      - type: true-false
+        id: adv-dekliniert
+        text: Ein Adverb passt sich wie ein Adjektiv in Kasus, Numerus und Genus an.
+        answer: false
+        hint: Wie viele Formen hat ein Adverb?
+        explanation: "Die Aussage stimmt nicht: Ein Adverb hat nur eine Form und gehört zu keinem Nomen."
+  - type: section
+    id: rueckblick
+    title: Der Rundgang ist zu Ende
+    blocks:
+      - type: figure
+        image: images/regal-kapitel-3.svg
+        alt: "Ein Regal mit fünf Fächern: a-Fach, o-Fach, 3. Fach mit i-Stämmen, u-Fach und e-Fach, darunter die Adverb-Endungen -ē, -iter und -er."
+        caption: "Dein Regal nach drei Kapiteln: fünf Fächer mit ihren Musterwörtern. Unten die Endungen, mit denen du Adverbien baust."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: >-
+          Geschafft! Am Wagenrennen weißt du jetzt: *celeriter* sagt, wie der Wagen fährt. Dein Regal hat fünf Fächer,
+          und du kannst Adjektive aller Fächer und Adverbien bilden. Als Nächstes könnten die Steigerungsformen kommen:
+          schneller, am schnellsten.
