@@ -74,6 +74,13 @@ Keine Wiederholungsseite nötig: alle Voraussetzungen stehen in Kapitel 1 oder f
 - Draußen: domus, vīs, turris (Akk. -im), Pluralformen von mīlle (mīlia), Distributiv- und Zahladverbien, Komparation (Kap. 4), Pronomen (#530), Kasusfunktionen (#533), römische Zahlzeichen (#540).
 - Neue Wörter je Seite mit Bedeutung, Lernangabe und Makrons nach Wiktionary.
 
+### Hinweise der Fachprüfung für spätere Slices
+
+- e-Fach: rēs, spēs, fidēs brauchen `sonder` für Genitiv und Dativ Singular (reī, speī, fideī); nur diēs, aciēs passen zum Datensatz (ēī nach Vokal).
+- k-i-n: Stamm animāl- (langes ā außer Nom./Akk./Vok. Sg.); mare nicht im Gen. Pl. abfragen (marium selten). Der Datensatz passt auch für das Neutrum der Adjektive der 3. Dekl.
+- k-i-adj: Ausnahmen mit Abl. -e/Gen. Pl. -um (vetus, dīves, pauper, prīnceps, Komparativ) meiden oder nennen.
+- impetus nicht im Gen./Dat./Abl. Pl. abfragen.
+
 ### Quellen
 
 - Lernlandkarte `map/latein.yaml` (lernapps/apps, Stand des Klons) und latein.json.

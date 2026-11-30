@@ -27,11 +27,11 @@ blocks:
             info: "Fast: Die Buchstaben sind gleich, aber ein Zeichen ist anders."
           - text: "Der Längenstrich: Im zweiten Wort ist das u lang."
             correct: true
-            info: "Genau: portus mit kurzem u, portūs mit langem ū. Dieser kleine Strich zeigt einen anderen Fall."
+            info: "Genau: portus mit kurzem u, portūs mit langem ū. Dieser kleine Strich zeigt eine andere Form: einen anderen Fall oder eine andere Zahl."
           - text: Das zweite Wort ist ein Name.
             correct: false
             info: "Nein: Beide Schilder zeigen dasselbe Nomen, nur in verschiedenen Formen."
-        explanation: "portus ist der Nominativ. Was portūs ist, siehst du gleich im neuen Fach."
+        explanation: "portus ist Nominativ oder Vokativ Singular. Was portūs sein kann, siehst du gleich im neuen Fach."
   - type: section
     id: erklaerung
     title: Ein neues Fach mit dem Genitiv auf -ūs
@@ -39,7 +39,7 @@ blocks:
       - type: text
         text: >-
           Im Regal kommt ein neues Fach dazu: das u-Fach. Hinein kommen die Wörter mit dem Genitiv auf *-ūs*:
-          *portus, portūs m.* Im Nominativ enden sie auf *-us* wie *dominus*. Darum zeigt erst der Genitiv das Fach:
+          *portus, portūs m.* Die meisten enden im Nominativ auf *-us* wie *dominus*. Darum zeigt erst der Genitiv das Fach:
           *dominus, dominī* gehört ins o-Fach, *portus, portūs* ins u-Fach. Die meisten Wörter im u-Fach sind maskulin.
           Wenige sind neutrum und enden auf *-ū*, wie *cornū* (Horn).
 
@@ -135,7 +135,7 @@ blocks:
           - type: text
             text: >-
               **-us oder -ūs:** *portus* ist Nominativ oder Vokativ Singular. *portūs* kann Genitiv Singular sein, aber
-              auch Nominativ, Akkusativ oder Vokativ Plural. Ohne Längenstrich entscheidet der Satz.
+              auch Nominativ, Akkusativ oder Vokativ Plural. Ohne Längenstrich entscheidet der Satz. Bei *portus* findest du im Dativ und Ablativ Plural auch *portubus*.
 
 
               **-us im o-Fach und im u-Fach:** Der Nominativ sieht gleich aus. Erst der Genitiv in der Lernangabe zeigt
@@ -197,7 +197,7 @@ blocks:
           - { left: exercituum, right: Genitiv Plural }
           - { left: exercitū, right: Ablativ Singular }
         distractors: [Dativ Plural, Nominativ Singular]
-        explanation: "-uī ist Dativ, -um Akkusativ, -ū Ablativ Singular; -uum ist Genitiv Plural."
+        explanation: "Bei exercitus ist -uī Dativ, -um Akkusativ, -ū Ablativ Singular; -uum ist Genitiv Plural."
       - type: language-task
         id: u-dekl-tabelle
         task: "Fülle die Formen von flūctus (Welle) aus. Längenstriche musst du nicht schreiben."
@@ -274,13 +274,13 @@ blocks:
         languages: { source: de, target: la }
         mode: choice
         items:
-          - cue: "manus · klein"
+          - cue: "manus (Nom.) · klein"
             target: "manus [parva]"
             distractors: [[parvus, parvum]]
-          - cue: "senātus · groß"
+          - cue: "senātus (Nom.) · groß"
             target: "senātus [magnus]"
             distractors: [[magna, magnum]]
-          - cue: "genū · lang"
+          - cue: "genū (Nom.) · lang"
             target: "genū [longum]"
             distractors: [[longus, longa]]
         hint: "Schau in der Wörterliste und im Merke-Kasten nach dem Geschlecht, nicht auf die Endung."
@@ -291,5 +291,4 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Dein Regal hat jetzt ein u-Fach. Du erkennst seine Wörter am Genitiv auf -ūs und nennst bei *-ūs* alle vier
-          Möglichkeiten. Im nächsten Saal hängt ein römischer Kalenderstein. Dort öffnest du das e-Fach.
+          Dein Regal hat jetzt ein u-Fach. Du erkennst seine Wörter am Genitiv auf -ūs und nennst bei Wörtern auf -us für *-ūs* alle vier Möglichkeiten. Bei *cornū* ist *cornūs* nur Genitiv Singular. Im nächsten Saal hängt ein römischer Kalenderstein. Dort öffnest du das e-Fach.
