@@ -258,7 +258,7 @@ Lernende der Klassen 6 bis 8 (Latein als 2. Fremdsprache, 1. und 2. Lernjahr) ze
 
 - [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
+- [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
@@ -279,6 +279,29 @@ Lernende der Klassen 6 bis 8 (Latein als 2. Fremdsprache, 1. und 2. Lernjahr) ze
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Der Deklinationsbaukasten: Nomen und Adjektive"
+subject: latein
+strand: latein/formenlehre
+grades: [6, 7, 8]
+summary: >-
+  Ein lateinisches Nomen besteht aus festem Stamm und austauschbarer Endung. In einem Regal mit Fächern stellst du
+  mit drei Drehreglern Fall, Zahl und Geschlecht ein, bildest und bestimmst Nomen der a-, o- und 3. Deklination und
+  stellst Adjektive nach der KNG-Regel dazu. Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
+url: https://rdmueller.github.io/latein-deklination/
+creator: { name: "Ralf D. Müller", url: "https://github.com/rdmueller" }
+keywords:
+  - Latein Deklination
+  - Kasus bestimmen
+  - Endungen bestimmen
+  - a-Deklination
+  - o-Deklination
+  - 3. Deklination
+  - Adjektive KNG
+  - Latein 1. Lernjahr
+  - Latein Klasse 6
+source: https://github.com/rdmueller/latein-deklination
+fitness: { account: false, install: false, storage: device, thirdParty: none, checked: false }
 ```
 
 ## Retrospective
