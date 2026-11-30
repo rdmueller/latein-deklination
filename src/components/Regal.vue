@@ -368,9 +368,18 @@ function dreheGenus(schritt: 1 | -1): void {
   margin: 0.25rem 0 0;
 }
 
+.regal-schrank {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
 .regal-tabelle {
   border-collapse: collapse;
   width: 100%;
+}
+
+.regal-tabelle th {
+  overflow-wrap: anywhere;
 }
 
 .regal-tabelle caption {

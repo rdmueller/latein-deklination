@@ -34,11 +34,11 @@
   sg: [ēs, ēī, ēī, em, ē, ēs]
   pl: [ēs, ērum, ēbus, ēs, ēbus, ēs]
 - id: k-mix
-  titel: "3. Fach: Mischstämme"
+  titel: "3. Fach: Mischstämme (-ium)"
   sg: ["–", is, ī, em, e, "–"]
   pl: [ēs, ium, ibus, ēs, ibus, ēs]
 - id: k-i-n
-  titel: "3. Fach: Neutra auf -e, -al, -ar"
+  titel: "3. Fach: -e, -al, -ar (n.)"
   sg: ["–", is, ī, "–", ī, "–"]
   pl: [ia, ium, ibus, ia, ibus, ia]
 - id: k-i-adj
