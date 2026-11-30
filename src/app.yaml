@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: latein/formenlehre
+title: "Der Deklinationsbaukasten: Nomen und Adjektive"
+intro: >-
+  Ein lateinisches Nomen besteht aus einem festen Stamm und einer Endung, die du austauschen kannst. Die Endung
+  zeigt Fall, Zahl und Geschlecht. In einem Regal mit Fächern baust du die Formen zusammen und lernst, sie zu
+  bestimmen. Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
 languages: [de]
-chapters: [thema]
+chapters: [stamm-und-endung]
