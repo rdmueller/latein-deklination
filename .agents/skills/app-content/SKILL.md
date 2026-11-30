@@ -154,7 +154,8 @@ Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü)
   `texte` (alle Beschriftungen; Block auf jeder Seite gleich, Vorlage `a-deklination.yaml`). Mehr als eine Variante
   (Adjektiv) macht den Genus-Regler drehbar. Ohne `wort` zeigt das Regal nur Zeilen und Fragen. Es zeigt die
   offenen Fächer und ein graues Vorschaufach; bei schmaler Breite nur das Fach des Worts und seine Nachbarn.
-  Tastatur: Tab, Enter, Pfeiltasten. Knopfnamen enthalten das Wort (zwei Regale auf einer Seite). ▼ markiert das
+  Tastatur: Tab, Enter, Pfeiltasten. Ein Nominativ, den das Fach als „–“ führt (rēx, urbs, mare, fortis), steht
+  als ganzer Block (Lernform). Knopfnamen enthalten das Wort (zwei Regale auf einer Seite). ▼ markiert das
   Fach des Worts, ein dicker Rahmen das Feld der eingestellten Form. Ein Regal pro Seite; ein zweites Wort in die
   Tabellen. Drei Drehregler als Buttons ◀ ▶ mit
   Beschriftung („Fall: Dativ“), Zustand per `aria-live`. Darunter die Form: Stamm (volle Linie, Baustein-Farbe)
@@ -204,3 +205,13 @@ Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü)
 - Fehlerantworten in `mistakes` so, wie Lernende sie wirklich schreiben (purī, nicht prī).
 - Tabellen immer mit allen sechs Fällen, auch in Übungen (Fund Fachprüfung).
 - Bilder: unten ein leerer Streifen für das Lizenz-Badge (Fund 360-px-Durchsicht).
+- Ein Regal pro Seite; die Regal-Tabelle zeigt das Fach des Worts und zwei Fächer daneben (Handy: eines), damit
+  Spalten bei 1280 px nicht in Buchstaben zerfallen (Fund Lernenden-Check Inkrement 7-8).
+- Fehlerantworten in `mistakes` ohne Längenstriche schreiben (advento, genus): mit `accents: ok` greifen Formen mit
+  Strich nicht (Fund Lernenden-Check).
+- Einstieg nicht per Augenschein lösbar machen; das Schild der Seite im Rückblick auflösen; der Rückblick nennt den
+  nächsten Saal nicht ausführlich, weil die nächste Seite ihn beschreibt (Fund Lernenden-Check).
+- Fachbegriffe vor dem ersten Gebrauch erklären, auch in Regal-Spaltentiteln (i-Stamm, Mischstamm) (Fund Lernenden-Check).
+- Regeln mit Bedingungen vollständig: Mischstamm „zwei Konsonanten“ nur, wenn der Genitiv eine Silbe mehr hat
+  (sonst patrium); keine „alle“ bei Ausnahmen (celer: celerum) (Fund Fachprüfung).
+- Aufgaben mit KNG nicht so wählen, dass gleiche Endungen die Lösung verraten (duae puellae) (Fund Fachprüfung).

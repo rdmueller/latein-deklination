@@ -17,10 +17,22 @@
   titel: 3. Fach (m., f.)
   sg: ["–", is, ī, em, e, "–"]
   pl: [ēs, um, ibus, ēs, ibus, ēs]
+- id: k-mix
+  titel: "3. Fach: Mischstämme (-ium)"
+  sg: ["–", is, ī, em, e, "–"]
+  pl: [ēs, ium, ibus, ēs, ibus, ēs]
 - id: k-n
   titel: 3. Fach (n.)
   sg: ["–", is, ī, "–", e, "–"]
   pl: [a, um, ibus, a, ibus, a]
+- id: k-i-n
+  titel: "3. Fach: -e, -al, -ar (n.)"
+  sg: ["–", is, ī, "–", ī, "–"]
+  pl: [ia, ium, ibus, ia, ibus, ia]
+- id: k-i-adj
+  titel: "3. Fach: Adjektive (m., f.)"
+  sg: ["–", is, ī, em, ī, "–"]
+  pl: [ēs, ium, ibus, ēs, ibus, ēs]
 - id: u-mf
   titel: "u-Fach: -us"
   sg: [us, ūs, uī, um, ū, us]
@@ -33,15 +45,3 @@
   titel: e-Fach
   sg: [ēs, ēī, ēī, em, ē, ēs]
   pl: [ēs, ērum, ēbus, ēs, ēbus, ēs]
-- id: k-mix
-  titel: "3. Fach: Mischstämme (-ium)"
-  sg: ["–", is, ī, em, e, "–"]
-  pl: [ēs, ium, ibus, ēs, ibus, ēs]
-- id: k-i-n
-  titel: "3. Fach: -e, -al, -ar (n.)"
-  sg: ["–", is, ī, "–", ī, "–"]
-  pl: [ia, ium, ibus, ia, ibus, ia]
-- id: k-i-adj
-  titel: "3. Fach: Adjektive (m., f.)"
-  sg: ["–", is, ī, em, ī, "–"]
-  pl: [ēs, ium, ibus, ēs, ibus, ēs]

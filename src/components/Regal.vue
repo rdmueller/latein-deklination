@@ -140,6 +140,7 @@ const aktiveSpalte = computed(() => {
 });
 const offen = (f: Fach) => props.zeigen.includes(f.id);
 const fern = (index: number) => Math.abs(index - aktiveSpalte.value) > 1;
+const weit = (index: number) => Math.abs(index - aktiveSpalte.value) > 2;
 
 function zelle(f: Fach, k: number): string {
   const e = endung(f, k, numerus.value);
@@ -247,6 +248,7 @@ function dreheGenus(schritt: 1 | -1): void {
               :class="{
                 'regal-zu': !offen(f),
                 'regal-fern': fern(index),
+                'regal-weit': weit(index),
                 'regal-aktiv': index === aktiveSpalte && !!wort,
               }"
             >
@@ -267,6 +269,7 @@ function dreheGenus(schritt: 1 | -1): void {
               :class="{
                 'regal-zu': !offen(f),
                 'regal-fern': fern(index),
+                'regal-weit': weit(index),
                 'regal-aktiv': index === aktiveSpalte && !!wort,
                 'regal-treffer': index === aktiveSpalte && !!wort && k - 1 === fall,
               }"
@@ -379,7 +382,11 @@ function dreheGenus(schritt: 1 | -1): void {
 }
 
 .regal-tabelle th {
-  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.regal-tabelle tbody th {
+  white-space: nowrap;
 }
 
 .regal-tabelle caption {
@@ -423,6 +430,11 @@ function dreheGenus(schritt: 1 | -1): void {
 .regal-zeile td {
   font-weight: bold;
   background: var(--page-surface);
+}
+
+/* wide: the compartment of the word and two on each side */
+.regal-weit {
+  display: none;
 }
 
 /* narrow: only the compartment of the word and its neighbours */

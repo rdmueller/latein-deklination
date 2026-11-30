@@ -11,7 +11,7 @@ blocks:
         text: >-
           Im nächsten Saal steht ein römischer Kalenderstein. In seine Löcher steckten die Römer einen Stift für jeden
           Tag. Auf dem Schild steht *diēs*. Nach dieser Seite kannst du Wörter wie *diēs* (Tag) in allen Fällen bilden
-          und bestimmen. Du kennst schon das u-Fach von der Seite davor.
+          und bestimmen. Du brauchst dafür die Lernangabe mit dem Genitiv, wie auf der Seite davor.
       - type: figure
         image: images/schild-dies.svg
         alt: Ein römischer Kalenderstein mit Löchern für die Tage, darunter ein Schild mit dem Wort diēs.
@@ -156,22 +156,22 @@ blocks:
           - { left: "servus, servī", right: o-Fach }
         explanation: "Der Genitiv zeigt das Fach: -eī e-Fach, -ūs u-Fach, -is 3. Fach, -ae a-Fach, -ī o-Fach."
       - type: language-task
-        id: e-dekl-genitiv
-        task: Wähle den Genitiv Singular. Achte auf den Längenstrich.
+        id: e-dekl-dativ
+        task: Wähle den Dativ Singular. Achte auf den Längenstrich.
         languages: { source: de, target: la }
         mode: choice
         items:
-          - cue: "aciēs · Genitiv Singular"
+          - cue: "aciēs · Dativ Singular"
             target: "[aciēī]"
             distractors: [[acieī, aciēs]]
-          - cue: "spēs · Genitiv Singular"
+          - cue: "spēs · Dativ Singular"
             target: "[speī]"
             distractors: [[spēī, spem]]
-          - cue: "fidēs · Genitiv Singular"
+          - cue: "fidēs · Dativ Singular"
             target: "[fideī]"
             distractors: [[fidēī, fidem]]
         hint: "Steht vor der Endung ein Vokal oder ein Konsonant?"
-        explanation: "aciēī mit langem e nach dem Vokal i, speī und fideī mit kurzem e nach p und d."
+        explanation: "Der Dativ sieht aus wie der Genitiv: aciēī mit langem e nach dem Vokal i, speī und fideī mit kurzem e nach p und d."
       - type: language-task
         id: e-dekl-tabelle
         task: "Fülle die Singular-Formen von rēs (Sache) aus. Längenstriche musst du nicht schreiben."
@@ -209,9 +209,12 @@ blocks:
           - text: Akkusativ Plural
             correct: true
             info: "Ja: -ēs ist auch Akkusativ Plural."
-          - text: Vokativ Singular oder Plural
+          - text: Vokativ Singular
             correct: true
             info: "Ja: Der Vokativ ist gleich dem Nominativ."
+          - text: Vokativ Plural
+            correct: true
+            info: "Ja: auch im Plural gleich dem Nominativ."
         explanation: "rēs hat viele Möglichkeiten. Welche gemeint ist, zeigen Verb und Adjektiv im Satz."
       - type: language-task
         id: e-dekl-bilden
@@ -255,5 +258,4 @@ blocks:
       - type: text
         text: >-
           Dein Regal hat jetzt auch ein e-Fach. Am Kalenderstein war *diēs* Plural, weil der Führer von vielen Tagen
-          sprach. Im nächsten Saal steht ein Stadtmodell. Dort lernst du Wörter des 3. Fachs kennen, die sich ein
-          wenig anders verhalten.
+          sprach. Im nächsten Saal kehrst du zum 3. Fach zurück: Einige seiner Wörter verhalten sich ein wenig anders.

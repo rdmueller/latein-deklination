@@ -44,7 +44,7 @@ blocks:
           Nur wenige Wörter sind neutrum und enden auf *-ū*, wie *cornū* (Horn).
 
 
-          Im Regal steht *portus*: der Stamm *port-* im vollen Rahmen, die Endung im gestrichelten Rahmen. Drück die Pfeile ◀ ▶ bei Fall und Zahl. ▼ zeigt das Fach, ▶ den Fall, das Feld deiner Endung ist blau umrandet. Unter der Form steht, wo dieselbe Form noch vorkommt. Auf dem Handy siehst du nur das Fach deines Worts und seine Nachbarn. Die Formen von *cornū* stehen in den Tabellen.
+          Im Regal steht *portus*: der Stamm *port-* im vollen Rahmen, die Endung im gestrichelten Rahmen. Drück die Pfeile ◀ ▶ bei Fall und Zahl. ▼ zeigt das Fach, ▶ den Fall, das Feld deiner Endung ist blau umrandet. Unter der Form steht, wo dieselbe Form noch vorkommt. Das Regal zeigt das Fach deines Worts und die Fächer daneben, auf dem Handy nur die direkten Nachbarn. Die Formen von *cornū* stehen in den Tabellen.
       - type: vue-component
         id: regal-portus
         component: Regal
@@ -238,7 +238,7 @@ blocks:
           - cue: "genū · Nominativ Plural"
             target: genua
             mistakes:
-              - answer: genūs
+              - answer: genus
                 message: "genū ist neutrum: Nominativ Plural auf -a."
           - cue: "manus · Akkusativ Plural"
             target: manūs
@@ -270,4 +270,4 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Dein Regal hat jetzt ein u-Fach. Jetzt weißt du auch, was das zweite Schild am Hafenmodell sein kann: *portūs* heißt „des Hafens“ oder „die Häfen“. Im nächsten Saal hängt ein römischer Kalenderstein. Dort öffnest du das e-Fach.
+          Dein Regal hat jetzt ein u-Fach. Jetzt weißt du auch, was das zweite Schild am Hafenmodell sein kann: *portūs* kann „des Hafens“ heißen oder im Plural „die Häfen“ (Nominativ, Akkusativ oder Vokativ). Im nächsten Saal öffnest du das e-Fach.

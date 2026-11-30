@@ -12,7 +12,7 @@ blocks:
           Im nächsten Saal liegt ein römisches Rechenbrett mit Kugeln. Auf dem Schild steht *trēs* (drei). Daneben
           zeigt eine Tafel zwei Beispiele: *trēs puellae* (drei Mädchen) und *tria dōna* (drei Geschenke). Nach dieser
           Seite erkennst du die Grundzahlen bis zehn und die Ordnungszahlen und kannst ūnus, duo und trēs deklinieren.
-          Du brauchst dafür die KNG-Regel und die i-Stämme von der Seite davor.
+          Du brauchst dafür die KNG-Regel aus dem Kapitel „Stamm und Endung“ und die i-Stämme von der Seite davor.
       - type: figure
         image: images/schild-tres.svg
         alt: Ein Rechenbrett mit Kugeln auf drei Stangen, darunter ein Schild mit dem Wort trēs.
@@ -67,7 +67,7 @@ blocks:
           - [Akk., duōs, duās, duo]
           - [Abl., duōbus, duābus, duōbus]
       - type: table
-        caption: "trēs (drei): nur Plural, ein i-Stamm"
+        caption: "trēs (drei): nur Plural, Genitiv wie bei den i-Stämmen"
         header: [Fall, m. und f., n.]
         rows:
           - [Nom., trēs, tria]
@@ -95,7 +95,7 @@ blocks:
               **duo** hat eigene Endungen: *-ōbus*, *-ābus* im Dativ und Ablativ.
 
 
-              **trēs** ist ein i-Stamm: Genitiv *trium*.
+              **trēs** hat wie die i-Stämme den Genitiv auf *-ium*: *trium*.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -203,7 +203,7 @@ blocks:
         id: zahl-quattuor
         text: "quattuor wird dekliniert wie trēs."
         answer: false
-        hint: Schau auf die Farben im Zahlenstrahl.
+        hint: Schau, welche Zahlen im Zahlenstrahl eingerahmt sind.
         explanation: "Die Aussage stimmt nicht: quattuor bleibt immer gleich, wie alle Grundzahlen von vier bis zehn."
   - type: section
     id: rueckblick
@@ -212,5 +212,5 @@ blocks:
       - type: text
         text: >-
           Du kennst jetzt die Grundzahlen bis zehn, die Ordnungszahlen bis zum zehnten und die Formen von ūnus, duo und
-          trēs. Damit ist das Kapitel „Neue Fächer im Regal“ geschafft: Dein Regal hat jetzt ein u-Fach, ein e-Fach und
+          trēs. Am Rechenbrett weißt du jetzt, warum es *trēs puellae*, aber *tria dōna* heißt. Damit ist das Kapitel „Neue Fächer im Regal“ geschafft: Dein Regal hat jetzt ein u-Fach, ein e-Fach und
           die Sonderfälle des 3. Fachs. Im nächsten Kapitel geht es um Adjektive des 3. Fachs und um Adverbien.

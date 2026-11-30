@@ -42,8 +42,7 @@ blocks:
           Lateinischen bekommt das Adverb eine eigene Endung. Es wird nicht dekliniert: Es hat nur diese eine Form.
 
 
-          Du baust es aus dem Stamm des Adjektivs, wie im Regal aus festem Baustein und Endung. Den Stamm findest du
-          wie immer am Genitiv. Die Tabelle zeigt die drei Regeln und zwei Ausnahmen.
+          Du baust es aus dem Stamm des Adjektivs, wie im Regal aus festem Baustein und Endung. Den Stamm findest du am Genitiv, bei Adjektiven auf -er an der femininen Form (*pulchra*). Die Tabelle zeigt die drei Regeln und zwei Ausnahmen.
       - type: table
         caption: So baust du ein Adverb
         header: [Adjektiv, Adverb]
@@ -51,6 +50,7 @@ blocks:
           - ["a-/o-Deklination: laetus (froh)", "laet + **ē** → laetē"]
           - ["3. Deklination: fortis", "fort + **iter** → fortiter"]
           - ["3. Deklination: ācer, ācris", "ācr + **iter** → ācriter"]
+          - ["3. Deklination: vēlōx, vēlōcis (schnell)", "vēlōc + **iter** → vēlōciter"]
           - ["Stamm auf -nt-: prūdēns, prūdentis (klug)", "prūdent + **er** → prūdenter"]
           - ["Ausnahme: bonus", bene]
           - ["Ausnahme: facilis", facile]
@@ -71,14 +71,14 @@ blocks:
               fēlīcis*.
 
 
-              **Ausnahmen lernen:** Manche Adverbien bilden sich anders. Das Wörterbuch nennt sie.
+              **Ausnahmen lernen:** Manche Adverbien bilden sich anders. Das Wörterbuch nennt sie. *facile* ist außerdem das Neutrum von *facilis* (*dōnum facile*): Ob es zu einem Nomen gehört, zeigt der Satz.
   - type: section
     id: woerter
     title: Wörter für die Übungen
     blocks:
       - type: text
         text: >-
-          So sprichst du sie aus: c wie k, ae wie „ai“. Also *fēlīciter* wie „feeliikiter“. Ein Strich heißt: lang
+          So sprichst du sie aus: c wie k, ae wie „ai“. Also *vēlōciter* wie „wehlohkiter“. Ein Strich heißt: lang
           sprechen.
       - type: vocabulary
         caption: Wörter für die Übungen
@@ -96,24 +96,24 @@ blocks:
         id: adv-erkennen
         text: Welche Wörter sind Adverbien? Kreuze alle an.
         options:
-          - text: miserē
+          - text: celeriter
             correct: true
-            info: "Ja: Stamm miser- und -ē."
-          - text: misera
+            info: "Ja: Stamm celer- und -iter."
+          - text: celerī
             correct: false
-            info: "Nein: Das ist eine Form des Adjektivs (feminin Singular oder Neutrum Plural)."
-          - text: fēlīciter
+            info: "Nein: Das ist eine Form des Adjektivs (Dativ oder Ablativ Singular)."
+          - text: ācriter
             correct: true
-            info: "Ja: Stamm fēlīc- und -iter."
-          - text: fēlīcis
+            info: "Ja: Stamm ācr- und -iter."
+          - text: ācris
             correct: false
-            info: "Nein: Das ist der Genitiv des Adjektivs."
-          - text: sapienter
+            info: "Nein: Das ist eine Form des Adjektivs (feminin oder Genitiv)."
+          - text: prūdenter
             correct: true
             info: "Ja: Stamm auf -nt- und -er."
-          - text: pulchrae
+          - text: prūdentis
             correct: false
-            info: "Nein: Das ist eine Form des Adjektivs, kein Adverb auf -ē."
+            info: "Nein: Das ist der Genitiv des Adjektivs."
         explanation: "Adverbien, die von Adjektiven gebildet werden, enden meist auf -ē, -iter oder -er (Stamm auf -nt-) und passen zu keinem Nomen."
       - type: language-task
         id: adv-waehlen
@@ -121,20 +121,17 @@ blocks:
         languages: { source: de, target: la }
         mode: choice
         items:
-          - cue: "ein schöner Tempel (Nominativ)"
-            target: "templum [pulchrum]"
-            distractors: [[pulchrē, pulcher]]
-          - cue: "Wie singen sie? schön"
-            target: "[pulchrē]"
-            distractors: [[pulchrum, pulchra]]
-          - cue: "eine glückliche Frau (Nominativ)"
-            target: "fēmina [fēlīx]"
-            distractors: [[fēlīciter, fēlīcis]]
-          - cue: "Wie leben sie? glücklich"
-            target: "[fēlīciter]"
-            distractors: [[fēlīx, fēlīcī]]
+          - cue: "ein trauriger Bauer (Nominativ)"
+            target: "agricola [trīstis]"
+            distractors: [[trīste, trīstem]]
+          - cue: "ein langer Weg (Nominativ)"
+            target: "via [longa]"
+            distractors: [[longē, longus]]
+          - cue: "Wie kämpfen sie? tapfer"
+            target: "[fortiter]"
+            distractors: [[fortis, fortī]]
         hint: "Gehört das Wort zu einem Nomen, oder sagt es, wie etwas geschieht?"
-        explanation: "Zum Nomen gehört das Adjektiv (pulchrum, fēlīx). Wie etwas geschieht, sagt das Adverb (pulchrē, fēlīciter)."
+        explanation: "Zum Nomen gehört das Adjektiv (trīstis, longa). Wie etwas geschieht, sagt das Adverb (fortiter)."
       - type: language-task
         id: adv-bilden
         task: "Bilde das Adverb. Längenstriche musst du nicht schreiben."

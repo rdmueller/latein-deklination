@@ -20,25 +20,25 @@ blocks:
         licence: CC-BY-4.0
       - type: single-choice
         id: i-einstieg
-        text: "Der Genitiv Plural von rēx heißt rēgum. Was ist bei urbium anders?"
+        text: "Nach dem Muster rēx, rēgum müsste es bei urbs, urbis im Genitiv Plural urbum heißen. Auf dem Schild steht aber urbium. Was schließt du daraus?"
         options:
-          - text: Vor -um steht ein i.
+          - text: Das Schild hat einen Fehler.
+            correct: false
+            info: "Nein: urbium ist richtig."
+          - text: Manche Wörter des 3. Fachs haben im Genitiv Plural -ium.
             correct: true
-            info: "Genau: urb-ium statt urb-um. Wann das passiert, lernst du jetzt."
-          - text: Die Endung ist -bium.
+            info: "Genau: urb-ium statt urb-um."
+          - text: urbs gehört gar nicht ins 3. Fach.
             correct: false
-            info: "Das b gehört zum Stamm urb-, wie der Genitiv urbis zeigt."
-          - text: Es ist ein Singular.
-            correct: false
-            info: "urbium heißt „der Städte“, also Plural."
-        explanation: "Einige Wörter des 3. Fachs haben im Genitiv Plural -ium statt -um."
+            info: "Doch: Der Genitiv urbis auf -is zeigt das 3. Fach."
+        explanation: "Welche Wörter -ium haben, lernst du jetzt."
   - type: section
     id: erklaerung
     title: Zwei Gruppen im 3. Fach mit -ium
     blocks:
       - type: text
         text: >-
-          Im Regal bekommt das 3. Fach zwei neue Teile. **Mischstämme** haben im Genitiv Plural *-ium*, sonst die
+          Im Regal bekommt das 3. Fach zwei neue Teile. Ihre Wörter heißen **i-Stämme**, weil in einigen Endungen ein *i* steht. **Mischstämme** haben im Genitiv Plural *-ium*, sonst die
           Endungen von *rēx*. Du erkennst sie so: Nominativ und Genitiv haben gleich viele Silben und enden auf *-is*
           oder *-ēs* (*cīvis, cīvis* Bürger), oder der Genitiv hat eine Silbe mehr als der Nominativ und der Stamm endet auf zwei Konsonanten (*urbs, urb-is*).
 
@@ -48,7 +48,7 @@ blocks:
 
 
           Im Regal steht *urbs*. Drück die Pfeile ◀ ▶ bei Fall und Zahl. ▼ zeigt das Fach, ▶ den Fall, das Feld deiner
-          Endung ist blau umrandet. Vergleiche im Plural das Fach von *urbs* mit dem Fach von *rēx* daneben.
+          Endung ist blau umrandet. Vergleiche im Plural das Fach von *urbs* mit dem Fach von *rēx* links daneben.
       - type: vue-component
         id: regal-urbs
         component: Regal
@@ -170,7 +170,7 @@ blocks:
           - text: "rēx, rēgis"
             correct: false
             info: "Nein: Vor -is steht nur ein Konsonant. Also rēgum."
-        explanation: "hostium, montium, noctium; aber patrum, mercātōrum, rēgum."
+        explanation: "hostis, mōns und nox haben -ium; pater, mercātor und rēx bleiben bei -um."
       - type: matching
         id: i-genitiv-plural
         text: Ordne jedem Wort seinen Genitiv Plural zu.
@@ -244,7 +244,7 @@ blocks:
             target: hostium
             mistakes:
               - answer: hostum
-                message: "hostis, hostis hat gleich viele Silben und endet auf -is: Genitiv Plural -ium."
+                message: "Gleich viele Silben, Nominativ auf -is: Genitiv Plural -ium."
         hint: "Erst den Stamm aus dem Genitiv, dann prüfen: Gehört das Wort zu einer der beiden Gruppen?"
         explanation: "montium, noctem, arte, hostium."
       - type: true-false
@@ -252,12 +252,11 @@ blocks:
         text: Im 3. Fach endet der Genitiv Plural immer auf -um.
         answer: false
         hint: Denk an das zweite Schild am Stadtmodell.
-        explanation: "Die Aussage stimmt nicht: Mischstämme und Neutra auf -e, -al, -ar haben -ium, zum Beispiel urbium."
+        explanation: "Die Aussage stimmt nicht: Die i-Stämme haben -ium, zum Beispiel urbium."
   - type: section
     id: rueckblick
     title: Die wichtigsten Sonderfälle des 3. Fachs
     blocks:
       - type: text
         text: >-
-          Jetzt kennst du auch die Sonderfälle des 3. Fachs: Mischstämme haben im Genitiv Plural -ium, die Neutra auf -e, -al, -ar dazu den Ablativ auf -ī und den Plural auf -ia. Im nächsten Saal liegt ein Rechenbrett. Dort lernst du die lateinischen Zahlwörter, und eines
-          davon ist selbst ein i-Stamm.
+          Jetzt kennst du auch die Sonderfälle des 3. Fachs: Mischstämme haben im Genitiv Plural -ium, die Neutra auf -e, -al, -ar dazu den Ablativ auf -ī und den Plural auf -ia. Das Schild am Stadtmodell zeigt also: *urbs* ist ein Mischstamm. Im nächsten Saal geht es um Zahlen.

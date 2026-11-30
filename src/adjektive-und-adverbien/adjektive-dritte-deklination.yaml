@@ -9,9 +9,8 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Im nächsten Saal hängt ein Siegerkranz aus Lorbeer. Auf dem Schild steht *mīles fortis*: ein tapferer Soldat.
-          Nach dieser Seite kannst du Adjektive wie *fortis* bilden und zum passenden Nomen stellen. Du brauchst dafür
-          die Adjektive auf -us, -a, -um und die i-Stämme aus dem Kapitel „Neue Fächer im Regal“.
+          Im nächsten Saal hängt ein Siegerkranz aus Lorbeer. Auf dem Schild steht *mīles fortis*.
+          Nach dieser Seite kannst du Adjektive wie *fortis* bilden und zum passenden Nomen stellen. Du brauchst dafür die Adjektive auf -us, -a, -um aus dem Kapitel „Stamm und Endung“ und die i-Stämme aus dem Kapitel „Neue Fächer im Regal“.
       - type: figure
         image: images/schild-fortis.svg
         alt: Ein Siegerkranz aus Lorbeer, darunter ein Schild mit den Wörtern mīles fortis.
@@ -44,7 +43,7 @@ blocks:
           einer Form für alle. Bei den einendigen steht der Genitiv dabei: Er zeigt den Stamm.
 
 
-          Fast alle diese Adjektive bekommen die Endungen der i-Stämme: Ablativ Singular *-ī*, Genitiv Plural *-ium*, Neutrum
+          Fast alle diese Adjektive bekommen die Endungen der Neutra auf -e, -al, -ar: Ablativ Singular *-ī*, Genitiv Plural *-ium*, Neutrum
           Plural *-ia*. Im Regal steht *fortis*. Dreh jetzt auch am Regler **Geschlecht (Genus)**: Maskulin und feminin
           sind gleich, das Neutrum wechselt ins Fach der Neutra.
       - type: vue-component
@@ -248,4 +247,4 @@ blocks:
       - type: text
         text: >-
           Du kannst jetzt Adjektive mit drei, zwei oder einer Endung erkennen und bilden und sie nach der KNG-Regel zu
-          jedem Nomen stellen. Im letzten Saal zeigt ein Relief ein Wagenrennen. Dort machst du aus Adjektiven Adverbien.
+          jedem Nomen stellen. Am Siegerkranz heißt *mīles fortis* „ein tapferer Soldat“: fortis steht maskulin wie mīles. Im letzten Saal machst du aus Adjektiven Adverbien.

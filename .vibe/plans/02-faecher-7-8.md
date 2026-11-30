@@ -4,11 +4,11 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Increment: faecher-7-8
@@ -80,6 +80,13 @@ Keine Wiederholungsseite nötig: alle Voraussetzungen stehen in Kapitel 1 oder f
 - k-i-n: Stamm animāl- (langes ā außer Nom./Akk./Vok. Sg.); mare nicht im Gen. Pl. abfragen (marium selten). Der Datensatz passt auch für das Neutrum der Adjektive der 3. Dekl.
 - k-i-adj: Ausnahmen mit Abl. -e/Gen. Pl. -um (vetus, dīves, pauper, prīnceps, Komparativ) meiden oder nennen.
 - impetus nicht im Gen./Dat./Abl. Pl. abfragen.
+
+### Prüfungen (was behoben wurde)
+
+- Musterseite: siehe Checkpoint (b).
+- Fachprüfung Kap. 2+3: -ēs fünfmal, Mischstamm-Regel mit Silbenbedingung, celerum, Ablativ -ī nur für Nomen der Seite, uni als Fehlerform, KNG-Aufgaben ohne Endungsgleichheit, Adverb-Regel „meist“, laetē/laetae „sehen gleich aus“, misera alle Möglichkeiten, Ordnungszahlen-Zuordnung, „Adjektive aller Fächer“ korrigiert (auch App-Intro).
+- Lernenden-Check Kap. 2+3: i-Stamm definiert und überall gleich verwendet, Regal zeigt nur Fach ± 2 (Handy ± 1), Zeilentitel ohne Umbruch, Mischstämme neben dem 3. Fach (m., f.) für den Vergleich, Nominativ eines „–“-Fachs als ganzer Block, Einstiege nicht per Augenschein lösbar, Schilder im Rückblick aufgelöst, keine doppelten Saal-Sätze, Rückverweise auf das richtige Kapitel, Adverbseite ohne vorab sichtbare Lösungen, vēlōx als Regel für einendige Adjektive, facile als Adjektiv und Adverb erklärt, genus als Fehlerform.
+- Bleibt (Laufzeit): Zuordnen-, Wahl- und Tabellenaufgaben nennen bei falscher Antwort keinen Grund; Bildeformen der Zahlwörter stehen in den Tabellen derselben Seite.
 
 ### Quellen
 
@@ -198,9 +205,9 @@ Keine Wiederholungsseite nötig: alle Voraussetzungen stehen in Kapitel 1 oder f
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
       Creator: Musterseite u-Deklination: Ja, freigegeben – mit einer Korrektur, dann die übrigen fünf Seiten nach diesem Muster.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
 
