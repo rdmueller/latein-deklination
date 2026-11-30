@@ -51,13 +51,11 @@ Bild: Ein Modell eines Hafens mit einem Schiff, darunter zwei Schilder mit den W
 
 ### Ein neues Fach mit dem Genitiv auf -ūs
 
-Im Regal kommt ein neues Fach dazu: das u-Fach. Hinein kommen die Wörter mit dem Genitiv auf *-ūs*: *portus, portūs m.* Die meisten enden im Nominativ auf *-us* wie *dominus*. Darum zeigt erst der Genitiv das Fach: *dominus, dominī* gehört ins o-Fach, *portus, portūs* ins u-Fach. Die meisten Wörter im u-Fach sind maskulin. Wenige sind neutrum und enden auf *-ū*, wie *cornū* (Horn).
+Im Regal kommt ein neues Fach dazu: das u-Fach. Hinein kommen die Wörter mit dem Genitiv auf *-ūs*: *portus, portūs m.* Die meisten enden im Nominativ auf *-us* wie *dominus*. Darum zeigt erst der Genitiv das Fach: *dominus, dominī* gehört ins o-Fach, *portus, portūs* ins u-Fach. Die meisten Wörter im u-Fach sind maskulin. Nur wenige Wörter sind neutrum und enden auf *-ū*, wie *cornū* (Horn).
 
-Drück die Pfeile ◀ ▶ bei Fall und Zahl. Im ersten Regal steht *portus*, im zweiten *cornū*. Achte darauf, wo *portūs* überall steht.
+Im Regal steht *portus*: der Stamm *port-* im vollen Rahmen, die Endung im gestrichelten Rahmen. Drück die Pfeile ◀ ▶ bei Fall und Zahl. ▼ zeigt das Fach, ▶ den Fall, das Feld deiner Endung ist blau umrandet. Unter der Form steht, wo dieselbe Form noch vorkommt. Auf dem Handy siehst du nur das Fach deines Worts und seine Nachbarn. Die Formen von *cornū* stehen in den Tabellen.
 
 Interaktiv: Das Regal zeigt das u-Fach mit portus, portūs (Hafen), Stamm port-, maskulin. Singular: portus, portūs, portuī, portum, portū, portus. Plural: portūs, portuum, portibus, portūs, portibus, portūs.
-
-Interaktiv: Das Regal zeigt das u-Fach mit cornū, cornūs (Horn), Stamm corn-, neutrum. Singular: cornū, cornūs, cornū, cornū, cornū, cornū. Plural: cornua, cornuum, cornibus, cornua, cornibus, cornua.
 
 Zum Nachlesen: Singular:
 - Fall | portus (m.) | cornū (n.)
@@ -81,9 +79,9 @@ Zum Nachlesen: Plural:
 
 **Merke: Merke**
 
-**-us oder -ūs:** *portus* ist Nominativ oder Vokativ Singular. *portūs* kann Genitiv Singular sein, aber auch Nominativ, Akkusativ oder Vokativ Plural. Ohne Längenstrich entscheidet der Satz. Bei *portus* findest du im Dativ und Ablativ Plural auch *portubus*.
+**-us oder -ūs:** *portus* ist Nominativ oder Vokativ Singular. *-ūs* steht im Fach für -us viermal: einmal im Singular, dreimal im Plural. Ohne Längenstrich entscheidet der Satz. Bei *portus* findest du im Dativ und Ablativ Plural auch *portubus*.
 
-**-us im o-Fach und im u-Fach:** Der Nominativ sieht gleich aus. Erst der Genitiv in der Lernangabe zeigt das Fach: *-ī* oder *-ūs*.
+**cornū:** Bei den Neutra auf -ū ist *-ūs* nur Genitiv Singular.
 
 **Geschlecht:** Die Wörter auf -us im u-Fach sind meist maskulin. Eine wichtige Ausnahme ist *manus* (Hand): Sie ist feminin.
 
@@ -117,18 +115,18 @@ Vokabeln (Latein – Deutsch): Wörter für die Übungen
 
 ### Das u-Fach steht
 
-Dein Regal hat jetzt ein u-Fach. Du erkennst seine Wörter am Genitiv auf -ūs und nennst bei Wörtern auf -us für *-ūs* alle vier Möglichkeiten. Bei *cornū* ist *cornūs* nur Genitiv Singular. Im nächsten Saal hängt ein römischer Kalenderstein. Dort öffnest du das e-Fach.
+Dein Regal hat jetzt ein u-Fach. Jetzt weißt du auch, was das zweite Schild am Hafenmodell sein kann: *portūs* heißt „des Hafens“ oder „die Häfen“. Im nächsten Saal hängt ein römischer Kalenderstein. Dort öffnest du das e-Fach.
 
 ### Aufgabe u-dekl-einstieg
 
-- Aufgabe: Vergleiche die Schilder portus und portūs. Was unterscheidet die beiden Wörter?
+- Aufgabe: Im Wörterbuch steht: portus, portūs m. (der Hafen). Welches der beiden Schilder zeigt den Genitiv Singular?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Gar nichts, es ist zweimal dasselbe Wort. – Fast: Die Buchstaben sind gleich, aber ein Zeichen ist anders.
-  - ✓ Der Längenstrich: Im zweiten Wort ist das u lang. – Genau: portus mit kurzem u, portūs mit langem ū. Dieser kleine Strich zeigt eine andere Form: einen anderen Fall oder eine andere Zahl.
-  - ✗ Das zweite Wort ist ein Name. – Nein: Beide Schilder zeigen dasselbe Nomen, nur in verschiedenen Formen.
-- Lösung: Der Längenstrich: Im zweiten Wort ist das u lang.
-- Erklärung: portus ist Nominativ oder Vokativ Singular. Was portūs sein kann, siehst du gleich im neuen Fach.
+  - ✗ portus – portus ist die erste Form der Lernangabe, also der Nominativ.
+  - ✓ portūs – Genau: Die zweite Form der Lernangabe ist der Genitiv. Nur der Längenstrich unterscheidet ihn vom Nominativ.
+  - ✗ Keines von beiden – Doch: Die Lernangabe nennt Nominativ und Genitiv.
+- Lösung: portūs
+- Erklärung: portūs ist Genitiv Singular, kann aber noch mehr sein. Das siehst du gleich im neuen Fach.
 - Link: [../?via=tutor#u-dekl-einstieg](../?via=tutor#u-dekl-einstieg)
 
 ### Aufgabe u-dekl-fach
@@ -142,7 +140,7 @@ Dein Regal hat jetzt ein u-Fach. Du erkennst seine Wörter am Genitiv auf -ūs u
   - ✗ fāgus, fāgī – Nein: Genitiv auf -ī, also o-Fach.
   - ✓ flūctus, flūctūs – Ja: Genitiv auf -ūs.
 - Lösung: cursus, cursūs; impetus, impetūs; flūctus, flūctūs
-- Erklärung: Alle fünf enden im Nominativ auf -us. Das Fach zeigt erst der Genitiv.
+- Erklärung: cursus, impetus und flūctus haben den Genitiv auf -ūs, amīcus und fāgus auf -ī.
 - Link: [../?via=tutor#u-dekl-fach](../?via=tutor#u-dekl-fach)
 
 ### Aufgabe u-dekl-zuordnen
@@ -155,18 +153,18 @@ Dein Regal hat jetzt ein u-Fach. Du erkennst seine Wörter am Genitiv auf -ūs u
 
 ### Aufgabe u-dekl-tabelle
 
-- Aufgabe: Fülle die Formen von flūctus (Welle) aus. Längenstriche musst du nicht schreiben.
+- Aufgabe: Fülle die Plural-Formen von flūctus (Welle) aus. Längenstriche musst du nicht schreiben.
 - Antwortformat: die Lücken der Tabelle auf Latein füllen
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung falsch, Akzente egal, Bindestrich falsch, Apostroph falsch, Satzzeichen falsch
 - Einträge (Vorgabe → Lösung):
-1. Nom. · flūctus · flūctūs
-2. Gen. · flūctūs · flūctuum
-3. Dat. · flūctuī · flūctibus
-4. Akk. · flūctum · flūctūs
-5. Abl. · flūctū · flūctibus
-6. Vok. · flūctus · flūctūs
-- Tipp der App: Stamm flūct-, dann die Endungen aus dem u-Fach (-us).
-- Erklärung: Im Plural steht flūctūs dreimal: Nominativ, Akkusativ und Vokativ.
+1. Nominativ · flūctūs
+2. Genitiv · flūctuum
+3. Dativ · flūctibus
+4. Akkusativ · flūctūs
+5. Ablativ · flūctibus
+6. Vokativ · flūctūs
+- Tipp der App: Der Stamm flūct- bleibt. flūctus steht im u-Fach, nicht im o-Fach: Genitiv Plural also nicht auf -ōrum.
+- Erklärung: Im Plural steht flūctūs dreimal: Nominativ, Akkusativ und Vokativ. Dativ und Ablativ: flūctibus.
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#u-dekl-tabelle](../?via=tutor#u-dekl-tabelle)
 
@@ -192,13 +190,13 @@ Dein Regal hat jetzt ein u-Fach. Du erkennst seine Wörter am Genitiv auf -ūs u
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung falsch, Akzente egal, Bindestrich falsch, Apostroph falsch, Satzzeichen falsch
 - Einträge (Vorgabe → Lösung):
 1. adventus · Dativ Singular → adventuī
-     - adventō: -ō ist der Dativ im o-Fach. adventus, adventūs steht im u-Fach: Dativ -uī.
+     - advento: -ō ist der Dativ im o-Fach. adventus, adventūs steht im u-Fach: Dativ -uī.
 2. cursus · Genitiv Plural → cursuum
-     - cursōrum: -ōrum gehört ins o-Fach. Im u-Fach endet der Genitiv Plural auf -uum.
+     - cursorum: -ōrum gehört ins o-Fach. Im u-Fach endet der Genitiv Plural auf -uum.
 3. genū · Nominativ Plural → genua
-     - genūs: genū ist neutrum: Der Nominativ Plural endet auf -a, also genua.
+     - genūs: genū ist neutrum: Nominativ Plural auf -a.
 4. manus · Akkusativ Plural → manūs
-     - manōs: -ōs gehört ins o-Fach. manus, manūs steht im u-Fach: Akkusativ Plural -ūs.
+     - manos: -ōs gehört ins o-Fach. manus, manūs steht im u-Fach: Akkusativ Plural -ūs.
 - Tipp der App: Nimm den Stamm (Genitiv ohne -ūs) und hänge die Endung aus dem u-Fach an.
 - Erklärung: adventuī, cursuum, genua, manūs.
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
@@ -211,9 +209,9 @@ Dein Regal hat jetzt ein u-Fach. Du erkennst seine Wörter am Genitiv auf -ūs u
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung falsch, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen falsch
 - Einträge (Vorgabe → Lösung):
 1. manus (Nom.) · klein → manus parva
-2. senātus (Nom.) · groß → senātus magnus
+2. flūctūs (Nom. Pl.) · groß → flūctūs magnī
 3. genū (Nom.) · lang → genū longum
-- Tipp der App: Schau in der Wörterliste und im Merke-Kasten nach dem Geschlecht, nicht auf die Endung.
-- Erklärung: manus ist feminin, senātus maskulin, genū neutrum. Das Adjektiv nimmt dieses Geschlecht.
+- Tipp der App: Welches Geschlecht hat das Nomen, und steht es im Singular oder Plural?
+- Erklärung: manus ist feminin (parva), flūctūs maskulin Plural (magnī), genū neutrum (longum).
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#u-dekl-kng](../?via=tutor#u-dekl-kng)
