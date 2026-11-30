@@ -1,0 +1,265 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "3. Deklination: i-Stämme"
+description: "Sonderfälle im 3. Fach: Mischstämme wie urbs, urbium und Neutra wie mare, marī erkennen und bilden."
+competencies: [dritte-deklination-i-staemme]
+blocks:
+  - type: section
+    id: einstieg
+    title: "Am Stadtmodell: ein i zu viel?"
+    blocks:
+      - type: text
+        text: >-
+          Im nächsten Saal steht das Modell einer römischen Stadt. Auf den Schildern stehen *urbs* (Stadt) und *urbium*
+          (der Städte). Nach dieser Seite erkennst du Wörter des 3. Fachs, die sich ein wenig anders verhalten, und
+          kannst sie bilden. Du brauchst dafür das 3. Fach mit *rēx, rēgis* aus dem Kapitel „Stamm und Endung“.
+      - type: figure
+        image: images/schild-urbium.svg
+        alt: Ein Stadtmodell mit Häusern und einem Tempel, darunter zwei Schilder mit den Wörtern urbs und urbium.
+        caption: Die beiden Schilder am Stadtmodell.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: i-einstieg
+        text: "Der Genitiv Plural von rēx heißt rēgum. Was ist bei urbium anders?"
+        options:
+          - text: Vor -um steht ein i.
+            correct: true
+            info: "Genau: urb-ium statt urb-um. Wann das passiert, lernst du jetzt."
+          - text: Die Endung ist -bium.
+            correct: false
+            info: "Das b gehört zum Stamm urb-, wie der Genitiv urbis zeigt."
+          - text: Es ist ein Singular.
+            correct: false
+            info: "urbium heißt „der Städte“, also Plural."
+        explanation: "Einige Wörter des 3. Fachs haben im Genitiv Plural -ium statt -um."
+  - type: section
+    id: erklaerung
+    title: Zwei Gruppen im 3. Fach mit -ium
+    blocks:
+      - type: text
+        text: >-
+          Im Regal bekommt das 3. Fach zwei neue Teile. **Mischstämme** haben im Genitiv Plural *-ium*, sonst die
+          Endungen von *rēx*. Du erkennst sie so: Nominativ und Genitiv haben gleich viele Silben und enden auf *-is*
+          oder *-ēs* (*cīvis, cīvis* Bürger), oder der Stamm endet auf zwei Konsonanten (*urbs, urb-is*).
+
+
+          **Neutra auf -e, -al, -ar** (*mare, maris* Meer) haben außerdem den Ablativ Singular auf *-ī* und den Plural
+          auf *-ia*.
+
+
+          Im Regal steht *urbs*. Drück die Pfeile ◀ ▶ bei Fall und Zahl. ▼ zeigt das Fach, ▶ den Fall, das Feld deiner
+          Endung ist blau umrandet. Vergleiche im Plural das Fach von *urbs* mit dem Fach von *rēx* daneben.
+      - type: vue-component
+        id: regal-urbs
+        component: Regal
+        props:
+          faecher: { data: faecher }
+          zeigen: [a, o-mf, o-n, k-mf, k-n, u-mf, u-n, e, k-mix, k-i-n]
+          kasus: [Nominativ, Genitiv, Dativ, Akkusativ, Ablativ, Vokativ]
+          kasusKurz: [Nom., Gen., Dat., Akk., Abl., Vok.]
+          wort:
+            stamm: urb
+            bedeutung: Stadt
+            varianten:
+              - { genus: f, fach: k-mix, nominativ: urbs }
+          texte:
+            fall: Fall (Kasus)
+            spalteFall: Fall
+            zahl: Zahl (Numerus)
+            geschlecht: Geschlecht (Genus)
+            zurueck: zurück
+            weiter: weiter
+            singular: Singular
+            plural: Plural
+            genera: [maskulin, feminin, neutrum]
+            genusFest: steht im Wörterbuch fest
+            form: Die Form
+            stamm: Stamm
+            endung: Endung
+            ohneEndung: Diese Form hat keine Endung.
+            lernform: "Diese Form zeigt den Stamm nicht: Lerne sie mit dem Genitiv."
+            ansage: "{form}: {kasus} {numerus}, {genus}."
+            gleich: "Dieselbe Form auch: {liste}."
+            einzig: Diese Form gibt es in diesem Fach nur einmal.
+            regal: "Das Regal: {numerus}"
+            kommtSpaeter: kommt später
+            wieNom: wie Nom.
+            nomLernen: Nom. lernen
+            ohneWort: Hier steht bald ein Wort.
+        nojs: |
+          Das Regal zeigt das 3. Fach (Mischstämme) mit urbs, urbis (Stadt), Stamm urb-, feminin.
+
+          Singular: urbs, urbis, urbī, urbem, urbe, urbs. Plural: urbēs, urbium, urbibus, urbēs, urbibus, urbēs.
+      - type: table
+        caption: "Zum Nachlesen: Singular"
+        header: [Fall, urbs (f.), mare (n.)]
+        rows:
+          - [Nom., urbs, mare]
+          - [Gen., "urb**is**", "mar**is**"]
+          - [Dat., "urb**ī**", "mar**ī**"]
+          - [Akk., "urb**em**", mare]
+          - [Abl., "urb**e**", "mar**ī**"]
+          - [Vok., urbs, mare]
+      - type: table
+        caption: "Zum Nachlesen: Plural"
+        header: [Fall, urbs (f.), mare (n.)]
+        rows:
+          - [Nom., "urb**ēs**", "mar**ia**"]
+          - [Gen., "urb**ium**", "mar**ium**"]
+          - [Dat., "urb**ibus**", "mar**ibus**"]
+          - [Akk., "urb**ēs**", "mar**ia**"]
+          - [Abl., "urb**ibus**", "mar**ibus**"]
+          - [Vok., "urb**ēs**", "mar**ia**"]
+  - type: section
+    id: merke
+    title: Stolpersteine bei den i-Stämmen
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              **Gleich viele Silben reicht nicht:** Die Wörter müssen im Nominativ auch auf -is oder -ēs enden.
+              *pater, patris* hat zwar gleich viele Silben, endet aber auf -er: Genitiv Plural *patrum*.
+
+
+              **Ein Konsonant reicht nicht:** Bei *rēx, rēg-is* steht vor -is nur ein Konsonant: *rēgum*.
+
+
+              **Ablativ auf -ī:** nur bei den Neutra auf -e, -al, -ar. *urbs* hat den Ablativ *urbe*.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du sie aus: Ein Strich heißt: lang sprechen. Bei *animal* ist das a vor dem l nur im Nominativ
+          kurz, sonst lang: *animālis*.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: hostis, forms: [hostis], gender: m, source: der Feind }
+          - { target: mōns, forms: [montis], gender: m, source: der Berg }
+          - { target: nox, forms: [noctis], gender: f, source: die Nacht }
+          - { target: pars, forms: [partis], gender: f, source: der Teil }
+          - { target: ars, forms: [artis], gender: f, source: die Kunst }
+          - { target: animal, forms: [animālis], gender: n, source: das Lebewesen }
+  - type: section
+    id: uebung
+    title: i-Stämme erkennen und bilden
+    blocks:
+      - type: multiple-choice
+        id: i-erkennen
+        text: Welche Wörter haben den Genitiv Plural auf -ium? Prüfe die Regel an der Lernangabe und kreuze alle an.
+        options:
+          - text: "hostis, hostis"
+            correct: true
+            info: "Ja: gleich viele Silben und Nominativ auf -is."
+          - text: "pater, patris"
+            correct: false
+            info: "Nein: gleich viele Silben, aber Nominativ auf -er. Also patrum."
+          - text: "mōns, montis"
+            correct: true
+            info: "Ja: Der Stamm mont- endet auf zwei Konsonanten."
+          - text: "mercātor, mercātōris"
+            correct: false
+            info: "Nein: Vor -is steht nur ein Konsonant. Also mercātōrum."
+          - text: "nox, noctis"
+            correct: true
+            info: "Ja: Der Stamm noct- endet auf zwei Konsonanten."
+          - text: "rēx, rēgis"
+            correct: false
+            info: "Nein: Vor -is steht nur ein Konsonant. Also rēgum."
+        explanation: "hostium, montium, noctium; aber patrum, mercātōrum, rēgum."
+      - type: matching
+        id: i-genitiv-plural
+        text: Ordne jedem Wort seinen Genitiv Plural zu.
+        pairs:
+          - { left: "pars, partis", right: partium }
+          - { left: "māter, mātris", right: mātrum }
+          - { left: "ars, artis", right: artium }
+          - { left: "homō, hominis", right: hominum }
+        distractors: [partum, mātrium]
+        explanation: "pars und ars: Stamm auf zwei Konsonanten, also -ium."
+      - type: language-task
+        id: i-tabelle
+        task: "Fülle die Plural-Formen von animal (Lebewesen, n.) aus. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok }
+        table:
+          caption: animal, animālis n. im Plural
+          header: [Fall, Form]
+          rows:
+            - [Nominativ, "[animālia]"]
+            - [Genitiv, "[animālium]"]
+            - [Dativ, "[animālibus]"]
+            - [Akkusativ, "[animālia]"]
+            - [Ablativ, "[animālibus]"]
+            - [Vokativ, "[animālia]"]
+        hint: "Stamm animāl- aus dem Genitiv. animal ist ein Neutrum auf -al."
+        explanation: "Neutra auf -al: Nominativ, Akkusativ und Vokativ Plural auf -ia, Genitiv Plural auf -ium."
+      - type: multiple-choice
+        id: i-alle
+        text: "Bestimme animālī (animal heißt Lebewesen). Kreuze alle Möglichkeiten an."
+        options:
+          - text: Dativ Singular
+            correct: true
+            info: "Ja: dem Lebewesen."
+          - text: Nominativ Plural
+            correct: false
+            info: "Nein: Nominativ Plural ist animālia."
+          - text: Ablativ Singular
+            correct: true
+            info: "Ja: Neutra auf -al haben den Ablativ auf -ī."
+          - text: Genitiv Singular
+            correct: false
+            info: "Nein: Genitiv Singular ist animālis."
+        explanation: "animālī ist Dativ oder Ablativ Singular. Beim Ablativ auf -ī unterscheidet sich animal von urbs."
+      - type: language-task
+        id: i-bilden
+        task: "Bilde die Form. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok }
+        items:
+          - cue: "mōns · Genitiv Plural"
+            target: montium
+            mistakes:
+              - answer: montum
+                message: "Der Stamm mont- endet auf zwei Konsonanten: Genitiv Plural -ium."
+              - answer: monsium
+                message: "Nimm den Stamm aus dem Genitiv montis: mont-."
+          - cue: "nox · Akkusativ Singular"
+            target: noctem
+            mistakes:
+              - answer: noxem
+                message: "Der Stamm kommt aus dem Genitiv noctis: noct-."
+          - cue: "ars · Ablativ Singular"
+            target: arte
+            mistakes:
+              - answer: arti
+                message: "Den Ablativ auf -ī haben nur die Neutra auf -e, -al, -ar. ars hat arte."
+          - cue: "hostis · Genitiv Plural"
+            target: hostium
+            mistakes:
+              - answer: hostum
+                message: "hostis, hostis hat gleich viele Silben und endet auf -is: Genitiv Plural -ium."
+        hint: "Erst den Stamm aus dem Genitiv, dann prüfen: Gehört das Wort zu einer der beiden Gruppen?"
+        explanation: "montium, noctem, arte, hostium."
+      - type: true-false
+        id: i-regel
+        text: Im 3. Fach endet der Genitiv Plural immer auf -um.
+        answer: false
+        hint: Denk an das zweite Schild am Stadtmodell.
+        explanation: "Die Aussage stimmt nicht: Mischstämme und Neutra auf -e, -al, -ar haben -ium, zum Beispiel urbium."
+  - type: section
+    id: rueckblick
+    title: Das 3. Fach ist vollständig
+    blocks:
+      - type: text
+        text: >-
+          Jetzt kennst du auch die Sonderfälle des 3. Fachs: Bei Mischstämmen und Neutra auf -e, -al, -ar steht ein i
+          vor der Endung. Im nächsten Saal liegt ein Rechenbrett. Dort lernst du die lateinischen Zahlwörter, und eines
+          davon ist selbst ein i-Stamm.
