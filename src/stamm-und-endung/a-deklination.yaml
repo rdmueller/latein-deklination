@@ -9,36 +9,46 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Im Römermuseum hängt ein Mosaik. Auf dem Schild darunter steht nur ein Wort: *puellae*. Nach dieser Seite
-          kannst du alle Formen von Wörtern wie *puella* bilden und bestimmen. Du brauchst dafür die sechs Fälle von
-          der Seite davor.
+          Du gehst durchs Römermuseum. Unter einem Mosaik hängt ein Schild mit nur einem Wort: *puellae*. Nach dieser
+          Seite kannst du alle Formen von Wörtern wie *puella* bilden und bestimmen. Du brauchst dafür die sechs Fälle
+          von der Seite davor.
+      - type: figure
+        image: images/schild-puellae.svg
+        alt: Ein Mosaik aus bunten Steinchen, darunter ein Messingschild mit dem Wort puellae.
+        caption: Das Schild unter dem Mosaik.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
       - type: single-choice
         id: a-dekl-einstieg
         text: "Auf dem Schild steht puellae (puella heißt Mädchen). Wie viele Mädchen sind gemeint?"
         options:
           - text: Ein Mädchen
             correct: false
-            info: "Das kann sein, ist aber nicht sicher: puellae kann auch Plural sein."
+            info: "Nicht sicher: puellae kann auch Plural sein."
           - text: Mehrere Mädchen
             correct: false
-            info: "Das kann sein, ist aber nicht sicher: puellae kann auch Singular sein, im Genitiv oder Dativ."
+            info: "Nicht sicher: puellae kann auch Singular sein."
           - text: Das kann man ohne Satz nicht sicher sagen.
             correct: true
-            info: "Genau: Die Endung -ae steht im a-Fach an vier Stellen, zweimal im Singular und zweimal im Plural."
-        explanation: "Ein einzelnes Wort zeigt nicht immer genau einen Fall. Wo -ae überall steht, siehst du gleich im Regal."
+            info: "Genau: -ae steht im a-Fach an vier Stellen."
+        explanation: "Wo -ae überall steht, siehst du gleich im Regal."
   - type: section
     id: erklaerung
     title: Das a-Fach im Regal
     blocks:
       - type: text
         text: >-
-          Im Regal hat jede Deklination ein eigenes Fach. Ins a-Fach kommen die Wörter, die im Nominativ auf *-a* enden. Fast alle seine Endungen haben ein *a*. Jede Zeile ist ein Fall (Kasus). Der Stamm *puell-* ist ein fester Baustein: Er bleibt immer gleich.
-          Die Endung ist ein austauschbarer Baustein (gestrichelter Rahmen).
+          Ein Nomen durch alle Fälle zu bilden heißt deklinieren. Wörter, die dieselben Endungen bekommen, gehören zu
+          einer Deklination. Stell dir ein Regal vor: Jede Deklination hat ein eigenes Fach, jede Zeile im Fach ist ein
+          Fall (Kasus). Ins a-Fach kommen die Wörter, die im Nominativ auf *-a* enden. Der Stamm *puell-* ist ein fester
+          Baustein (voller Rahmen), die Endung ein austauschbarer Baustein (gestrichelter Rahmen). Ein Strich über
+          einem Vokal (ā, ī) heißt: lang sprechen.
 
 
-          Dreh am Regler **Fall (Kasus)** und schau, welche Endung an *puell-* kommt. Mit dem Regler **Zahl (Numerus)**
-          schaltest du auf Plural. Das Geschlecht (Genus) kannst du nicht drehen: *puella* ist feminin, das steht im
-          Wörterbuch. Unter der Form steht, wo dieselbe Form noch vorkommt.
+          Drück beim Regler **Fall (Kasus)** auf ◀ oder ▶ und schau, welche Endung an *puell-* kommt. Mit **Zahl
+          (Numerus)** schaltest du auf Plural. Das Geschlecht (Genus) steht fest: *puella* ist feminin, das steht im
+          Wörterbuch. Im Regal zeigt ▶ den eingestellten Fall, das Fach deines Worts ist blau umrandet. Die anderen
+          Fächer öffnest du auf den nächsten Seiten.
       - type: vue-component
         id: regal-puella
         component: Regal
@@ -83,7 +93,7 @@ blocks:
 
           Plural: Nominativ puellae, Genitiv puellārum, Dativ puellīs, Akkusativ puellās, Ablativ puellīs, Vokativ puellae.
       - type: table
-        caption: puella im Singular
+        caption: "Zum Nachlesen: puella im Singular"
         header: [Fall, Form]
         rows:
           - [Nominativ, "puell**a**"]
@@ -93,7 +103,7 @@ blocks:
           - [Ablativ, "puell**ā**"]
           - [Vokativ, "puell**a**"]
       - type: table
-        caption: puella im Plural
+        caption: "Zum Nachlesen: puella im Plural"
         header: [Fall, Form]
         rows:
           - [Nominativ, "puell**ae**"]
@@ -151,7 +161,8 @@ blocks:
           - { left: silvārum, right: Genitiv Plural }
           - { left: silvā, right: Ablativ Singular }
           - { left: silvās, right: Akkusativ Plural }
-        explanation: "-am ist Akkusativ Singular, -ās Akkusativ Plural, -ārum Genitiv Plural. -ā mit Längenstrich ist Ablativ Singular."
+        distractors: [Dativ Plural, Nominativ Singular]
+        explanation: "-am und -ās sind Akkusativ, -ārum ist Genitiv Plural, -ā Ablativ Singular."
       - type: language-task
         id: a-dekl-tabelle
         task: "Fülle die Plural-Formen von īnsula (Insel) aus. Längenstriche musst du nicht schreiben."
@@ -168,33 +179,31 @@ blocks:
             - [Akkusativ, "[īnsulās]"]
             - [Ablativ, "[īnsulīs]"]
             - [Vokativ, "[īnsulae]"]
-        hint: "Der Stamm īnsul- bleibt. Hänge die Endungen aus dem a-Fach an: -ārum, -īs, -ās, -īs, -ae."
-        explanation: "Im Plural: īnsulae, īnsulārum, īnsulīs, īnsulās, īnsulīs, īnsulae. Dativ und Ablativ sind gleich."
+        hint: "Der Stamm īnsul- bleibt. Stell im Regal oben Plural ein und hänge die Endungen aus dem a-Fach an."
+        explanation: "Dativ und Ablativ Plural sind gleich: īnsulīs."
       - type: multiple-choice
         id: a-dekl-alle
         text: "Bestimme viae (via heißt Weg). Kreuze alle Möglichkeiten an."
         options:
           - text: Genitiv Singular
             correct: true
-            info: "Ja: -ae ist Genitiv Singular (des Weges)."
+            info: "Ja: des Weges."
           - text: Akkusativ Singular
             correct: false
-            info: "Nein: Der Akkusativ Singular endet auf -am, also viam."
+            info: "Nein: Akkusativ Singular ist viam."
           - text: Dativ Singular
             correct: true
-            info: "Ja: -ae ist auch Dativ Singular (dem Weg)."
+            info: "Ja: dem Weg."
           - text: Nominativ Plural
             correct: true
-            info: "Ja: -ae ist auch Nominativ Plural (die Wege)."
+            info: "Ja: die Wege."
           - text: Ablativ Plural
             correct: false
-            info: "Nein: Der Ablativ Plural endet auf -īs, also viīs."
+            info: "Nein: Ablativ Plural ist viīs."
           - text: Vokativ Plural
             correct: true
-            info: "Ja: Der Vokativ ist hier gleich dem Nominativ, also auch -ae."
-        explanation: >-
-          viae kann vier Formen sein: Genitiv Singular, Dativ Singular, Nominativ Plural und Vokativ Plural. Im Satz
-          entscheiden die anderen Wörter, zum Beispiel ein Verb im Plural oder ein Adjektiv, das du bald kennenlernst.
+            info: "Ja: Der Vokativ ist hier gleich dem Nominativ."
+        explanation: "viae hat vier Möglichkeiten. Welche gemeint ist, zeigen die anderen Wörter im Satz."
       - type: language-task
         id: a-dekl-bilden
         task: "Bilde die Form. Längenstriche musst du nicht schreiben."
@@ -207,29 +216,37 @@ blocks:
             mistakes:
               - answer: viās
                 message: "-ās ist Akkusativ Plural. Im Singular endet der Akkusativ auf -am."
+              - answer: via
+                message: "via ist der Nominativ. Für den Akkusativ (Wen?) brauchst du die Endung -am."
           - cue: "silva · Dativ Plural"
             target: silvīs
             mistakes:
               - answer: silvae
                 message: "silvae ist im Dativ Singular. Der Dativ Plural im a-Fach endet auf -īs."
-          - cue: "nauta · Genitiv Plural"
-            target: nautārum
+              - answer: silvās
+                message: "silvās ist Akkusativ Plural. Der Dativ Plural im a-Fach endet auf -īs."
+          - cue: "nauta · Dativ Singular"
+            target: nautae
             mistakes:
-              - answer: nautōrum
-                message: "nauta ist maskulin, steht aber im a-Fach. Das Fach bestimmt die Endung: -ārum."
+              - answer: nautō
+                message: "nauta ist maskulin, steht aber im a-Fach. Das Fach bestimmt die Endung: Dativ Singular -ae."
+              - answer: nautīs
+                message: "-īs ist Dativ Plural. Im Singular endet der Dativ im a-Fach auf -ae."
           - cue: "agricola · Nominativ Plural"
             target: agricolae
             mistakes:
               - answer: agricolī
                 message: "agricola ist maskulin, steht aber im a-Fach. Nominativ Plural dort: -ae."
+              - answer: agricolās
+                message: "-ās ist Akkusativ Plural. Der Nominativ Plural (Wer?) endet im a-Fach auf -ae."
         hint: "Nimm den Stamm (das Wort ohne -a) und hänge die Endung aus dem a-Fach an."
-        explanation: "viam, silvīs, nautārum, agricolae. Auch maskuline Wörter wie nauta und agricola nehmen die Endungen des a-Fachs."
+        explanation: "viam, silvīs, nautae, agricolae: Auch maskuline Wörter nehmen die Endungen des a-Fachs."
       - type: true-false
         id: a-dekl-genus
-        text: "nauta endet auf -a. Also ist nauta feminin."
+        text: "agricola ist maskulin. Darum bekommt er eine andere Endung als puella: Genitiv Plural agricolōrum."
         answer: false
-        hint: "Überleg, wer ein Seemann ist."
-        explanation: "Falsch: nauta heißt Seemann. Wörter für männliche Personen sind maskulin, darum ist nauta maskulin, genau wie agricola (Bauer). Die Endungen kommen trotzdem aus dem a-Fach."
+        hint: "Überleg, in welchem Fach agricola steht. Bestimmt das Geschlecht die Endung oder das Fach?"
+        explanation: "Die Aussage stimmt nicht: Das Fach bestimmt die Endung, also agricolārum."
   - type: section
     id: rueckblick
     title: Dein erstes volles Fach

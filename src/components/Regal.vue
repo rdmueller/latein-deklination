@@ -127,8 +127,13 @@ const gleich = computed(() => {
   return fill(props.texte.gleich, { liste });
 });
 
+// the open compartments, and the first closed one as a preview of what comes next
+const sichtbar = computed(() => {
+  const ersteZu = props.faecher.find((f) => !props.zeigen.includes(f.id));
+  return props.faecher.filter((f) => props.zeigen.includes(f.id) || f === ersteZu);
+});
 const aktiveSpalte = computed(() => {
-  const index = fach.value ? props.faecher.findIndex((f) => f.id === fach.value?.id) : 0;
+  const index = fach.value ? sichtbar.value.findIndex((f) => f.id === fach.value?.id) : 0;
   return index < 0 ? 0 : index;
 });
 const offen = (f: Fach) => props.zeigen.includes(f.id);
@@ -157,7 +162,7 @@ function dreheGenus(schritt: 1 | -1): void {
     <div class="regal-regler">
       <div class="regal-dreh">
         <span class="regal-label">{{ texte.fall }}</span>
-        <div class="regal-knoepfe">
+        <div class="regal-knoepfe" @keydown.left.prevent="dreheKasus(-1)" @keydown.right.prevent="dreheKasus(1)">
           <button type="button" :aria-label="`${texte.fall}: ${texte.zurueck}`" @click="dreheKasus(-1)">◀</button>
           <output>{{ kasus[fall] }}</output>
           <button type="button" :aria-label="`${texte.fall}: ${texte.weiter}`" @click="dreheKasus(1)">▶</button>
@@ -165,7 +170,7 @@ function dreheGenus(schritt: 1 | -1): void {
       </div>
       <div class="regal-dreh">
         <span class="regal-label">{{ texte.zahl }}</span>
-        <div class="regal-knoepfe">
+        <div class="regal-knoepfe" @keydown.left.prevent="dreheNumerus()" @keydown.right.prevent="dreheNumerus()">
           <button type="button" :aria-label="`${texte.zahl}: ${texte.zurueck}`" @click="dreheNumerus()">◀</button>
           <output>{{ numerusName(numerus) }}</output>
           <button type="button" :aria-label="`${texte.zahl}: ${texte.weiter}`" @click="dreheNumerus()">▶</button>
@@ -173,7 +178,12 @@ function dreheGenus(schritt: 1 | -1): void {
       </div>
       <div class="regal-dreh">
         <span class="regal-label">{{ texte.geschlecht }}</span>
-        <div v-if="drehbar" class="regal-knoepfe">
+        <div
+          v-if="drehbar"
+          class="regal-knoepfe"
+          @keydown.left.prevent="dreheGenus(-1)"
+          @keydown.right.prevent="dreheGenus(1)"
+        >
           <button type="button" :aria-label="`${texte.geschlecht}: ${texte.zurueck}`" @click="dreheGenus(-1)">◀</button>
           <output>{{ genusName }}</output>
           <button type="button" :aria-label="`${texte.geschlecht}: ${texte.weiter}`" @click="dreheGenus(1)">▶</button>
@@ -211,7 +221,7 @@ function dreheGenus(schritt: 1 | -1): void {
           <tr>
             <th scope="col">{{ texte.spalteFall }}</th>
             <th
-              v-for="(f, index) in faecher"
+              v-for="(f, index) in sichtbar"
               :key="f.id"
               scope="col"
               :class="{
@@ -231,7 +241,7 @@ function dreheGenus(schritt: 1 | -1): void {
               }}<span v-if="fragen" class="regal-frage">{{ fragen[k - 1] }}</span>
             </th>
             <td
-              v-for="(f, index) in faecher"
+              v-for="(f, index) in sichtbar"
               :key="f.id"
               :class="{
                 'regal-zu': !offen(f),
