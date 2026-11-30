@@ -32,8 +32,7 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Im Regal hat jede Deklination ein eigenes Fach. Das a-Fach heißt so, weil fast alle seine Endungen ein *a*
-          haben. Jede Zeile ist ein Fall (Kasus). Der Stamm *puell-* ist ein fester Baustein: Er bleibt immer gleich.
+          Im Regal hat jede Deklination ein eigenes Fach. Ins a-Fach kommen die Wörter, die im Nominativ auf *-a* enden. Fast alle seine Endungen haben ein *a*. Jede Zeile ist ein Fall (Kasus). Der Stamm *puell-* ist ein fester Baustein: Er bleibt immer gleich.
           Die Endung ist ein austauschbarer Baustein (gestrichelter Rahmen).
 
 
@@ -105,7 +104,7 @@ blocks:
           - [Vokativ, "puell**ae**"]
   - type: section
     id: merke
-    title: Drei Fallen im a-Fach
+    title: Drei Stolpersteine im a-Fach
     blocks:
       - type: note
         title: Merke
@@ -118,11 +117,10 @@ blocks:
 
 
               **-a** oder **-ā**: *puella* ist Nominativ oder Vokativ, *puellā* ist Ablativ. Nur der Längenstrich
-              zeigt den Unterschied.
+              zeigt den Unterschied. Fehlt er, wie auf vielen Schildern und Inschriften, entscheidet auch hier der Satz.
 
 
-              Die Wörter im a-Fach sind fast alle feminin. Aber Männer bleiben männlich: *poēta* (Dichter) ist
-              maskulin, obwohl es auf -a endet.
+              Die Wörter im a-Fach sind fast alle feminin. Aber Wörter für männliche Personen sind maskulin, egal wie sie enden: *poēta* (Dichter) ist maskulin.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -213,7 +211,7 @@ blocks:
             target: silvīs
             mistakes:
               - answer: silvae
-                message: "-ae ist Dativ Singular. Der Dativ Plural im a-Fach endet auf -īs."
+                message: "silvae ist im Dativ Singular. Der Dativ Plural im a-Fach endet auf -īs."
           - cue: "nauta · Genitiv Plural"
             target: nautārum
             mistakes:
@@ -231,7 +229,7 @@ blocks:
         text: "nauta endet auf -a. Also ist nauta feminin."
         answer: false
         hint: "Überleg, wer ein Seemann ist."
-        explanation: "Falsch: nauta heißt Seemann. Männer bleiben männlich, darum ist nauta maskulin, genau wie agricola (Bauer). Die Endungen kommen trotzdem aus dem a-Fach."
+        explanation: "Falsch: nauta heißt Seemann. Wörter für männliche Personen sind maskulin, darum ist nauta maskulin, genau wie agricola (Bauer). Die Endungen kommen trotzdem aus dem a-Fach."
   - type: section
     id: rueckblick
     title: Dein erstes volles Fach
