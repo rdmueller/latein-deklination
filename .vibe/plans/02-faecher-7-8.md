@@ -188,7 +188,7 @@ Keine Wiederholungsseite nötig: alle Voraussetzungen stehen in Kapitel 1 oder f
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Slice 1 (Musterseite): Regal-Erweiterung (faecher.yaml: u-mf, u-n, e, k-mix, k-i-n, k-i-adj; sonder-Formen in Regal.ts/.vue + Test), Kapitel neue-faecher mit Seite u-deklination; selbst, kein Sub-Agent
-- [ ] Slice 2: Seite neue-faecher/e-deklination (rēs, diēs); selbst
+- [x] Slice 2: Seite neue-faecher/e-deklination (rēs, diēs); selbst
 - [ ] Slice 3: Seite neue-faecher/dritte-deklination-i-staemme (urbs, mare); selbst
 - [ ] Slice 4: Seite neue-faecher/zahlwoerter (Zahlenstrahl, ūnus/duo/trēs, prīmus–decimus); selbst
 - [ ] Slice 5: Kapitel adjektive-und-adverbien mit Seite adjektive-dritte-deklination (fortis, fēlīx, ācer); selbst
