@@ -194,9 +194,10 @@ Keine Wiederholungsseite nötig: alle Voraussetzungen stehen in Kapitel 1 oder f
 - [x] Slice 5: Kapitel adjektive-und-adverbien mit Seite adjektive-dritte-deklination (fortis, fēlīx, ācer); selbst
 - [x] Slice 6: Seite adjektive-und-adverbien/adverbien-bilden (-ē, -iter, -nter, bene, facile); selbst
 <!-- tasks: slices (6 added): one per competency, as written in Plan -->
-- [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
+- [x] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
+      Creator: Musterseite u-Deklination: Ja, freigegeben – mit einer Korrektur, dann die übrigen fünf Seiten nach diesem Muster.
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
