@@ -226,7 +226,7 @@ Lernende der Klassen 6 bis 8 (Latein als 2. Fremdsprache, 1. und 2. Lernjahr) ze
       change: change the pattern first.
       Creator: Musterseite a-Deklination + Regal: Ja, freigegeben – die übrigen Seiten nach diesem Muster.
 - [x] Seite stamm-und-endung/das-brauchst-du: Wiederholung latein/wortarten (Lernangabe von Nomen und Adjektiv), 1 Übung
-- [ ] Seite stamm-und-endung/kasus-numerus-genus: sechs Fälle mit Fragen, Stamm und Endung, Regal mit leeren Fächern, 5 Übungen
+- [x] Seite stamm-und-endung/kasus-numerus-genus: sechs Fälle mit Fragen, Stamm und Endung, Regal mit leeren Fächern, 5 Übungen
 - [ ] Seite stamm-und-endung/o-deklination: dominus, ager, dōnum am Regal, Vokativ, Neutrumregel, 5 Übungen
 - [ ] Seite stamm-und-endung/dritte-deklination: Stamm aus dem Genitiv (rēx, rēgis; nōmen, nōminis), Genus lernen, 5 Übungen
 - [ ] Seite stamm-und-endung/adjektive-a-o-deklination: bonus, bona, bonum mit Genus-Regler, KNG, pulcher/miser, Rückblick-Bild des Regals nach Kapitel 1, 5 Übungen
