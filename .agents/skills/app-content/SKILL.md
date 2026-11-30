@@ -28,8 +28,10 @@ Kapitel `stamm-und-endung` (Stufe 5-6), Seiten in `src/stamm-und-endung/`:
 | `dritte-deklination.yaml` | `dritte-deklination` | Substantive der 3. Deklination bilden und bestimmen und dabei Nominativ und Stamm zusammen lernen. |
 | `adjektive-a-o-deklination.yaml` | `adjektive-a-o-deklination` | Adjektive der a- und o-Deklination wie bonus, bona, bonum bilden und dem passenden Substantiv zuordnen. |
 
-Exercise ids: `<seite>-<kurzname>`, z. B. `a-dekl-zuordnen`, `a-dekl-tabelle`, `a-dekl-alle`, `a-dekl-bilden`,
-`a-dekl-genus`.
+Exercise ids: `<präfix>-<kurzname>`. Präfixe: `wiederholung-`, `knf-`, `a-dekl-`, `o-dekl-`, `dritte-`, `adj-`.
+Jede Seite hat eine Einstiegsaufgabe (`<präfix>-einstieg`, nicht auf der Recap-Seite) und fünf bis sechs Übungen
+in `uebung`, z. B. a-Deklination: `a-dekl-zuordnen` (matching), `a-dekl-tabelle` (table), `a-dekl-alle`
+(multiple-choice), `a-dekl-bilden` (write), `a-dekl-genus` (true-false).
 
 Geplante Kapitel (Karte, nicht gebaut): 2 „Neue Fächer im Regal“ (7-8): `u-deklination`, `e-deklination`,
 `dritte-deklination-i-staemme`, `zahlwoerter`; 3 „Adjektive der 3. Deklination und Adverbien“ (7-8):
@@ -87,7 +89,9 @@ Antwort nennt die Regel. Übungswörter einer Seite ≠ Erklärwörter derselben
 - Keine `open-task`, kein `generated`, kein `scope`.
 
 Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü) pro Seite:
-- kasus-numerus-genus: E amīcus/amīca/dōnum (nur gezeigt), Ü puer, puerī m. Junge; fēmina, fēminae f. Frau;
+- das-brauchst-du: rosa, rosae f. Rose; altus, alta, altum hoch; laudāre loben; lūna, lūnae f. Mond; clārus,
+  clāra, clārum hell.
+- kasus-numerus-genus: E amīcus/amīca, dōnum, rosa (nur gezeigt), Ü puer, puerī m. Junge; fēmina, fēminae f. Frau;
   templum, templī n. Tempel.
 - a-deklination: E puella, puellae f. Mädchen; Ü via, viae f. Weg, Straße; īnsula, īnsulae f. Insel; silva, silvae
   f. Wald; aqua, aquae f. Wasser; agricola, agricolae m. Bauer; nauta, nautae m. Seemann.
@@ -97,22 +101,29 @@ Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü)
 - dritte-deklination: E rēx, rēgis m. König; nōmen, nōminis n. Name; Ü mīles, mīlitis m. Soldat; lēx, lēgis f.
   Gesetz; vōx, vōcis f. Stimme; pater, patris m. Vater; māter, mātris f. Mutter; corpus, corporis n. Körper;
   homō, hominis m. Mensch; mercātor, mercātōris m. Händler.
-- adjektive: E bonus, bona, bonum gut; Ü magnus, -a, -um groß; parvus, -a, -um klein; laetus, -a, -um froh; longus,
+- adjektive: E bonus, bona, bonum gut; niger, nigra, nigrum schwarz; tener, tenera, tenerum zart; Ü magnus, -a, -um groß; parvus, -a, -um klein; laetus, -a, -um froh; longus,
   -a, -um lang; pulcher, pulchra, pulchrum schön; miser, misera, miserum arm, elend (+ Nomen der Seiten 2–4).
 - Nur Wörter mit Gen. Pl. -um in der 3. Deklination (keine i-Stämme vor Kapitel 2).
+- a-deklination: E auch poēta, poētae m. Dichter (Merke).
 
 ## Figures
 
 - Vue-Baustein `Regal` (`src/components/Regal.vue`, Logik `Regal.ts`, Test `Regal.test.ts`), kein Übungsbaustein.
-  Props: `faecher` (die Fach-Datensätze aus `src/data/faecher.yaml` über `{ data: faecher }`), `zeigen` (ids der
-  geöffneten Fächer), `wort` (das Erklärwort: `stamm`, `nominativ`, `vokativ` optional, `fach`, `genus`,
-  `bedeutung`), `genusDrehbar` (nur Adjektivseite), Texte als Props. Drei Drehregler als Buttons ◀ ▶ mit
+  Props: `faecher: { data: faecher }`, `zeigen` (ids der geöffneten Fächer: a, o-mf, o-n, k-mf, k-n), `kasus` und
+  `kasusKurz` (sechs Namen), `fragen` (nur Seite kasus-numerus-genus), `wort` (`stamm`, `bedeutung`, `varianten`:
+  je `genus`, `fach`, `nominativ`, optional `vokativ` – Pflicht bei -er- und -ius-Wörtern, sonst entsteht „puere“),
+  `texte` (alle Beschriftungen; Block auf jeder Seite gleich, Vorlage `a-deklination.yaml`). Mehr als eine Variante
+  (Adjektiv) macht den Genus-Regler drehbar. Ohne `wort` zeigt das Regal nur Zeilen und Fragen. Es zeigt die
+  offenen Fächer und ein graues Vorschaufach; bei schmaler Breite nur das Fach des Worts und seine Nachbarn.
+  Tastatur: Tab, Enter, Pfeiltasten. Drei Drehregler als Buttons ◀ ▶ mit
   Beschriftung („Fall: Dativ“), Zustand per `aria-live`. Darunter die Form: Stamm (volle Linie, Baustein-Farbe)
   + Endung (gestrichelt, zweite Farbe), daneben die Bestimmung als Satz. Darunter das Regal: Zeile = Fall, Spalte =
   Fach, gewählte Zeile markiert (Farbe + Pfeil). Bei 360 px nur das aktive Fach und seine Nachbarn; kein seitliches
   Scrollen. Leere Fächer grau „kommt später“. Startzustand Nom. Sg. Er zeigt nur das Erklärwort, nie ein Wort der
   Übungen.
 - `nojs`: die Tabellen Singular und Plural des Erklärworts als Text.
+- Museumsschilder (`src/images/schild-*.svg`, erzeugt mit gleicher Vorlage: Ausstellungsstück + Messingschild,
+  Schrift 40 bei 640 px): puellae, dōna, rēx/rēgis, agricola bonus. Sie zeigen nur das Wort der Einstiegsaufgabe.
 - SVG „Dein Regal nach Kapitel 1“ (`src/images/regal-kapitel-1.svg`), selbst gezeichnet, Schrift ≥ 24 bei 640 px,
   unten rechts frei (Lizenz-Badge). CC BY 4.0. Jede Farbe/Form im Text erklärt.
 - Farben des Bausteins: Stamm und Endung je mit eigener Farbe und zweitem Merkmal (Linie voll/gestrichelt), Texte über
