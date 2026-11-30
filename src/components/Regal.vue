@@ -23,6 +23,8 @@ interface Variante {
   nominativ: string;
   /** Only where the vocative singular is not stem + ending. */
   vokativ?: string;
+  /** Single forms that differ from stem + ending, e.g. reī of rēs. */
+  sonder?: { kasus: number; numerus: "sg" | "pl"; form: string }[];
 }
 
 /** The word on the shelf. */
@@ -145,6 +147,8 @@ function zelle(f: Fach, k: number): string {
   return `-${e}`;
 }
 
+// the word in the names of the buttons, so that two shelves on one page differ for a screen reader
+const wortName = computed(() => (props.wort ? ` (${props.wort.varianten[0]?.nominativ ?? ""})` : ""));
 const drehbar = computed(() => (props.wort?.varianten.length ?? 0) > 1);
 function dreheKasus(schritt: 1 | -1): void {
   fall.value = drehe(fall.value, KASUS, schritt);
@@ -163,17 +167,25 @@ function dreheGenus(schritt: 1 | -1): void {
       <div class="regal-dreh">
         <span class="regal-label">{{ texte.fall }}</span>
         <div class="regal-knoepfe" @keydown.left.prevent="dreheKasus(-1)" @keydown.right.prevent="dreheKasus(1)">
-          <button type="button" :aria-label="`${texte.fall}: ${texte.zurueck}`" @click="dreheKasus(-1)">◀</button>
+          <button type="button" :aria-label="`${texte.fall}: ${texte.zurueck}${wortName}`" @click="dreheKasus(-1)">
+            ◀
+          </button>
           <output>{{ kasus[fall] }}</output>
-          <button type="button" :aria-label="`${texte.fall}: ${texte.weiter}`" @click="dreheKasus(1)">▶</button>
+          <button type="button" :aria-label="`${texte.fall}: ${texte.weiter}${wortName}`" @click="dreheKasus(1)">
+            ▶
+          </button>
         </div>
       </div>
       <div class="regal-dreh">
         <span class="regal-label">{{ texte.zahl }}</span>
         <div class="regal-knoepfe" @keydown.left.prevent="dreheNumerus()" @keydown.right.prevent="dreheNumerus()">
-          <button type="button" :aria-label="`${texte.zahl}: ${texte.zurueck}`" @click="dreheNumerus()">◀</button>
+          <button type="button" :aria-label="`${texte.zahl}: ${texte.zurueck}${wortName}`" @click="dreheNumerus()">
+            ◀
+          </button>
           <output>{{ numerusName(numerus) }}</output>
-          <button type="button" :aria-label="`${texte.zahl}: ${texte.weiter}`" @click="dreheNumerus()">▶</button>
+          <button type="button" :aria-label="`${texte.zahl}: ${texte.weiter}${wortName}`" @click="dreheNumerus()">
+            ▶
+          </button>
         </div>
       </div>
       <div class="regal-dreh">
@@ -184,9 +196,17 @@ function dreheGenus(schritt: 1 | -1): void {
           @keydown.left.prevent="dreheGenus(-1)"
           @keydown.right.prevent="dreheGenus(1)"
         >
-          <button type="button" :aria-label="`${texte.geschlecht}: ${texte.zurueck}`" @click="dreheGenus(-1)">◀</button>
+          <button
+            type="button"
+            :aria-label="`${texte.geschlecht}: ${texte.zurueck}${wortName}`"
+            @click="dreheGenus(-1)"
+          >
+            ◀
+          </button>
           <output>{{ genusName }}</output>
-          <button type="button" :aria-label="`${texte.geschlecht}: ${texte.weiter}`" @click="dreheGenus(1)">▶</button>
+          <button type="button" :aria-label="`${texte.geschlecht}: ${texte.weiter}${wortName}`" @click="dreheGenus(1)">
+            ▶
+          </button>
         </div>
         <p v-else class="regal-fest">{{ genusName ? `${genusName}: ` : "" }}{{ texte.genusFest }}</p>
       </div>

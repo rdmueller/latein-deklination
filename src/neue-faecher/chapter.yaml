@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Neue Fächer im Regal
+summary: Die u- und die e-Deklination, die i-Stämme der 3. Deklination und die Zahlwörter.
+pages: [u-deklination]

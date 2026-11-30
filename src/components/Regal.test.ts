@@ -103,3 +103,51 @@ test("dials turn round; placeholders fill", () => {
   expect(fill("{form}: {kasus}", { form: "puellam", kasus: "Akkusativ" })).toBe("puellam: Akkusativ");
   expect(fill("{x}", {})).toBe("{x}");
 });
+
+test("UC e-deklination: single forms override the compartment (reī, not rēī)", () => {
+  const e: Fach = {
+    id: "e",
+    titel: "e-Fach",
+    sg: ["ēs", "ēī", "ēī", "em", "ē", "ēs"],
+    pl: ["ēs", "ērum", "ēbus", "ēs", "ēbus", "ēs"],
+  };
+  const res: Wort = {
+    stamm: "r",
+    bedeutung: "Sache",
+    varianten: [
+      {
+        genus: "f",
+        fach: "e",
+        nominativ: "rēs",
+        sonder: [
+          { kasus: 1, numerus: "sg", form: "reī" },
+          { kasus: 2, numerus: "sg", form: "reī" },
+        ],
+      },
+    ],
+  };
+  const v = res.varianten[0]!;
+  expect(form(res, v, e, 1, "sg")).toEqual({ ganz: "reī", geteilt: true, stamm: "r", endung: "eī" });
+  expect(form(res, v, e, 3, "sg").ganz).toBe("rem");
+  expect(form(res, v, e, 1, "pl").ganz).toBe("rērum");
+  expect(gleicheFormen(res, v, e, 1, "sg")).toEqual([{ kasus: 2, numerus: "sg" }]);
+});
+
+test("UC u-deklination: portūs stands in four cells", () => {
+  const u: Fach = {
+    id: "u-mf",
+    titel: "u",
+    sg: ["us", "ūs", "uī", "um", "ū", "us"],
+    pl: ["ūs", "uum", "ibus", "ūs", "ibus", "ūs"],
+  };
+  const portus: Wort = {
+    stamm: "port",
+    bedeutung: "Hafen",
+    varianten: [{ genus: "m", fach: "u-mf", nominativ: "portus" }],
+  };
+  expect(gleicheFormen(portus, portus.varianten[0]!, u, 1, "sg")).toEqual([
+    { kasus: 0, numerus: "pl" },
+    { kasus: 3, numerus: "pl" },
+    { kasus: 5, numerus: "pl" },
+  ]);
+});

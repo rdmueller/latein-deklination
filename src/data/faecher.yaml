@@ -1,6 +1,6 @@
 # Die Fächer des Regals: ein Datensatz pro Deklination und Genusgruppe. Endungen in der Reihenfolge
 # Nominativ, Genitiv, Dativ, Akkusativ, Ablativ, Vokativ. "–" heißt: wie der Nominativ Singular (Lernform).
-# Spätere Kapitel hängen hier neue Fächer an (u, e, i-Stämme).
+# Die Reihenfolge ist die Reihenfolge der Spalten im Regal. Neue Kapitel hängen hier neue Fächer an.
 - id: a
   titel: a-Fach
   sg: [a, ae, ae, am, ā, a]
@@ -21,3 +21,27 @@
   titel: 3. Fach (n.)
   sg: ["–", is, ī, "–", e, "–"]
   pl: [a, um, ibus, a, ibus, a]
+- id: u-mf
+  titel: "u-Fach: -us"
+  sg: [us, ūs, uī, um, ū, us]
+  pl: [ūs, uum, ibus, ūs, ibus, ūs]
+- id: u-n
+  titel: "u-Fach: -ū (n.)"
+  sg: [ū, ūs, ū, ū, ū, ū]
+  pl: [ua, uum, ibus, ua, ibus, ua]
+- id: e
+  titel: e-Fach
+  sg: [ēs, ēī, ēī, em, ē, ēs]
+  pl: [ēs, ērum, ēbus, ēs, ēbus, ēs]
+- id: k-mix
+  titel: "3. Fach: Mischstämme"
+  sg: ["–", is, ī, em, e, "–"]
+  pl: [ēs, ium, ibus, ēs, ibus, ēs]
+- id: k-i-n
+  titel: "3. Fach: Neutra auf -e, -al, -ar"
+  sg: ["–", is, ī, "–", ī, "–"]
+  pl: [ia, ium, ibus, ia, ibus, ia]
+- id: k-i-adj
+  titel: "3. Fach: Adjektive (m., f.)"
+  sg: ["–", is, ī, em, ī, "–"]
+  pl: [ēs, ium, ibus, ēs, ibus, ēs]
