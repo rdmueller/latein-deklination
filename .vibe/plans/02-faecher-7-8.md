@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -39,6 +39,8 @@ Lernende der Stufe 7-8 (3. Lernjahr) bilden und bestimmen Nomen der u- und e-Dek
 - Zahlwörter ohne Regal: ūnus, duo, trēs haben eigene Formen (ūnīus, duōbus, trium), die in kein Fach passen; Tabellen + Zahlenstrahl-Bild (guess).
 - Adverbien ohne Regal: Bildungsregel als Bausteine (Stamm + -ē / -iter / -nter) in einer Tabelle und Übungen (guess).
 - Die Slices schreibe ich selbst nacheinander, keine Sub-Agents: alle Seiten teilen Regal und `faecher.yaml` (guess).
+- Kein `scope` (keine open-task, wie Version 1).
+- Branch heißt `increment/7-8` statt `increment/<NN>-<short name>` (creator).
 - Musterseite: u-deklination (erste Seite des Inkrements), Checkpoint (b) beim Creator (creator).
 
 ## Notes
@@ -99,8 +101,9 @@ Keine Wiederholungsseite nötig: alle Voraussetzungen stehen in Kapitel 1 oder f
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Ja – Recherche und Plan des Inkrements 7-8 freigegeben. Ordnungszahlen prīmus–decimus: reicht.
 
 ### Answers
 
@@ -110,6 +113,8 @@ Keine Wiederholungsseite nötig: alle Voraussetzungen stehen in Kapitel 1 oder f
 - Entry: „grades: [6, 7, 8, 9] – Stufe 7-8 = 3. Lernjahr: BY Kl. 8, HE/NW Kl. 9; summary um Kapitel 2+3 ergänzen.“ (creator)
 - Neue Regeln: „Kongruenz Subjekt–Prädikat in jedem Satz prüfen (Neutrum Plural → Prädikat im Plural); kein Einheitstrick pro Seite; Aufgaben nicht per Buchstaben-/Klangvergleich lösbar; mehrdeutige Formen nie als ‚heißt nicht X, sondern Y‘; jede Seite verständlich ohne Wiederholungsseite; nie ‚jeder/alle‘ bei Ausnahmen; Fakten einer Geschichte vor jedem Satz prüfen.“ (creator)
 - Look and feel, Begriffe: unverändert wie in Version 1 (guess).
+- Ordnungszahlen: „prīmus–decimus: reicht.“ (creator)
+- „nāvis hat im Abl. Sg. nāvī oder nāve – beide gelten lassen (oder meiden). brevis nur verwenden, wenn geprüft. Bei portūs und rēs: ‚alle Möglichkeiten‘ wie im Kapitel 1.“ (creator)
 
 ## Plan
 
@@ -120,16 +125,17 @@ Keine Wiederholungsseite nötig: alle Voraussetzungen stehen in Kapitel 1 oder f
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Ja – Recherche und Plan des Inkrements 7-8 freigegeben.
 
 ### Content method
 
@@ -163,17 +169,23 @@ Keine Wiederholungsseite nötig: alle Voraussetzungen stehen in Kapitel 1 oder f
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [ ] Slice 1 (Musterseite): Regal-Erweiterung (faecher.yaml: u-mf, u-n, e, k-mix, k-i-n, k-i-adj; sonder-Formen in Regal.ts/.vue + Test), Kapitel neue-faecher mit Seite u-deklination; selbst, kein Sub-Agent
+- [ ] Slice 2: Seite neue-faecher/e-deklination (rēs, diēs); selbst
+- [ ] Slice 3: Seite neue-faecher/dritte-deklination-i-staemme (urbs, mare); selbst
+- [ ] Slice 4: Seite neue-faecher/zahlwoerter (Zahlenstrahl, ūnus/duo/trēs, prīmus–decimus); selbst
+- [ ] Slice 5: Kapitel adjektive-und-adverbien mit Seite adjektive-dritte-deklination (fortis, fēlīx, ācer); selbst
+- [ ] Slice 6: Seite adjektive-und-adverbien/adverbien-bilden (-ē, -iter, -nter, bene, facile); selbst
+<!-- tasks: slices (6 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
