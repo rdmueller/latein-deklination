@@ -1,0 +1,270 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: o-Deklination
+description: "Das o-Fach im Regal: Wörter auf -us, -er und -um in allen Fällen bilden und bestimmen."
+competencies: [o-deklination]
+blocks:
+  - type: section
+    id: einstieg
+    title: "In der Schatzkammer: gehört dōna ins a-Fach?"
+    blocks:
+      - type: text
+        text: >-
+          Im nächsten Saal steht eine Vitrine mit Schmuck und Gefäßen. Auf dem Schild steht *dōna*. Nach dieser Seite
+          kannst du Wörter auf -us, -er und -um in allen Fällen bilden und bestimmen. Du kennst schon das a-Fach.
+      - type: figure
+        image: images/schild-dona.svg
+        alt: Eine Vitrine mit Schmuck und Gefäßen, darunter ein Messingschild mit dem Wort dōna.
+        caption: Das Schild an der Vitrine.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: o-dekl-einstieg
+        text: "Im Wörterbuch steht: dōnum, dōnī n. (das Geschenk). Gehört dōna ins a-Fach?"
+        options:
+          - text: "Ja: Es endet auf -a."
+            correct: false
+            info: "Ins a-Fach kommen Wörter, die im Nominativ Singular auf -a enden. Der Nominativ ist hier dōnum."
+          - text: "Nein: Der Nominativ heißt dōnum, nicht dōna."
+            correct: true
+            info: "Genau: dōna ist eine andere Form von dōnum. Welche, siehst du gleich im o-Fach."
+        explanation: "Das Wörterbuch zeigt das Fach: Nominativ und Genitiv zusammen."
+  - type: section
+    id: erklaerung
+    title: Das o-Fach hat zwei Hälften
+    blocks:
+      - type: text
+        text: >-
+          Ins o-Fach kommen Wörter mit dem Genitiv auf *-ī*. Die eine Hälfte enden im Nominativ auf *-us* oder *-er*,
+          wie *dominus* (Herr) und *ager* (Feld). Sie sind meist maskulin. Die andere Hälfte endet auf *-um*, wie
+          *dōnum*. Sie sind neutrum. Ab dem Genitiv Singular sind die Endungen beider Hälften fast gleich.
+
+
+          Drück die Pfeile ◀ ▶ bei Fall und Zahl. Im ersten Regal steht *dominus*, im zweiten *dōnum*. Achte auf
+          die Zeilen, in denen sich die beiden Hälften unterscheiden.
+      - type: vue-component
+        id: regal-dominus
+        component: Regal
+        props:
+          faecher: { data: faecher }
+          zeigen: [a, o-mf, o-n]
+          kasus: [Nominativ, Genitiv, Dativ, Akkusativ, Ablativ, Vokativ]
+          kasusKurz: [Nom., Gen., Dat., Akk., Abl., Vok.]
+          wort:
+            stamm: domin
+            bedeutung: Herr
+            varianten:
+              - { genus: m, fach: o-mf, nominativ: dominus }
+          texte: &texte
+            fall: Fall (Kasus)
+            spalteFall: Fall
+            zahl: Zahl (Numerus)
+            geschlecht: Geschlecht (Genus)
+            zurueck: zurück
+            weiter: weiter
+            singular: Singular
+            plural: Plural
+            genera: [maskulin, feminin, neutrum]
+            genusFest: steht im Wörterbuch fest
+            form: Die Form
+            stamm: Stamm
+            endung: Endung
+            ohneEndung: Diese Form hat keine Endung.
+            lernform: "Diese Form zeigt den Stamm nicht: Lerne sie mit dem Genitiv."
+            ansage: "{form}: {kasus} {numerus}, {genus}."
+            gleich: "Dieselbe Form auch: {liste}."
+            einzig: Diese Form gibt es in diesem Fach nur einmal.
+            regal: "Das Regal: {numerus}"
+            kommtSpaeter: kommt später
+            wieNom: wie Nom.
+            nomLernen: Nom. lernen
+            ohneWort: Hier steht bald ein Wort.
+        nojs: |
+          Das Regal zeigt das o-Fach mit dominus (Herr), Stamm domin-, maskulin.
+
+          Singular: dominus, dominī, dominō, dominum, dominō, domine. Plural: dominī, dominōrum, dominīs, dominōs, dominīs, dominī.
+      - type: vue-component
+        id: regal-donum
+        component: Regal
+        props:
+          faecher: { data: faecher }
+          zeigen: [a, o-mf, o-n]
+          kasus: [Nominativ, Genitiv, Dativ, Akkusativ, Ablativ, Vokativ]
+          kasusKurz: [Nom., Gen., Dat., Akk., Abl., Vok.]
+          wort:
+            stamm: dōn
+            bedeutung: Geschenk
+            varianten:
+              - { genus: n, fach: o-n, nominativ: dōnum }
+          texte: *texte
+        nojs: |
+          Das Regal zeigt das o-Fach mit dōnum (Geschenk), Stamm dōn-, neutrum.
+
+          Singular: dōnum, dōnī, dōnō, dōnum, dōnō, dōnum. Plural: dōna, dōnōrum, dōnīs, dōna, dōnīs, dōna.
+      - type: table
+        caption: "Zum Nachlesen: Singular"
+        header: [Fall, dominus, dōnum]
+        rows:
+          - [Nom., "domin**us**", "dōn**um**"]
+          - [Gen., "domin**ī**", "dōn**ī**"]
+          - [Dat., "domin**ō**", "dōn**ō**"]
+          - [Akk., "domin**um**", "dōn**um**"]
+          - [Abl., "domin**ō**", "dōn**ō**"]
+          - [Vok., "domin**e**", "dōn**um**"]
+      - type: table
+        caption: "Zum Nachlesen: Plural"
+        header: [Fall, dominus, dōnum]
+        rows:
+          - [Nom., "domin**ī**", "dōn**a**"]
+          - [Gen., "domin**ōrum**", "dōn**ōrum**"]
+          - [Dat., "domin**īs**", "dōn**īs**"]
+          - [Akk., "domin**ōs**", "dōn**a**"]
+          - [Abl., "domin**īs**", "dōn**īs**"]
+          - [Vok., "domin**ī**", "dōn**a**"]
+  - type: section
+    id: merke
+    title: Stolpersteine im o-Fach
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              **Neutrum-Regel:** Bei Neutra sind Nominativ, Akkusativ und Vokativ immer gleich, im Plural enden sie auf
+              **-a**. Darum ist *dōna* Plural von *dōnum* und gehört nicht ins a-Fach.
+
+
+              **-um** kann Nominativ oder Akkusativ eines Neutrums sein, aber auch Akkusativ von *dominus*. **-ī**
+              steht dreimal: Genitiv Singular, Nominativ und Vokativ Plural.
+
+
+              **Vokativ:** Aus *-us* wird *-e* (*domine*). Wörter auf *-ius* enden auf *-ī*: *fīlius* (Sohn) → *fīlī*.
+              Wörter auf *-er* bleiben, wie sie sind.
+
+
+              **-er:** Bei manchen bleibt das e, bei manchen fällt es weg. Der Genitiv zeigt es: *ager, agrī*. Darum
+              lernst du ihn mit.
+
+
+              **Genus:** Wörter auf -us sind meist maskulin, aber Namen von Bäumen sind feminin.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "So sprichst du sie aus: c wie k, v wie w. Also *servus* wie „serwus“. Ein Strich heißt: lang sprechen."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: servus, forms: [servī], gender: m, source: der Sklave }
+          - { target: amīcus, forms: [amīcī], gender: m, source: der Freund }
+          - { target: puer, forms: [puerī], gender: m, source: der Junge }
+          - { target: magister, forms: [magistrī], gender: m, source: der Lehrer }
+          - { target: fāgus, forms: [fāgī], gender: f, source: die Buche }
+          - { target: oppidum, forms: [oppidī], gender: n, source: die Stadt }
+          - { target: bellum, forms: [bellī], gender: n, source: der Krieg }
+          - { target: templum, forms: [templī], gender: n, source: der Tempel }
+  - type: section
+    id: uebung
+    title: Formen bilden und bestimmen
+    blocks:
+      - type: language-task
+        id: o-dekl-waehlen
+        task: Wähle die passende Form.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - cue: "servus · Akkusativ Plural"
+            target: "[servōs]"
+            distractors: [[servās, servī]]
+          - cue: "oppidum · Nominativ Plural"
+            target: "[oppida]"
+            distractors: [[oppidī, oppidae]]
+          - cue: "templum · Genitiv Plural"
+            target: "[templōrum]"
+            distractors: [[templārum, templum]]
+        hint: "Achte auf das Geschlecht: Neutra haben im Plural -a, die anderen Wörter -ī und -ōs."
+        explanation: "servōs (-ōs, nicht -ās aus dem a-Fach), oppida (Neutrum-Plural auf -a), templōrum (Genitiv Plural im o-Fach)."
+      - type: language-task
+        id: o-dekl-tabelle
+        task: "Fülle die Formen von bellum (Krieg, n.) aus. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok }
+        table:
+          caption: bellum
+          header: [Fall, Singular, Plural]
+          rows:
+            - [Nom., bellum, "[bella]"]
+            - [Gen., "[bellī]", "[bellōrum]"]
+            - [Dat., "[bellō]", "[bellīs]"]
+            - [Akk., "[bellum]", "[bella]"]
+            - [Abl., "[bellō]", "[bellīs]"]
+        hint: "Neutrum: Akkusativ wie Nominativ. Stell im zweiten Regal oben die Formen von dōnum ein."
+        explanation: "Nominativ und Akkusativ sind gleich: bellum, im Plural bella."
+      - type: multiple-choice
+        id: o-dekl-alle
+        text: "Bestimme servī (servus heißt Sklave). Kreuze alle Möglichkeiten an."
+        options:
+          - text: Dativ Singular
+            correct: false
+            info: "Nein: Dativ Singular ist servō."
+          - text: Genitiv Singular
+            correct: true
+            info: "Ja: des Sklaven."
+          - text: Akkusativ Plural
+            correct: false
+            info: "Nein: Akkusativ Plural ist servōs."
+          - text: Nominativ Plural
+            correct: true
+            info: "Ja: die Sklaven."
+          - text: Vokativ Singular
+            correct: false
+            info: "Nein: Aus -us wird im Vokativ -e, also serve."
+          - text: Vokativ Plural
+            correct: true
+            info: "Ja: Im Plural ist der Vokativ gleich dem Nominativ."
+        explanation: "servī hat drei Möglichkeiten. Welche gemeint ist, zeigt erst der Satz."
+      - type: language-task
+        id: o-dekl-bilden
+        task: "Bilde die Form. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok }
+        items:
+          - cue: "amīcus · Vokativ Singular"
+            target: amīce
+            mistakes:
+              - answer: amīcus
+                message: "Das ist der Nominativ. In der Anrede wird -us zu -e."
+          - cue: "puer · Genitiv Singular"
+            target: puerī
+            mistakes:
+              - answer: prī
+                message: "puer behält sein e: Der Genitiv im Wörterbuch heißt puerī."
+          - cue: "magister · Akkusativ Singular"
+            target: magistrum
+            mistakes:
+              - answer: magisterum
+                message: "magister verliert das e, wie der Genitiv magistrī zeigt. Hänge -um an magistr- an."
+          - cue: "oppidum · Akkusativ Plural"
+            target: oppida
+            mistakes:
+              - answer: oppidōs
+                message: "oppidum ist neutrum: Der Akkusativ ist gleich dem Nominativ, im Plural auf -a."
+        hint: "Nimm den Stamm aus dem Genitiv (ohne -ī) und hänge die Endung an."
+        explanation: "amīce, puerī, magistrum, oppida."
+      - type: true-false
+        id: o-dekl-genus
+        text: "fāgus (Buche) endet auf -us. Also ist fāgus maskulin."
+        answer: false
+        hint: "Was für ein Ding ist eine Buche?"
+        explanation: "Die Aussage stimmt nicht: Bäume sind feminin. fāgus bekommt trotzdem die Endungen von dominus."
+  - type: section
+    id: rueckblick
+    title: Zwei Fächer sind voll
+    blocks:
+      - type: text
+        text: >-
+          Dein Regal hat jetzt das a-Fach und das o-Fach. Du erkennst Neutra an Nominativ = Akkusativ und am Plural auf
+          -a. Im nächsten Saal wartet eine Statue mit einem Wort, das seinen Stamm versteckt: das 3. Fach.
