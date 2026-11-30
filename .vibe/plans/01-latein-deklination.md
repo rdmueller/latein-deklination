@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -73,6 +73,14 @@ Lernende der Klassen 6 bis 8 (Latein als 2. Fremdsprache, 1. und 2. Lernjahr) ze
 - Draußen: i-Stämme und Mischstämme (Kap. 2; darum nur Wörter mit Gen. Pl. -um, z. B. kein mare, urbs), u-/e-Deklination, Zahlwörter, Adverbien, Steigerung (spätere Kapitel); Pronomen (#530), Partizipien (#534), Kasusfunktionen im Satz (#533), römische Zahlzeichen (#540). Lokativ und Sonderformen (deus, -ābus, aquāī) bleiben weg.
 - Wortschatz: ca. 45 Wörter, alle mit Makrons nach Wiktionary, jedes mit Bedeutung in einem Wortblock vor den Übungen.
 - Sprache: Deutsch (Erklärungen), lateinische Beispiele.
+
+### Prüfungen in Code (was behoben wurde)
+
+- Musterseite, Lernenden-Check: Museum als Bild, Deklination/Fach/▶/Längenstrich erklärt, Regal nur offene Fächer + ein Vorschaufach, Pfeiltasten, Tipp verriet Endungen, Merke verriet wahr/falsch, mehr `mistakes`.
+- Musterseite, Fachprüfung: Genusregel statt Slogan, „Stolpersteine“ statt „Fallen“, Längenstrich-Hinweis für Inschriften.
+- Ganze App, Fachprüfung: Fach überall am Genitiv, „alle Möglichkeiten“ auch in Meldungen, -um auch Vokativ, Vokativ-Zeilen in Übungstabellen, Merke 3. Dekl. „nicht sicher“, Aussprache fēminae, purī statt prī, Adjektiv-Merke nur für bonus-Typ, Vokativ der -er-Adjektive.
+- Ganze App, Lernenden-Check: Stamm-Tipps einheitlich (Genitiv), dōna-Einstieg mit Genitiv-Begründung, „Neutra“ erklärt, „Lernangabe“ statt „Lernform“ im Bild, Regal/Deklination schon auf Seite 1, Längenstrich-Satz nur noch zweimal, Säle gezählt, Rückverweise zwischen den Seiten, Geschlecht nicht mehr in den Hinweisen der Adjektiv-Wahlaufgabe, Plural-Tabelle der Adjektive passt in 360 px (nur Endungen).
+- Bewusst gelassen: Zuordnen Fall↔Frage und Reihenfolge stehen auch im Regal darüber (Wiederholung zum Einprägen); Einstieg a-Deklination fragt vor der Erklärung (Teaser, vom Creator bestätigt); „Loslegen“ der Startseite und der Linktext der Recap-Seite kommen aus der Laufzeit.
 
 ### Quellen
 
@@ -233,9 +241,9 @@ Lernende der Klassen 6 bis 8 (Latein als 2. Fremdsprache, 1. und 2. Lernjahr) ze
 <!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
       fixed.
 
 ## Commit

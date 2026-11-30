@@ -18,7 +18,7 @@ blocks:
   - type: text
     text: >-
       Ein Strich über einem Vokal (wie in *laudāre*) heißt: lang sprechen. Die Lernangabe brauchst du auf jeder
-      Seite. Lerne zu jedem Nomen immer den Genitiv und das Geschlecht mit.
+      Seite. Lerne zu jedem Nomen immer den Genitiv und das Geschlecht mit. Auf der nächsten Seite lernst du die sechs lateinischen Fälle.
   - type: single-choice
     id: wiederholung-lernangabe
     text: Welche Lernangabe gehört zu einem Nomen?

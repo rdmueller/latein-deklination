@@ -9,9 +9,8 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Du gehst durchs Römermuseum. Unter einem Mosaik hängt ein Schild mit nur einem Wort: *puellae*. Nach dieser
-          Seite kannst du alle Formen von Wörtern wie *puella* bilden und bestimmen. Du brauchst dafür die sechs Fälle
-          von der Seite davor.
+          Im nächsten Saal des Museums hängt ein Mosaik. Darunter hängt ein Schild mit nur einem Wort: *puellae*. Nach dieser
+          Seite kannst du alle Formen von Wörtern wie *puella* bilden und bestimmen. Du brauchst dafür die sechs Fälle von der Seite „Kasus, Numerus und Genus“.
       - type: figure
         image: images/schild-puellae.svg
         alt: Ein Mosaik aus bunten Steinchen, darunter ein Messingschild mit dem Wort puellae.
@@ -137,8 +136,7 @@ blocks:
     blocks:
       - type: text
         text: >-
-          So sprichst du sie aus: c immer wie k, ae wie „ai“, v wie w. Also *via* wie „wia“, *aquae* wie „akwai“. Ein
-          Strich über einem Vokal heißt: lang sprechen. Zu jedem Wort lernst du den Genitiv und das Geschlecht.
+          So sprichst du sie aus: c immer wie k, ae wie „ai“, v wie w. Also *via* wie „wia“, *aquae* wie „akwai“. Zu jedem Wort lernst du den Genitiv und das Geschlecht.
       - type: vocabulary
         caption: Wörter für die Übungen
         languages: { source: de, target: la }
@@ -239,7 +237,7 @@ blocks:
                 message: "agricola ist maskulin, steht aber im a-Fach. Nominativ Plural dort: -ae."
               - answer: agricolās
                 message: "-ās ist Akkusativ Plural. Der Nominativ Plural (Wer?) endet im a-Fach auf -ae."
-        hint: "Nimm den Stamm (das Wort ohne -a) und hänge die Endung aus dem a-Fach an."
+        hint: "Nimm den Stamm aus dem Genitiv (ohne -ae) und hänge die Endung aus dem a-Fach an."
         explanation: "viam, silvīs, nautae, agricolae: Auch maskuline Wörter nehmen die Endungen des a-Fachs."
       - type: true-false
         id: a-dekl-genus

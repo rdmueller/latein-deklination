@@ -24,7 +24,7 @@ blocks:
           - text: "Ja: Es endet auf -a."
             correct: false
             info: "Ins a-Fach kommen Wörter mit dem Genitiv auf -ae. Der Genitiv ist hier dōnī."
-          - text: "Nein: Der Nominativ heißt dōnum, nicht dōna."
+          - text: "Nein: Der Genitiv heißt dōnī, nicht dōnae."
             correct: true
             info: "Genau: dōna ist eine andere Form von dōnum. Welche, siehst du gleich im o-Fach."
         explanation: "Das Wörterbuch zeigt das Fach: Nominativ und Genitiv zusammen."
@@ -35,8 +35,7 @@ blocks:
       - type: text
         text: >-
           Ins o-Fach kommen Wörter mit dem Genitiv auf *-ī*. Die eine Hälfte enden im Nominativ auf *-us* oder *-er*,
-          wie *dominus* (Herr) und *ager* (Feld). Sie sind meist maskulin. Die andere Hälfte endet auf *-um*, wie
-          *dōnum*. Sie sind neutrum. Genitiv, Dativ und Ablativ sind in beiden Hälften gleich. Verschieden sind vor allem Nominativ, Akkusativ und Vokativ im Plural.
+          wie *dominus* (Herr) und *ager* (Feld). Sie sind meist maskulin. Die andere Hälfte endet auf *-um*, wie *dōnum*. Sie sind neutrum; solche Wörter heißen Neutra (ein Neutrum). Genitiv, Dativ und Ablativ sind in beiden Hälften gleich. Verschieden sind vor allem Nominativ, Akkusativ und Vokativ im Plural.
 
 
           Drück die Pfeile ◀ ▶ bei Fall und Zahl. Im ersten Regal steht *dominus*, im zweiten *dōnum*. Achte auf
@@ -150,7 +149,7 @@ blocks:
     title: Wörter für die Übungen
     blocks:
       - type: text
-        text: "So sprichst du sie aus: c wie k, v wie w. Also *servus* wie „serwus“. Ein Strich heißt: lang sprechen."
+        text: "So sprichst du sie aus: c wie k, v wie w. Also *servus* wie „serwus“."
       - type: vocabulary
         caption: Wörter für die Übungen
         languages: { source: de, target: la }
@@ -182,7 +181,7 @@ blocks:
           - cue: "templum · Genitiv Plural"
             target: "[templōrum]"
             distractors: [[templārum, templum]]
-        hint: "Achte auf das Geschlecht: Neutra haben im Plural -a, die anderen Wörter -ī und -ōs."
+        hint: "Achte auf das Geschlecht des Worts und schau im passenden Regal nach."
         explanation: "servōs (-ōs, nicht -ās aus dem a-Fach), oppida (Neutrum-Plural auf -a), templōrum (Genitiv Plural im o-Fach)."
       - type: language-task
         id: o-dekl-tabelle

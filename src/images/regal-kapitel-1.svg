@@ -9,7 +9,7 @@
     <text x="95" y="70" font-weight="bold">a-Fach</text>
     <text x="245" y="70" font-weight="bold">o-Fach</text>
     <text x="395" y="70" font-weight="bold">3. Fach</text>
-    <text x="545" y="70" fill="#6f6658">neu</text>
+    <text x="545" y="70" fill="#6f6658">später</text>
   </g>
   <g font-family="Georgia, serif" font-size="28" fill="#2b2117" text-anchor="middle">
     <text x="95" y="150">puella</text>
@@ -24,5 +24,5 @@
   <g font-family="sans-serif" font-size="26" fill="#6f6658" text-anchor="middle">
     <text x="545" y="160">u-Fach</text><text x="545" y="200">e-Fach</text><text x="545" y="240">i-Stämme</text>
   </g>
-  <text x="20" y="390" font-family="sans-serif" font-size="26" fill="#2b2117">Lernform: Nominativ, Genitiv</text>
+  <text x="20" y="390" font-family="sans-serif" font-size="26" fill="#2b2117">Lernangabe: Nominativ, Genitiv</text>
 </svg>

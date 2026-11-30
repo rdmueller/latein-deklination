@@ -36,7 +36,7 @@ blocks:
       - type: text
         text: >-
           Ein Adjektiv hat drei Formen, eine für jedes Geschlecht: *bonus* (m.), *bona* (f.), *bonum* (n.). Die
-          maskuline Form nimmt die Endungen von *dominus*, die feminine die von *puella*, die neutrale die von *dōnum*.
+          maskuline Form nimmt die Endungen von *dominus*, die feminine die von *puella*, die Form für neutrum die von *dōnum*.
 
 
           Das Adjektiv steht im selben **Kasus**, **Numerus** und **Genus** wie sein Nomen. Diese Regel heißt kurz
@@ -97,15 +97,15 @@ blocks:
           - [Abl., "bon**ō**", "bon**ā**", "bon**ō**"]
           - [Vok., "bon**e**", "bon**a**", "bon**um**"]
       - type: table
-        caption: "Zum Nachlesen: Plural"
+        caption: "Zum Nachlesen: Plural, Endungen an bon-"
         header: [Fall, m., f., n.]
         rows:
-          - [Nom., "bon**ī**", "bon**ae**", "bon**a**"]
-          - [Gen., "bon**ōrum**", "bon**ārum**", "bon**ōrum**"]
-          - [Dat., "bon**īs**", "bon**īs**", "bon**īs**"]
-          - [Akk., "bon**ōs**", "bon**ās**", "bon**a**"]
-          - [Abl., "bon**īs**", "bon**īs**", "bon**īs**"]
-          - [Vok., "bon**ī**", "bon**ae**", "bon**a**"]
+          - [Nom., "-ī", "-ae", "-a"]
+          - [Gen., "-ōrum", "-ārum", "-ōrum"]
+          - [Dat., "-īs", "-īs", "-īs"]
+          - [Akk., "-ōs", "-ās", "-a"]
+          - [Abl., "-īs", "-īs", "-īs"]
+          - [Vok., "-ī", "-ae", "-a"]
   - type: section
     id: merke
     title: Stolpersteine bei Adjektiven
@@ -148,16 +148,16 @@ blocks:
         languages: { source: de, target: la }
         mode: choice
         items:
-          - cue: "nauta (m.) · froh"
+          - cue: "nauta · froh"
             target: "nauta [laetus]"
             distractors: [[laeta, laetum]]
-          - cue: "via (f.) · lang"
+          - cue: "via · lang"
             target: "via [longa]"
             distractors: [[longus, longum]]
-          - cue: "corpus (n.) · groß"
+          - cue: "corpus · groß"
             target: "corpus [magnum]"
             distractors: [[magnus, magna]]
-          - cue: "mīles (m.) · klein"
+          - cue: "mīles · klein"
             target: "mīles [parvus]"
             distractors: [[parva, parvum]]
         hint: "Schau auf das Geschlecht des Nomens, nicht auf seine Endung."
@@ -235,10 +235,10 @@ blocks:
       - type: figure
         image: images/regal-kapitel-1.svg
         alt: "Ein Regal mit vier Fächern: a-Fach mit puella, o-Fach mit dominus und dōnum, 3. Fach mit rēx und nōmen. Das vierte Fach ist grau beschriftet mit u-Fach, e-Fach und i-Stämme."
-        caption: "Schwarz: deine drei vollen Fächer mit ihren Musterwörtern und den Endungen im Nominativ und Genitiv. Grau: Fächer, die später dazukommen."
+        caption: "Schwarz: deine drei vollen Fächer mit ihren Musterwörtern und den Endungen im Nominativ und Genitiv. Grau: Fächer, die später dazukommen. Unten: die Lernangabe, mit der du jedes Nomen lernst."
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: text
         text: >-
           Geschafft! Du kannst Nomen in drei Fächern bilden und bestimmen und Adjektive nach der KNG-Regel dazustellen.
-          Später kommen neue Fächer dazu: die u- und die e-Deklination und Sonderfälle des 3. Fachs.
+          Später kommen neue Fächer dazu: das u-Fach und das e-Fach (u- und e-Deklination) und die i-Stämme, Sonderfälle des 3. Fachs.

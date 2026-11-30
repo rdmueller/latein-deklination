@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Im dritten Saal steht die Statue eines Königs mit zwei Schildern: *rēx* und *rēgis*. Nach dieser Seite findest
+          Im nächsten Saal steht die Statue eines Königs mit zwei Schildern: *rēx* und *rēgis*. Nach dieser Seite findest
           du den Stamm solcher Wörter und kannst sie in allen Fällen bilden und bestimmen. Du kennst schon das a- und
           das o-Fach.
       - type: figure
@@ -115,7 +115,7 @@ blocks:
         blocks:
           - type: text
             text: >-
-              **Geschlecht nicht raten:** Im 3. Fach verrät die Endung das Geschlecht nicht sicher. Ein Wort auf -us kann hier neutrum sein, und *lēx* und *vōx* sind feminin wie *māter*. Lerne es mit dem Wörterbuch.
+              **Geschlecht nicht raten:** Im 3. Fach verrät die Endung das Geschlecht nicht sicher. Ein Wort auf -us kann hier neutrum sein, ein Wort auf -x maskulin oder feminin. Lerne es mit dem Wörterbuch.
 
 
               **-ēs** steht dreimal: Nominativ, Akkusativ und Vokativ Plural. **-ibus** steht zweimal: Dativ und
@@ -129,7 +129,7 @@ blocks:
     blocks:
       - type: text
         text: >-
-          So sprichst du sie aus: c wie k, v wie w. Also *vōcis* wie „wohkis“. Ein Strich heißt: lang sprechen. Lerne
+          So sprichst du sie aus: c wie k, v wie w. Also *vōcis* wie „wohkis“. Lerne
           bei jedem Wort Nominativ, Genitiv und Geschlecht.
       - type: vocabulary
         caption: Wörter für die Übungen
@@ -180,7 +180,7 @@ blocks:
             mistakes:
               - answer: corp
                 message: "corpus gehört nicht ins o-Fach. Der Genitiv corporis ohne -is ergibt corpor-."
-        hint: "Streich beim Genitiv die Endung -is."
+        hint: "Den Genitiv findest du in der Lernangabe hinter dem Komma."
         explanation: "mīlit-, patr-, corpor-: immer der Genitiv ohne -is."
       - type: language-task
         id: dritte-tabelle
