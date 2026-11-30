@@ -53,7 +53,7 @@ Bild: Ein Siegerkranz aus Lorbeer, darunter ein Schild mit den Wörtern mīles f
 
 Die Adjektive der 3. Deklination unterscheidest du an der Lernangabe, also an ihren Formen im Nominativ: **dreiendig** wie *ācer, ācris, ācre* (scharf) mit einer Form für jedes Geschlecht, **zweiendig** wie *fortis, forte* mit *-is* für m. und f. und *-e* für n., **einendig** wie *fēlīx, fēlīcis* (glücklich) mit einer Form für alle. Bei den einendigen steht der Genitiv dabei: Er zeigt den Stamm.
 
-Alle drei Arten bekommen die Endungen der i-Stämme: Ablativ Singular *-ī*, Genitiv Plural *-ium*, Neutrum Plural *-ia*. Im Regal steht *fortis*. Dreh jetzt auch am Regler **Geschlecht (Genus)**: Maskulin und feminin sind gleich, das Neutrum wechselt ins Fach der Neutra.
+Fast alle diese Adjektive bekommen die Endungen der i-Stämme: Ablativ Singular *-ī*, Genitiv Plural *-ium*, Neutrum Plural *-ia*. Im Regal steht *fortis*. Dreh jetzt auch am Regler **Geschlecht (Genus)**: Maskulin und feminin sind gleich, das Neutrum wechselt ins Fach der Neutra.
 
 Interaktiv: Das Regal zeigt das Adjektiv fortis, forte (tapfer), Stamm fort-. Maskulin und feminin: fortis, fortis, fortī, fortem, fortī, fortis; Plural fortēs, fortium, fortibus, fortēs, fortibus, fortēs. Neutrum: forte, fortis, fortī, forte, fortī, forte; Plural fortia, fortium, fortibus, fortia, fortibus, fortia.
 
@@ -83,7 +83,7 @@ Zum Nachlesen: Plural:
 
 **Ablativ auf -ī:** *fortī*, nicht *forte*. Bei Nomen wie *rēx* heißt der Ablativ *rēge*, beim Adjektiv nicht. Wenige Adjektive haben doch -e; sie kommen hier nicht vor.
 
-**Das e bei -er:** *ācer, ācris* verliert es, *celer, celeris* behält es. Die Lernangabe zeigt es.
+**Das e bei -er:** *ācer, ācris* verliert es, *celer, celeris* behält es. Die Lernangabe zeigt es. *celer* hat außerdem den Genitiv Plural *celerum*.
 
 ### Wörter für die Übungen
 

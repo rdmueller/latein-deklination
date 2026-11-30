@@ -68,7 +68,7 @@ So baust du ein Adverb:
 
 **Merke: Merke**
 
-**Nicht verwechseln:** *laetē* (froh, als Adverb) und *laetae* (Formen des Adjektivs) klingen fast gleich. Das Adverb hat ein langes ē und passt zu keinem Nomen.
+**Nicht verwechseln:** *laetē* (froh, als Adverb) und *laetae* (Formen des Adjektivs) sehen fast gleich aus. Das Adverb hat ein langes ē und passt zu keinem Nomen.
 
 **Den Stamm vom Genitiv nehmen:** bei einendigen Adjektiven steckt er nicht im Nominativ: *fēlīx, fēlīcis*.
 
@@ -100,7 +100,7 @@ Vokabeln (Latein – Deutsch): Wörter für die Übungen
 
 Bild: Ein Regal mit fünf Fächern: a-Fach, o-Fach, 3. Fach mit i-Stämmen, u-Fach und e-Fach, darunter die Adverb-Endungen -ē, -iter und -er. Bildunterschrift: Dein Regal nach drei Kapiteln: fünf Fächer mit ihren Musterwörtern. Unten die Endungen, mit denen du Adverbien baust.
 
-Geschafft! Am Wagenrennen weißt du jetzt: *celeriter* sagt, wie der Wagen fährt. Dein Regal hat fünf Fächer, und du kannst Adjektive aller Fächer und Adverbien bilden. Als Nächstes könnten die Steigerungsformen kommen: schneller, am schnellsten.
+Geschafft! Am Wagenrennen weißt du jetzt: *celeriter* sagt, wie der Wagen fährt. Dein Regal hat fünf Fächer, und du kannst Adjektive der a-/o- und der 3. Deklination und Adverbien bilden. Als Nächstes könnten die Steigerungsformen kommen: schneller, am schnellsten.
 
 ### Aufgabe adv-einstieg
 
@@ -120,13 +120,13 @@ Geschafft! Am Wagenrennen weißt du jetzt: *celeriter* sagt, wie der Wagen fähr
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ miserē – Ja: Stamm miser- und -ē.
-  - ✗ misera – Nein: Das ist eine Form des Adjektivs (feminin).
+  - ✗ misera – Nein: Das ist eine Form des Adjektivs (feminin Singular oder Neutrum Plural).
   - ✓ fēlīciter – Ja: Stamm fēlīc- und -iter.
   - ✗ fēlīcis – Nein: Das ist der Genitiv des Adjektivs.
   - ✓ sapienter – Ja: Stamm auf -nt- und -er.
   - ✗ pulchrae – Nein: Das ist eine Form des Adjektivs, kein Adverb auf -ē.
 - Lösung: miserē; fēlīciter; sapienter
-- Erklärung: Adverbien enden auf -ē, -iter oder -er und passen zu keinem Nomen.
+- Erklärung: Adverbien, die von Adjektiven gebildet werden, enden meist auf -ē, -iter oder -er (Stamm auf -nt-) und passen zu keinem Nomen.
 - Link: [../?via=tutor#adv-erkennen](../?via=tutor#adv-erkennen)
 
 ### Aufgabe adv-waehlen

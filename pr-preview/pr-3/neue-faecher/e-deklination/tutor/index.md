@@ -51,7 +51,7 @@ Bild: Ein römischer Kalenderstein mit Löchern für die Tage, darunter ein Schi
 
 ### Ein Fach, in dem fast überall ein e steht
 
-Ins e-Fach kommen die Wörter mit dem Genitiv auf *-eī* oder *-ēī*: *diēs, diēī m.* Fast alle Endungen beginnen mit einem *e*. Das e-Fach ist klein: Es hat nur wenige Wörter, die meisten davon feminin.
+Ins e-Fach kommen die Wörter mit dem Genitiv auf *-eī* oder *-ēī*: *diēs, diēī m.* Alle Endungen beginnen mit einem *e*. Das e-Fach ist klein: Es hat nur wenige Wörter, die meisten davon feminin.
 
 Im Regal steht *diēs*: der Stamm *di-* im vollen Rahmen, die Endung im gestrichelten Rahmen. Drück die Pfeile ◀ ▶ bei Fall und Zahl. ▼ zeigt das Fach, ▶ den Fall, das Feld deiner Endung ist blau umrandet. Unter der Form steht, wo dieselbe Form noch vorkommt.
 
@@ -81,7 +81,7 @@ Zum Nachlesen: diēs im Plural:
 
 **-ēī oder -eī:** Im Genitiv und Dativ Singular bleibt das e lang, wenn davor ein Vokal steht (*di-ēī*). Steht davor ein Konsonant, ist das e kurz: Endung *-eī*.
 
-**-ēs:** steht bei *diēs* viermal: im Nominativ Singular und im Nominativ, Akkusativ und Vokativ Plural.
+**-ēs:** steht bei *diēs* fünfmal: im Nominativ und Vokativ Singular und im Nominativ, Akkusativ und Vokativ Plural.
 
 **Geschlecht:** Fast alle Wörter im e-Fach sind feminin. *diēs* ist maskulin; als „Termin“ kommt es auch feminin vor.
 

@@ -51,7 +51,7 @@ Bild: Ein Rechenbrett mit Kugeln auf drei Stangen, darunter ein Schild mit dem W
 
 ### Drei Zahlwörter werden dekliniert, die anderen nicht
 
-Der Zahlenstrahl zeigt die Grundzahlen von eins bis zehn. Die eingerahmten Zahlen *ūnus*, *duo* und *trēs* werden dekliniert und richten sich nach ihrem Nomen. Die grauen Zahlen von *quattuor* bis *decem* bleiben immer gleich, ebenso *centum* (hundert) und *mīlle* (tausend). Für die Zahlwörter gibt es kein eigenes Fach im Regal: *ūnus*, *duo* und *trēs* haben eigene Formen.
+Der Zahlenstrahl zeigt die Grundzahlen von eins bis zehn. Die eingerahmten Zahlen *ūnus*, *duo* und *trēs* werden dekliniert und richten sich nach ihrem Nomen. Die grauen Zahlen von *quattuor* bis *decem* bleiben immer gleich, ebenso *centum* (hundert) und *mīlle* (tausend). *ūnus* und *trēs* folgen fast bekannten Fächern, *duo* hat eigene Endungen. Darum zeigen hier Tabellen statt des Regals die Formen.
 
 Bild: Zahlenstrahl von 1 bis 10. Darunter eingerahmt: 1 ūnus, 2 duo, 3 trēs. Grau daneben: 4 quattuor, 5 quīnque, 6 sex, 7 septem, 8 octō, 9 novem, 10 decem. Bildunterschrift: Eingerahmt: wird dekliniert. Grau: bleibt immer gleich.
 
@@ -149,7 +149,7 @@ Du kennst jetzt die Grundzahlen bis zehn, die Ordnungszahlen bis zum zehnten und
 
 - Aufgabe: Ordne jeder Ordnungszahl die passende Grundzahl zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: prīmus – ūnus; secundus – duo; quīntus – quīnque; nōnus – novem; decimus – decem
+- Lösung: prīmus – ūnus; secundus – duo; sextus – sex; septimus – septem; decimus – decem
 - Erklärung: prīmus und secundus sehen ihrer Grundzahl gar nicht ähnlich: Die musst du lernen.
 - Link: [../?via=tutor#zahl-ordnung](../?via=tutor#zahl-ordnung)
 
@@ -159,12 +159,12 @@ Du kennst jetzt die Grundzahlen bis zehn, die Ordnungszahlen bis zum zehnten und
 - Antwortformat: für jede Lücke ein Wort wählen
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung falsch, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen falsch
 - Einträge (Vorgabe → Lösung):
-1. zwei Mädchen (Nominativ) → duae puellae
-2. drei Tempel (Akkusativ) → tria templa
+1. zwei Seeleute (Nominativ) → duo nautae
+2. drei Hörner (Akkusativ) → tria cornua
 3. mit zwei Seeleuten (Ablativ) → duōbus nautīs
-4. einem Soldaten (Dativ) → ūnī mīlitī
+4. eines einzigen Mädchens (Genitiv) → ūnīus puellae
 - Tipp der App: Welches Geschlecht hat das Nomen? nauta ist ein Mann.
-- Erklärung: duae puellae (f.), tria templa (n.), duōbus nautīs (nauta ist m.), ūnī mīlitī (Dativ von ūnus).
+- Erklärung: duo nautae und duōbus nautīs (nauta ist m.), tria cornua (n.), ūnīus puellae (Genitiv von ūnus in allen Geschlechtern).
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#zahl-kng](../?via=tutor#zahl-kng)
 
@@ -179,7 +179,7 @@ Du kennst jetzt die Grundzahlen bis zehn, die Ordnungszahlen bis zum zehnten und
 2. duo (feminin) · Dativ → duābus
      - duis: duo hat eigene Endungen: Dativ feminin duābus.
 3. ūnus (maskulin) · Genitiv → ūnīus
-     - uno: ūnus bildet den Genitiv nicht wie bonus, sondern auf -īus: ūnīus.
+     - uni: ūnī ist der Dativ. ūnus bildet den Genitiv nicht wie bonus (bonī), sondern auf -īus: ūnīus.
 - Tipp der App: Schau in die drei Tabellen oben.
 - Erklärung: trium, duābus, ūnīus.
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
@@ -187,7 +187,7 @@ Du kennst jetzt die Grundzahlen bis zehn, die Ordnungszahlen bis zum zehnten und
 
 ### Aufgabe zahl-alle
 
-- Aufgabe: Bestimme tribus. Kreuze alle Möglichkeiten an.
+- Aufgabe: Bestimme tribus (von trēs). Kreuze alle Möglichkeiten an.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Genitiv – Nein: Der Genitiv heißt trium.
@@ -200,7 +200,7 @@ Du kennst jetzt die Grundzahlen bis zehn, die Ordnungszahlen bis zum zehnten und
 
 ### Aufgabe zahl-quattuor
 
-- Aufgabe: quattuor wird dekliniert wie trēs: Der Genitiv heißt quattuōrum.
+- Aufgabe: quattuor wird dekliniert wie trēs.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
 - Erklärung: Die Aussage stimmt nicht: quattuor bleibt immer gleich, wie alle Grundzahlen von vier bis zehn.

@@ -51,7 +51,7 @@ Bild: Ein Stadtmodell mit Häusern und einem Tempel, darunter zwei Schilder mit 
 
 ### Zwei Gruppen im 3. Fach mit -ium
 
-Im Regal bekommt das 3. Fach zwei neue Teile. **Mischstämme** haben im Genitiv Plural *-ium*, sonst die Endungen von *rēx*. Du erkennst sie so: Nominativ und Genitiv haben gleich viele Silben und enden auf *-is* oder *-ēs* (*cīvis, cīvis* Bürger), oder der Stamm endet auf zwei Konsonanten (*urbs, urb-is*).
+Im Regal bekommt das 3. Fach zwei neue Teile. **Mischstämme** haben im Genitiv Plural *-ium*, sonst die Endungen von *rēx*. Du erkennst sie so: Nominativ und Genitiv haben gleich viele Silben und enden auf *-is* oder *-ēs* (*cīvis, cīvis* Bürger), oder der Genitiv hat eine Silbe mehr als der Nominativ und der Stamm endet auf zwei Konsonanten (*urbs, urb-is*).
 
 **Neutra auf -e, -al, -ar** (*mare, maris* Meer) haben außerdem den Ablativ Singular auf *-ī* und den Plural auf *-ia*.
 
@@ -81,15 +81,15 @@ Zum Nachlesen: Plural:
 
 **Merke: Merke**
 
-**Gleich viele Silben reicht nicht:** Die Wörter müssen im Nominativ auch auf -is oder -ēs enden. *pater, patris* hat zwar gleich viele Silben, endet aber auf -er: Genitiv Plural *patrum*.
+**Gleich viele Silben reicht nicht:** Die Wörter müssen im Nominativ auch auf -is oder -ēs enden. *pater, patris* hat zwar gleich viele Silben, endet aber auf -er: Genitiv Plural *patrum*. Die zweite Regel gilt für *pater* auch nicht, obwohl *patr-* auf zwei Konsonanten endet: Der Genitiv hat keine Silbe mehr.
 
 **Ein Konsonant reicht nicht:** Bei *rēx, rēg-is* steht vor -is nur ein Konsonant: *rēgum*.
 
-**Ablativ auf -ī:** nur bei den Neutra auf -e, -al, -ar. *urbs* hat den Ablativ *urbe*.
+**Ablativ auf -ī:** Von den Nomen dieser Seite haben ihn nur die Neutra auf -e, -al, -ar. *urbs* hat den Ablativ *urbe*.
 
 ### Wörter für die Übungen
 
-So sprichst du sie aus: Ein Strich heißt: lang sprechen. Bei *animal* ist das a vor dem l nur im Nominativ kurz, sonst lang: *animālis*.
+So sprichst du sie aus: Ein Strich heißt: lang sprechen. Bei *animal* ist das a vor dem l nur in der Form *animal* kurz (Nominativ, Akkusativ, Vokativ Singular), sonst lang: *animālis*.
 
 Vokabeln (Latein – Deutsch): Wörter für die Übungen
 - hostis, hostis (m) – der Feind
@@ -113,9 +113,9 @@ Vokabeln (Latein – Deutsch): Wörter für die Übungen
 
 - Aufgabe `i-regel` (unten)
 
-### Das 3. Fach ist vollständig
+### Die wichtigsten Sonderfälle des 3. Fachs
 
-Jetzt kennst du auch die Sonderfälle des 3. Fachs: Bei Mischstämmen und Neutra auf -e, -al, -ar steht ein i vor der Endung. Im nächsten Saal liegt ein Rechenbrett. Dort lernst du die lateinischen Zahlwörter, und eines davon ist selbst ein i-Stamm.
+Jetzt kennst du auch die Sonderfälle des 3. Fachs: Mischstämme haben im Genitiv Plural -ium, die Neutra auf -e, -al, -ar dazu den Ablativ auf -ī und den Plural auf -ia. Im nächsten Saal liegt ein Rechenbrett. Dort lernst du die lateinischen Zahlwörter, und eines davon ist selbst ein i-Stamm.
 
 ### Aufgabe i-einstieg
 
@@ -135,10 +135,10 @@ Jetzt kennst du auch die Sonderfälle des 3. Fachs: Bei Mischstämmen und Neutra
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ hostis, hostis – Ja: gleich viele Silben und Nominativ auf -is.
-  - ✗ pater, patris – Nein: gleich viele Silben, aber Nominativ auf -er. Also patrum.
-  - ✓ mōns, montis – Ja: Der Stamm mont- endet auf zwei Konsonanten.
+  - ✗ pater, patris – Nein: Nominativ auf -er, und der Genitiv hat keine Silbe mehr. Also patrum.
+  - ✓ mōns, montis – Ja: Genitiv mit einer Silbe mehr, Stamm mont- auf zwei Konsonanten.
   - ✗ mercātor, mercātōris – Nein: Vor -is steht nur ein Konsonant. Also mercātōrum.
-  - ✓ nox, noctis – Ja: Der Stamm noct- endet auf zwei Konsonanten.
+  - ✓ nox, noctis – Ja: Genitiv mit einer Silbe mehr, Stamm noct- auf zwei Konsonanten.
   - ✗ rēx, rēgis – Nein: Vor -is steht nur ein Konsonant. Also rēgum.
 - Lösung: hostis, hostis; mōns, montis; nox, noctis
 - Erklärung: hostium, montium, noctium; aber patrum, mercātōrum, rēgum.
@@ -149,7 +149,7 @@ Jetzt kennst du auch die Sonderfälle des 3. Fachs: Bei Mischstämmen und Neutra
 - Aufgabe: Ordne jedem Wort seinen Genitiv Plural zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: pars, partis – partium; māter, mātris – mātrum; ars, artis – artium; homō, hominis – hominum
-- Erklärung: pars und ars: Stamm auf zwei Konsonanten, also -ium.
+- Erklärung: pars, ars: eine Silbe mehr, zwei Konsonanten, also -ium. māter, mātris: mātrum.
 - Link: [../?via=tutor#i-genitiv-plural](../?via=tutor#i-genitiv-plural)
 
 ### Aufgabe i-tabelle
@@ -165,7 +165,7 @@ Jetzt kennst du auch die Sonderfälle des 3. Fachs: Bei Mischstämmen und Neutra
 5. Ablativ · animālibus
 6. Vokativ · animālia
 - Tipp der App: Stamm animāl- aus dem Genitiv. animal ist ein Neutrum auf -al.
-- Erklärung: Neutra auf -al: Nominativ, Akkusativ und Vokativ Plural auf -ia, Genitiv Plural auf -ium.
+- Erklärung: Neutra auf -al: Plural auf -ia, Genitiv Plural auf -ium.
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#i-tabelle](../?via=tutor#i-tabelle)
 
@@ -194,7 +194,7 @@ Jetzt kennst du auch die Sonderfälle des 3. Fachs: Bei Mischstämmen und Neutra
 2. nox · Akkusativ Singular → noctem
      - noxem: Der Stamm kommt aus dem Genitiv noctis: noct-.
 3. ars · Ablativ Singular → arte
-     - arti: Den Ablativ auf -ī haben nur die Neutra auf -e, -al, -ar. ars hat arte.
+     - arti: ars ist kein Neutrum auf -e, -al, -ar: Ablativ arte.
 4. hostis · Genitiv Plural → hostium
      - hostum: hostis, hostis hat gleich viele Silben und endet auf -is: Genitiv Plural -ium.
 - Tipp der App: Erst den Stamm aus dem Genitiv, dann prüfen: Gehört das Wort zu einer der beiden Gruppen?
