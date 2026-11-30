@@ -5,59 +5,137 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
-
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+- Latein als 2. Fremdsprache am Gymnasium. Stufe 5-6 der Lernlandkarte = 1. und 2. Lernjahr (meist Klasse 6 und 7),
+  7-8 = 3./4. Lernjahr, 9-10 = 5./6. Lernjahr. Katalog: `grades: [6, 7, 8]`.
+- Orientierung: die Lernlandkarte `map/latein.yaml` in lernapps/apps, Strang `latein/formenlehre`. Kein Lehrplan
+  nötig; die Reihenfolge kommt aus `requires` der Karte.
+- Latein ist Reflexionssprache: keine Kommunikationssituationen, kein Hören/Sprechen (keine Stimme für Latein).
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Strand-App `latein/formenlehre`. Version 1 = Kapitel 1. Spätere Kapitel kommen als `increment/<stufe>`.
+
+Kapitel `stamm-und-endung` (Stufe 5-6), Seiten in `src/stamm-und-endung/`:
+
+| Datei | `competencies` / `recap` | Ich kann … |
+|---|---|---|
+| `das-brauchst-du.yaml` | `recap: [latein/wortarten]` | die Wortarten Substantiv, Adjektiv, Verb, Pronomen, Adverb, Präposition und Konjunktion unterscheiden. |
+| `kasus-numerus-genus.yaml` | `kasus-numerus-genus` | bei einem Nomen Kasus, Numerus und Genus bestimmen und die sechs lateinischen Kasus nennen. |
+| `a-deklination.yaml` | `a-deklination` | Substantive der a-Deklination in allen Kasus bilden und bestimmen. |
+| `o-deklination.yaml` | `o-deklination` | Substantive der o-Deklination auf -us, -er und -um in allen Kasus bilden und bestimmen. |
+| `dritte-deklination.yaml` | `dritte-deklination` | Substantive der 3. Deklination bilden und bestimmen und dabei Nominativ und Stamm zusammen lernen. |
+| `adjektive-a-o-deklination.yaml` | `adjektive-a-o-deklination` | Adjektive der a- und o-Deklination wie bonus, bona, bonum bilden und dem passenden Substantiv zuordnen. |
+
+Exercise ids: `<seite>-<kurzname>`, z. B. `a-dekl-zuordnen`, `a-dekl-tabelle`, `a-dekl-alle`, `a-dekl-bilden`,
+`a-dekl-genus`.
+
+Geplante Kapitel (Karte, nicht gebaut): 2 „Neue Fächer im Regal“ (7-8): `u-deklination`, `e-deklination`,
+`dritte-deklination-i-staemme`, `zahlwoerter`; 3 „Adjektive der 3. Deklination und Adverbien“ (7-8):
+`adjektive-dritte-deklination`, `adverbien-bilden`; 4 „Steigern und vergleichen“ (9-10): `komparation-adjektive`,
+`komparation-adverbien`. Nicht in dieser App: Pronomen (#530), Partizipien (#534), Kasusfunktionen im Satz (#533),
+römische Zahlzeichen (#540).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- Jede Seite: Abschnitte mit festen ids in dieser Reihenfolge: `einstieg` (Museumsschild + erste leichte Aufgabe),
+  `erklaerung` (Regal-Baustein, dann Tabellen Singular und Plural getrennt), `merke` (nur wo nötig: Fallen,
+  Ausnahmen), `woerter` (Aussprachehinweis als Text, dann `vocabulary` „Wörter für die Übungen“), `uebung`
+  (mind. 5 Übungen, leicht → schwer, wechselnde Arten), `rueckblick` (was du jetzt kannst, was als Nächstes kommt).
+  Recap-Seite: nur Text und eine Übung.
+- Seitenziel steht im ersten Absatz von `einstieg` („Nach dieser Seite kannst du …“).
+- Länge: höchstens 350 Wörter Erklärtext und 350 Wörter in Aufgaben/Feedback pro Seite.
+- Geschichte: ein Rundgang durch ein ausgedachtes Römermuseum, keine Figuren. Jede Seite beginnt an einem
+  Ausstellungsstück mit lateinischem Schild (Mosaik, Vitrine, Statue, Grabstein). Die Schilder sind Rahmen, keine
+  Pflichtlektüre.
+- Das Regal wächst: Seite 1 leere Fächer, Seite 2 a-Fach, Seite 3 o-Fach, Seite 4 3. Fach, Seite 5 Genus-Regler
+  aktiv; Rückblick der Seite 5 zeigt das ganze Regal nach Kapitel 1.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- Anrede: du. Kurze Sätze, Klasse 6.
+- Fachwörter deutsch mit lateinischem Namen in Klammern beim ersten Vorkommen auf jeder Seite: Fall (Kasus),
+  Zahl (Numerus), Geschlecht (Genus), Nominativ, Genitiv, Dativ, Akkusativ, Ablativ, Vokativ (Anredefall).
+  Abkürzungen nach Einführung: Nom., Gen., Dat., Akk., Abl., Vok., Sg., Pl., m., f., n.
+- Bildwörter (immer gleich): Regal, Fach (a-Fach, o-Fach, 3. Fach), Zeile (= ein Fall), Stamm (fester Baustein),
+  Endung (austauschbarer Baustein), Drehregler, Lernangabe (Wort, Genitiv, Genus).
+- Kasusreihenfolge immer Nom., Gen., Dat., Akk., Abl., Vok. (deutsche Schulbücher).
+- Makrons auf allen lateinischen Wörtern (nach Wiktionary): Abl. Sg. -ā, -ō; Dat./Abl. Pl. -īs; Akk. Pl. -ās, -ōs,
+  -ēs; Gen. Pl. -ārum, -ōrum, -um. Schreibaufgaben mit `form: { accents: ok }`, der Aufgabentext sagt:
+  „Längenstriche musst du nicht schreiben.“
+- Aussprache restituiert: c/ch = k, ae = ai, v = w; als Text vor dem Wortblock, nie im `note`.
+- Namen im deutschen Text deutsch; Latein nur, wo Latein gezeigt wird.
+- „Bestimmen“ heißt: alle Möglichkeiten nennen (Fall, Zahl, Geschlecht).
+- Jedes lateinische Wort hat in der ganzen App genau eine Bedeutung (siehe Wortliste unter Exercise patterns).
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+Übungsfelder ohne Markdown. Richtige Option an wechselnden Positionen (die Laufzeit mischt nicht). Jede falsche
+Antwort nennt die Regel. Übungswörter einer Seite ≠ Erklärwörter derselben Seite.
+
+- Formentabelle: `language-task`, `mode: table`, `languages: { source: de, target: la }`, `form: { accents: ok }`,
+  eine Tabelle Singular oder Plural, Spalten [Fall, Form]. Beispiel `a-deklination.yaml`, `a-dekl-tabelle`.
+- Form bilden: `language-task` `mode: write` mit `cue` („īnsula · Akk. Pl.“), `form: { accents: ok }`, je Item 1–3
+  `mistakes` (Endung aus dem falschen Fach, falscher Fall). Beispiel `a-dekl-bilden`.
+- Form wählen: `language-task` `mode: choice` mit `distractors` (KNG-Lücken auf der Adjektivseite).
+- Alle Möglichkeiten: `multiple-choice` „Kreuze alle Möglichkeiten an“; jede Option mit `info`, das die Regel nennt;
+  `explanation` nennt alle Möglichkeiten und was im Satz entscheidet (ohne Satzlehre). Beispiel `a-dekl-alle`.
+- Zuordnen: `matching`, rechte Seite ≤ 35 Zeichen (Form ↔ Bestimmung, Fall ↔ Frage, Nom. ↔ Gen.).
+- Reihenfolge: `ordering` (sechs Fälle).
+- Genusregeln: `true-false` mit `hint` (agricola/nauta m., fāgus f., corpus n.).
+- Keine `open-task`, kein `generated`, kein `scope`.
+
+Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü) pro Seite:
+- kasus-numerus-genus: E amīcus/amīca/dōnum (nur gezeigt), Ü puer, puerī m. Junge; fēmina, fēminae f. Frau;
+  templum, templī n. Tempel.
+- a-deklination: E puella, puellae f. Mädchen; Ü via, viae f. Weg, Straße; īnsula, īnsulae f. Insel; silva, silvae
+  f. Wald; aqua, aquae f. Wasser; agricola, agricolae m. Bauer; nauta, nautae m. Seemann.
+- o-deklination: E dominus, dominī m. Herr; ager, agrī m. Feld, Acker; dōnum, dōnī n. Geschenk; fīlius, fīliī m.
+  Sohn; Ü servus, servī m. Sklave; amīcus, amīcī m. Freund; magister, magistrī m. Lehrer; oppidum, oppidī n.
+  Stadt; bellum, bellī n. Krieg; fāgus, fāgī f. Buche (+ puer, templum aus Seite 1).
+- dritte-deklination: E rēx, rēgis m. König; nōmen, nōminis n. Name; Ü mīles, mīlitis m. Soldat; lēx, lēgis f.
+  Gesetz; vōx, vōcis f. Stimme; pater, patris m. Vater; māter, mātris f. Mutter; corpus, corporis n. Körper;
+  homō, hominis m. Mensch; mercātor, mercātōris m. Händler.
+- adjektive: E bonus, bona, bonum gut; Ü magnus, -a, -um groß; parvus, -a, -um klein; laetus, -a, -um froh; longus,
+  -a, -um lang; pulcher, pulchra, pulchrum schön; miser, misera, miserum arm, elend (+ Nomen der Seiten 2–4).
+- Nur Wörter mit Gen. Pl. -um in der 3. Deklination (keine i-Stämme vor Kapitel 2).
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- Vue-Baustein `Regal` (`src/components/Regal.vue`, Logik `Regal.ts`, Test `Regal.test.ts`), kein Übungsbaustein.
+  Props: `faecher` (die Fach-Datensätze aus `src/data/faecher.yaml` über `{ data: faecher }`), `zeigen` (ids der
+  geöffneten Fächer), `wort` (das Erklärwort: `stamm`, `nominativ`, `vokativ` optional, `fach`, `genus`,
+  `bedeutung`), `genusDrehbar` (nur Adjektivseite), Texte als Props. Drei Drehregler als Buttons ◀ ▶ mit
+  Beschriftung („Fall: Dativ“), Zustand per `aria-live`. Darunter die Form: Stamm (volle Linie, Baustein-Farbe)
+  + Endung (gestrichelt, zweite Farbe), daneben die Bestimmung als Satz. Darunter das Regal: Zeile = Fall, Spalte =
+  Fach, gewählte Zeile markiert (Farbe + Pfeil). Bei 360 px nur das aktive Fach und seine Nachbarn; kein seitliches
+  Scrollen. Leere Fächer grau „kommt später“. Startzustand Nom. Sg. Er zeigt nur das Erklärwort, nie ein Wort der
+  Übungen.
+- `nojs`: die Tabellen Singular und Plural des Erklärworts als Text.
+- SVG „Dein Regal nach Kapitel 1“ (`src/images/regal-kapitel-1.svg`), selbst gezeichnet, Schrift ≥ 24 bei 640 px,
+  unten rechts frei (Lizenz-Badge). CC BY 4.0. Jede Farbe/Form im Text erklärt.
+- Farben des Bausteins: Stamm und Endung je mit eigener Farbe und zweitem Merkmal (Linie voll/gestrichelt), Texte über
+  `--page-*`-Variablen.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+- Lernlandkarte Latein (lernapps/apps `map/latein.yaml`, https://lernapps.net/apps/map/latein.json).
+- Wiktionary (en), Kopfzeilen `la-noun`/`la-adj` jedes Lemmas, geöffnet 2026-11-30: Längen, Genitiv, Genus.
+  Neues Wort → erst dort prüfen.
+- Wikipedia (de) „Lateinische Grammatik“ (Genus, Vokativ, Deklinationen): nur Fakten, keine Sätze.
+- Wiederholung: latein-wortbaum (https://rdmueller.github.io/latein-wortbaum/), Begriffe Wortart, Lernangabe.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Kompetenzen aus `map/latein.yaml` (Strang formenlehre) mit ihren ids; Reihenfolge nach `requires`.
+2. Ordner `src/<kapitel-id>/` mit `chapter.yaml` (title, summary, pages); in `src/app.yaml` an `chapters` anhängen.
+3. Neue Fächer als Datensätze in `src/data/faecher.yaml` (id, Titel, Genus, Endungen Sg./Pl. in Kasusreihenfolge).
+4. Jede Seite nach „Content structure“, Regal mit den neuen Fach-ids in `zeigen`; neue Wörter erst in Wiktionary
+   prüfen und in die Wortliste oben eintragen.
+5. Übungen nach „Exercise patterns“, Arten anders mischen als auf der Vorseite.
+6. `npx --no -- lernapps check`, 360-px-Durchsicht, Lernenden- und Fachprüfung, Commit auf `increment/<stufe>`.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+None yet.
