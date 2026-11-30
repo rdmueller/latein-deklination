@@ -50,8 +50,17 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ### Kapitel „Neue Fächer im Regal“
 
-- keine Selbsteinschätzung
+- Selbsteinschätzung des Kapitels
 - „u-Deklination“
+- „e-Deklination“
+- „3. Deklination: i-Stämme“
+- „Zahlwörter“
+
+### Kapitel „Adjektive der 3. Deklination und Adverbien“
+
+- Selbsteinschätzung des Kapitels
+- „Adjektive der 3. Deklination“
+- „Adverbien bilden“
 
 ## Die Aufgaben dieser Selbsteinschätzung
 

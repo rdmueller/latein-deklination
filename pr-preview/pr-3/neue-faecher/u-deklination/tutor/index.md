@@ -170,17 +170,17 @@ Dein Regal hat jetzt ein u-Fach. Jetzt weißt du auch, was das zweite Schild am 
 
 ### Aufgabe u-dekl-alle
 
-- Aufgabe: Bestimme impetūs (impetus heißt Angriff). Kreuze alle Möglichkeiten an.
+- Aufgabe: Bestimme exercitūs (exercitus heißt Heer). Kreuze alle Möglichkeiten an.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Genitiv Singular – Ja: des Angriffs.
-  - ✗ Dativ Singular – Nein: Dativ Singular ist impetuī.
-  - ✓ Nominativ Plural – Ja: die Angriffe.
+  - ✓ Genitiv Singular – Ja: des Heeres.
+  - ✗ Dativ Singular – Nein: Dativ Singular ist exercituī.
+  - ✓ Nominativ Plural – Ja: die Heere.
   - ✓ Akkusativ Plural – Ja: -ūs ist auch Akkusativ Plural.
-  - ✗ Nominativ Singular – Nein: Der Nominativ Singular hat ein kurzes u, impetus.
+  - ✗ Nominativ Singular – Nein: Der Nominativ Singular hat ein kurzes u, exercitus.
   - ✓ Vokativ Plural – Ja: Der Vokativ ist gleich dem Nominativ.
 - Lösung: Genitiv Singular; Nominativ Plural; Akkusativ Plural; Vokativ Plural
-- Erklärung: impetūs hat vier Möglichkeiten. Welche gemeint ist, zeigt der Satz.
+- Erklärung: exercitūs hat vier Möglichkeiten. Welche gemeint ist, zeigt der Satz.
 - Link: [../?via=tutor#u-dekl-alle](../?via=tutor#u-dekl-alle)
 
 ### Aufgabe u-dekl-bilden
