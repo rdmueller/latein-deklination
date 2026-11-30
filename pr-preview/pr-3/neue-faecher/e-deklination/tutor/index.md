@@ -43,7 +43,7 @@ Das e-Fach im Regal: Wörter wie diēs und rēs in allen Fällen bilden und best
 
 ### Am Kalenderstein: ein Tag oder viele?
 
-Im nächsten Saal steht ein römischer Kalenderstein. In seine Löcher steckten die Römer einen Stift für jeden Tag. Auf dem Schild steht *diēs*. Nach dieser Seite kannst du Wörter wie *diēs* (Tag) in allen Fällen bilden und bestimmen. Du kennst schon das u-Fach von der Seite davor.
+Im nächsten Saal steht ein römischer Kalenderstein. In seine Löcher steckten die Römer einen Stift für jeden Tag. Auf dem Schild steht *diēs*. Nach dieser Seite kannst du Wörter wie *diēs* (Tag) in allen Fällen bilden und bestimmen. Du brauchst dafür die Lernangabe mit dem Genitiv, wie auf der Seite davor.
 
 Bild: Ein römischer Kalenderstein mit Löchern für die Tage, darunter ein Schild mit dem Wort diēs. Bildunterschrift: Das Schild am Kalenderstein.
 
@@ -102,7 +102,7 @@ Vokabeln (Latein – Deutsch): Wörter für die Übungen
 
 - Aufgabe `e-dekl-faecher` (unten)
 
-- Aufgabe `e-dekl-genitiv` (unten)
+- Aufgabe `e-dekl-dativ` (unten)
 
 - Aufgabe `e-dekl-tabelle` (unten)
 
@@ -114,7 +114,7 @@ Vokabeln (Latein – Deutsch): Wörter für die Übungen
 
 ### Das e-Fach steht
 
-Dein Regal hat jetzt auch ein e-Fach. Am Kalenderstein war *diēs* Plural, weil der Führer von vielen Tagen sprach. Im nächsten Saal steht ein Stadtmodell. Dort lernst du Wörter des 3. Fachs kennen, die sich ein wenig anders verhalten.
+Dein Regal hat jetzt auch ein e-Fach. Am Kalenderstein war *diēs* Plural, weil der Führer von vielen Tagen sprach. Im nächsten Saal kehrst du zum 3. Fach zurück: Einige seiner Wörter verhalten sich ein wenig anders.
 
 ### Aufgabe e-dekl-einstieg
 
@@ -135,19 +135,19 @@ Dein Regal hat jetzt auch ein e-Fach. Am Kalenderstein war *diēs* Plural, weil 
 - Erklärung: Der Genitiv zeigt das Fach: -eī e-Fach, -ūs u-Fach, -is 3. Fach, -ae a-Fach, -ī o-Fach.
 - Link: [../?via=tutor#e-dekl-faecher](../?via=tutor#e-dekl-faecher)
 
-### Aufgabe e-dekl-genitiv
+### Aufgabe e-dekl-dativ
 
-- Aufgabe: Wähle den Genitiv Singular. Achte auf den Längenstrich.
+- Aufgabe: Wähle den Dativ Singular. Achte auf den Längenstrich.
 - Antwortformat: für jede Lücke ein Wort wählen
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung falsch, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen falsch
 - Einträge (Vorgabe → Lösung):
-1. aciēs · Genitiv Singular → aciēī
-2. spēs · Genitiv Singular → speī
-3. fidēs · Genitiv Singular → fideī
+1. aciēs · Dativ Singular → aciēī
+2. spēs · Dativ Singular → speī
+3. fidēs · Dativ Singular → fideī
 - Tipp der App: Steht vor der Endung ein Vokal oder ein Konsonant?
-- Erklärung: aciēī mit langem e nach dem Vokal i, speī und fideī mit kurzem e nach p und d.
+- Erklärung: Der Dativ sieht aus wie der Genitiv: aciēī mit langem e nach dem Vokal i, speī und fideī mit kurzem e nach p und d.
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
-- Link: [../?via=tutor#e-dekl-genitiv](../?via=tutor#e-dekl-genitiv)
+- Link: [../?via=tutor#e-dekl-dativ](../?via=tutor#e-dekl-dativ)
 
 ### Aufgabe e-dekl-tabelle
 
@@ -176,8 +176,9 @@ Dein Regal hat jetzt auch ein e-Fach. Am Kalenderstein war *diēs* Plural, weil 
   - ✓ Nominativ Plural – Ja: die Sachen.
   - ✗ Akkusativ Singular – Nein: Akkusativ Singular ist rem.
   - ✓ Akkusativ Plural – Ja: -ēs ist auch Akkusativ Plural.
-  - ✓ Vokativ Singular oder Plural – Ja: Der Vokativ ist gleich dem Nominativ.
-- Lösung: Nominativ Singular; Nominativ Plural; Akkusativ Plural; Vokativ Singular oder Plural
+  - ✓ Vokativ Singular – Ja: Der Vokativ ist gleich dem Nominativ.
+  - ✓ Vokativ Plural – Ja: auch im Plural gleich dem Nominativ.
+- Lösung: Nominativ Singular; Nominativ Plural; Akkusativ Plural; Vokativ Singular; Vokativ Plural
 - Erklärung: rēs hat viele Möglichkeiten. Welche gemeint ist, zeigen Verb und Adjektiv im Satz.
 - Link: [../?via=tutor#e-dekl-alle](../?via=tutor#e-dekl-alle)
 

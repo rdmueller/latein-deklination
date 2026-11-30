@@ -43,7 +43,7 @@ Die lateinischen Grundzahlen bis zehn und die Ordnungszahlen erkennen und ūnus,
 
 ### Am Rechenbrett: drei ist nicht gleich drei
 
-Im nächsten Saal liegt ein römisches Rechenbrett mit Kugeln. Auf dem Schild steht *trēs* (drei). Daneben zeigt eine Tafel zwei Beispiele: *trēs puellae* (drei Mädchen) und *tria dōna* (drei Geschenke). Nach dieser Seite erkennst du die Grundzahlen bis zehn und die Ordnungszahlen und kannst ūnus, duo und trēs deklinieren. Du brauchst dafür die KNG-Regel und die i-Stämme von der Seite davor.
+Im nächsten Saal liegt ein römisches Rechenbrett mit Kugeln. Auf dem Schild steht *trēs* (drei). Daneben zeigt eine Tafel zwei Beispiele: *trēs puellae* (drei Mädchen) und *tria dōna* (drei Geschenke). Nach dieser Seite erkennst du die Grundzahlen bis zehn und die Ordnungszahlen und kannst ūnus, duo und trēs deklinieren. Du brauchst dafür die KNG-Regel aus dem Kapitel „Stamm und Endung“ und die i-Stämme von der Seite davor.
 
 Bild: Ein Rechenbrett mit Kugeln auf drei Stangen, darunter ein Schild mit dem Wort trēs. Bildunterschrift: Das Schild am Rechenbrett.
 
@@ -71,7 +71,7 @@ duo (zwei): nur Plural:
 - Akk. | duōs | duās | duo
 - Abl. | duōbus | duābus | duōbus
 
-trēs (drei): nur Plural, ein i-Stamm:
+trēs (drei): nur Plural, Genitiv wie bei den i-Stämmen:
 - Fall | m. und f. | n.
 - Nom. | trēs | tria
 - Gen. | trium | trium
@@ -89,7 +89,7 @@ Die Tabellen haben keinen Vokativ: Zahlwörter braucht man in der Anrede kaum. D
 
 **duo** hat eigene Endungen: *-ōbus*, *-ābus* im Dativ und Ablativ.
 
-**trēs** ist ein i-Stamm: Genitiv *trium*.
+**trēs** hat wie die i-Stämme den Genitiv auf *-ium*: *trium*.
 
 ### Wörter für die Übungen
 
@@ -123,7 +123,7 @@ Vokabeln (Latein – Deutsch): Ordnungszahlen für die Übungen
 
 ### Das Kapitel ist geschafft
 
-Du kennst jetzt die Grundzahlen bis zehn, die Ordnungszahlen bis zum zehnten und die Formen von ūnus, duo und trēs. Damit ist das Kapitel „Neue Fächer im Regal“ geschafft: Dein Regal hat jetzt ein u-Fach, ein e-Fach und die Sonderfälle des 3. Fachs. Im nächsten Kapitel geht es um Adjektive des 3. Fachs und um Adverbien.
+Du kennst jetzt die Grundzahlen bis zehn, die Ordnungszahlen bis zum zehnten und die Formen von ūnus, duo und trēs. Am Rechenbrett weißt du jetzt, warum es *trēs puellae*, aber *tria dōna* heißt. Damit ist das Kapitel „Neue Fächer im Regal“ geschafft: Dein Regal hat jetzt ein u-Fach, ein e-Fach und die Sonderfälle des 3. Fachs. Im nächsten Kapitel geht es um Adjektive des 3. Fachs und um Adverbien.
 
 ### Aufgabe zahl-einstieg
 
@@ -204,5 +204,5 @@ Du kennst jetzt die Grundzahlen bis zehn, die Ordnungszahlen bis zum zehnten und
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
 - Erklärung: Die Aussage stimmt nicht: quattuor bleibt immer gleich, wie alle Grundzahlen von vier bis zehn.
-- Tipp der App: Schau auf die Farben im Zahlenstrahl.
+- Tipp der App: Schau, welche Zahlen im Zahlenstrahl eingerahmt sind.
 - Link: [../?via=tutor#zahl-quattuor](../?via=tutor#zahl-quattuor)

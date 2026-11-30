@@ -53,13 +53,14 @@ Bild: Ein Relief mit einem Rennwagen und einem Pferd, darunter ein Schild mit de
 
 Im Deutschen sieht ein Adverb oft aus wie das Adjektiv: „der schnelle Wagen“, „er fährt schnell“. Im Lateinischen bekommt das Adverb eine eigene Endung. Es wird nicht dekliniert: Es hat nur diese eine Form.
 
-Du baust es aus dem Stamm des Adjektivs, wie im Regal aus festem Baustein und Endung. Den Stamm findest du wie immer am Genitiv. Die Tabelle zeigt die drei Regeln und zwei Ausnahmen.
+Du baust es aus dem Stamm des Adjektivs, wie im Regal aus festem Baustein und Endung. Den Stamm findest du am Genitiv, bei Adjektiven auf -er an der femininen Form (*pulchra*). Die Tabelle zeigt die drei Regeln und zwei Ausnahmen.
 
 So baust du ein Adverb:
 - Adjektiv | Adverb
 - a-/o-Deklination: laetus (froh) | laet + **ē** → laetē
 - 3. Deklination: fortis | fort + **iter** → fortiter
 - 3. Deklination: ācer, ācris | ācr + **iter** → ācriter
+- 3. Deklination: vēlōx, vēlōcis (schnell) | vēlōc + **iter** → vēlōciter
 - Stamm auf -nt-: prūdēns, prūdentis (klug) | prūdent + **er** → prūdenter
 - Ausnahme: bonus | bene
 - Ausnahme: facilis | facile
@@ -72,11 +73,11 @@ So baust du ein Adverb:
 
 **Den Stamm vom Genitiv nehmen:** bei einendigen Adjektiven steckt er nicht im Nominativ: *fēlīx, fēlīcis*.
 
-**Ausnahmen lernen:** Manche Adverbien bilden sich anders. Das Wörterbuch nennt sie.
+**Ausnahmen lernen:** Manche Adverbien bilden sich anders. Das Wörterbuch nennt sie. *facile* ist außerdem das Neutrum von *facilis* (*dōnum facile*): Ob es zu einem Nomen gehört, zeigt der Satz.
 
 ### Wörter für die Übungen
 
-So sprichst du sie aus: c wie k, ae wie „ai“. Also *fēlīciter* wie „feeliikiter“. Ein Strich heißt: lang sprechen.
+So sprichst du sie aus: c wie k, ae wie „ai“. Also *vēlōciter* wie „wehlohkiter“. Ein Strich heißt: lang sprechen.
 
 Vokabeln (Latein – Deutsch): Wörter für die Übungen
 - miser, misera, miserum – arm, elend
@@ -119,13 +120,13 @@ Geschafft! Am Wagenrennen weißt du jetzt: *celeriter* sagt, wie der Wagen fähr
 - Aufgabe: Welche Wörter sind Adverbien? Kreuze alle an.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ miserē – Ja: Stamm miser- und -ē.
-  - ✗ misera – Nein: Das ist eine Form des Adjektivs (feminin Singular oder Neutrum Plural).
-  - ✓ fēlīciter – Ja: Stamm fēlīc- und -iter.
-  - ✗ fēlīcis – Nein: Das ist der Genitiv des Adjektivs.
-  - ✓ sapienter – Ja: Stamm auf -nt- und -er.
-  - ✗ pulchrae – Nein: Das ist eine Form des Adjektivs, kein Adverb auf -ē.
-- Lösung: miserē; fēlīciter; sapienter
+  - ✓ celeriter – Ja: Stamm celer- und -iter.
+  - ✗ celerī – Nein: Das ist eine Form des Adjektivs (Dativ oder Ablativ Singular).
+  - ✓ ācriter – Ja: Stamm ācr- und -iter.
+  - ✗ ācris – Nein: Das ist eine Form des Adjektivs (feminin oder Genitiv).
+  - ✓ prūdenter – Ja: Stamm auf -nt- und -er.
+  - ✗ prūdentis – Nein: Das ist der Genitiv des Adjektivs.
+- Lösung: celeriter; ācriter; prūdenter
 - Erklärung: Adverbien, die von Adjektiven gebildet werden, enden meist auf -ē, -iter oder -er (Stamm auf -nt-) und passen zu keinem Nomen.
 - Link: [../?via=tutor#adv-erkennen](../?via=tutor#adv-erkennen)
 
@@ -135,12 +136,11 @@ Geschafft! Am Wagenrennen weißt du jetzt: *celeriter* sagt, wie der Wagen fähr
 - Antwortformat: für jede Lücke ein Wort wählen
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung falsch, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen falsch
 - Einträge (Vorgabe → Lösung):
-1. ein schöner Tempel (Nominativ) → templum pulchrum
-2. Wie singen sie? schön → pulchrē
-3. eine glückliche Frau (Nominativ) → fēmina fēlīx
-4. Wie leben sie? glücklich → fēlīciter
+1. ein trauriger Bauer (Nominativ) → agricola trīstis
+2. ein langer Weg (Nominativ) → via longa
+3. Wie kämpfen sie? tapfer → fortiter
 - Tipp der App: Gehört das Wort zu einem Nomen, oder sagt es, wie etwas geschieht?
-- Erklärung: Zum Nomen gehört das Adjektiv (pulchrum, fēlīx). Wie etwas geschieht, sagt das Adverb (pulchrē, fēlīciter).
+- Erklärung: Zum Nomen gehört das Adjektiv (trīstis, longa). Wie etwas geschieht, sagt das Adverb (fortiter).
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#adv-waehlen](../?via=tutor#adv-waehlen)
 

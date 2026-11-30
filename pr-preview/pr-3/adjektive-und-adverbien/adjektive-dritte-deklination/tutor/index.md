@@ -43,7 +43,7 @@ Ein-, zwei- und dreiendige Adjektive wie fēlīx, fortis und ācer bilden und zu
 
 ### Am Siegerkranz: ein tapferer Soldat
 
-Im nächsten Saal hängt ein Siegerkranz aus Lorbeer. Auf dem Schild steht *mīles fortis*: ein tapferer Soldat. Nach dieser Seite kannst du Adjektive wie *fortis* bilden und zum passenden Nomen stellen. Du brauchst dafür die Adjektive auf -us, -a, -um und die i-Stämme aus dem Kapitel „Neue Fächer im Regal“.
+Im nächsten Saal hängt ein Siegerkranz aus Lorbeer. Auf dem Schild steht *mīles fortis*. Nach dieser Seite kannst du Adjektive wie *fortis* bilden und zum passenden Nomen stellen. Du brauchst dafür die Adjektive auf -us, -a, -um aus dem Kapitel „Stamm und Endung“ und die i-Stämme aus dem Kapitel „Neue Fächer im Regal“.
 
 Bild: Ein Siegerkranz aus Lorbeer, darunter ein Schild mit den Wörtern mīles fortis. Bildunterschrift: Das Schild am Siegerkranz.
 
@@ -53,7 +53,7 @@ Bild: Ein Siegerkranz aus Lorbeer, darunter ein Schild mit den Wörtern mīles f
 
 Die Adjektive der 3. Deklination unterscheidest du an der Lernangabe, also an ihren Formen im Nominativ: **dreiendig** wie *ācer, ācris, ācre* (scharf) mit einer Form für jedes Geschlecht, **zweiendig** wie *fortis, forte* mit *-is* für m. und f. und *-e* für n., **einendig** wie *fēlīx, fēlīcis* (glücklich) mit einer Form für alle. Bei den einendigen steht der Genitiv dabei: Er zeigt den Stamm.
 
-Fast alle diese Adjektive bekommen die Endungen der i-Stämme: Ablativ Singular *-ī*, Genitiv Plural *-ium*, Neutrum Plural *-ia*. Im Regal steht *fortis*. Dreh jetzt auch am Regler **Geschlecht (Genus)**: Maskulin und feminin sind gleich, das Neutrum wechselt ins Fach der Neutra.
+Fast alle diese Adjektive bekommen die Endungen der Neutra auf -e, -al, -ar: Ablativ Singular *-ī*, Genitiv Plural *-ium*, Neutrum Plural *-ia*. Im Regal steht *fortis*. Dreh jetzt auch am Regler **Geschlecht (Genus)**: Maskulin und feminin sind gleich, das Neutrum wechselt ins Fach der Neutra.
 
 Interaktiv: Das Regal zeigt das Adjektiv fortis, forte (tapfer), Stamm fort-. Maskulin und feminin: fortis, fortis, fortī, fortem, fortī, fortis; Plural fortēs, fortium, fortibus, fortēs, fortibus, fortēs. Neutrum: forte, fortis, fortī, forte, fortī, forte; Plural fortia, fortium, fortibus, fortia, fortibus, fortia.
 
@@ -112,7 +112,7 @@ Vokabeln (Latein – Deutsch): Wörter für die Übungen
 
 ### Adjektive aus dem 3. Fach
 
-Du kannst jetzt Adjektive mit drei, zwei oder einer Endung erkennen und bilden und sie nach der KNG-Regel zu jedem Nomen stellen. Im letzten Saal zeigt ein Relief ein Wagenrennen. Dort machst du aus Adjektiven Adverbien.
+Du kannst jetzt Adjektive mit drei, zwei oder einer Endung erkennen und bilden und sie nach der KNG-Regel zu jedem Nomen stellen. Am Siegerkranz heißt *mīles fortis* „ein tapferer Soldat“: fortis steht maskulin wie mīles. Im letzten Saal machst du aus Adjektiven Adverbien.
 
 ### Aufgabe adj3-einstieg
 

@@ -53,7 +53,7 @@ Bild: Ein Modell eines Hafens mit einem Schiff, darunter zwei Schilder mit den W
 
 Im Regal kommt ein neues Fach dazu: das u-Fach. Hinein kommen die Wörter mit dem Genitiv auf *-ūs*: *portus, portūs m.* Die meisten enden im Nominativ auf *-us* wie *dominus*. Darum zeigt erst der Genitiv das Fach: *dominus, dominī* gehört ins o-Fach, *portus, portūs* ins u-Fach. Die meisten Wörter im u-Fach sind maskulin. Nur wenige Wörter sind neutrum und enden auf *-ū*, wie *cornū* (Horn).
 
-Im Regal steht *portus*: der Stamm *port-* im vollen Rahmen, die Endung im gestrichelten Rahmen. Drück die Pfeile ◀ ▶ bei Fall und Zahl. ▼ zeigt das Fach, ▶ den Fall, das Feld deiner Endung ist blau umrandet. Unter der Form steht, wo dieselbe Form noch vorkommt. Auf dem Handy siehst du nur das Fach deines Worts und seine Nachbarn. Die Formen von *cornū* stehen in den Tabellen.
+Im Regal steht *portus*: der Stamm *port-* im vollen Rahmen, die Endung im gestrichelten Rahmen. Drück die Pfeile ◀ ▶ bei Fall und Zahl. ▼ zeigt das Fach, ▶ den Fall, das Feld deiner Endung ist blau umrandet. Unter der Form steht, wo dieselbe Form noch vorkommt. Das Regal zeigt das Fach deines Worts und die Fächer daneben, auf dem Handy nur die direkten Nachbarn. Die Formen von *cornū* stehen in den Tabellen.
 
 Interaktiv: Das Regal zeigt das u-Fach mit portus, portūs (Hafen), Stamm port-, maskulin. Singular: portus, portūs, portuī, portum, portū, portus. Plural: portūs, portuum, portibus, portūs, portibus, portūs.
 
@@ -115,7 +115,7 @@ Vokabeln (Latein – Deutsch): Wörter für die Übungen
 
 ### Das u-Fach steht
 
-Dein Regal hat jetzt ein u-Fach. Jetzt weißt du auch, was das zweite Schild am Hafenmodell sein kann: *portūs* heißt „des Hafens“ oder „die Häfen“. Im nächsten Saal hängt ein römischer Kalenderstein. Dort öffnest du das e-Fach.
+Dein Regal hat jetzt ein u-Fach. Jetzt weißt du auch, was das zweite Schild am Hafenmodell sein kann: *portūs* kann „des Hafens“ heißen oder im Plural „die Häfen“ (Nominativ, Akkusativ oder Vokativ). Im nächsten Saal öffnest du das e-Fach.
 
 ### Aufgabe u-dekl-einstieg
 
@@ -194,7 +194,7 @@ Dein Regal hat jetzt ein u-Fach. Jetzt weißt du auch, was das zweite Schild am 
 2. cursus · Genitiv Plural → cursuum
      - cursorum: -ōrum gehört ins o-Fach. Im u-Fach endet der Genitiv Plural auf -uum.
 3. genū · Nominativ Plural → genua
-     - genūs: genū ist neutrum: Nominativ Plural auf -a.
+     - genus: genū ist neutrum: Nominativ Plural auf -a.
 4. manus · Akkusativ Plural → manūs
      - manos: -ōs gehört ins o-Fach. manus, manūs steht im u-Fach: Akkusativ Plural -ūs.
 - Tipp der App: Nimm den Stamm (Genitiv ohne -ūs) und hänge die Endung aus dem u-Fach an.
