@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -31,9 +31,9 @@ Lernende der Klassen 6 bis 8 (Latein als 2. Fremdsprache, 1. und 2. Lernjahr) ze
 
 - Archetyp explainer: Lernende brauchen erst Erklärung und Bild (Regal, Stamm + Endung), dann Übungen; der Creator gibt explainer vor. quiz fällt weg, weil jede Seite erst erklären muss; interactive fällt weg, weil kein Spiel und kein Drill gefragt ist.
 - Strang-App `latein/formenlehre`, erste Version nur Kapitel 1 (Stufe 5-6), spätere Kapitel als `increment/<stufe>` (creator).
-- Ein Vue-Baustein „Regal“ mit drei Drehreglern (Kasus, Numerus, Genus): Kein eingebauter Block lässt Lernende eine Form einstellen und dabei sehen, dass der Stamm bleibt und nur die Endung wechselt. Er zeigt und prüft nichts; die Übungen sind eingebaute Blöcke. Die Endungstabellen stehen einmal im Logikmodul; spätere Kapitel fügen dort neue Fächer an (guess).
+- Ein Vue-Baustein „Regal“ mit drei Drehreglern (Kasus, Numerus, Genus): Kein eingebauter Block lässt Lernende eine Form einstellen und dabei sehen, dass der Stamm bleibt und nur die Endung wechselt. Er prüft nichts und verrät keine Lösung einer Übung derselben Seite (zeigt nur das Erklärwort); die Übungen sind eingebaute Blöcke. Tastatur: Regler sind Buttons mit Beschriftung („Fall: Dativ ▶“), Zustand per `aria-live`; bei 360 px kein seitliches Scrollen (nur aktives Fach + Nachbarn) (creator). Die Endungstabellen stehen einmal im Logikmodul; spätere Kapitel fügen dort neue Fächer an (guess).
 - Genus-Regler: bei Nomen gesperrt, er zeigt das Genus aus dem Wörterbuch („steht fest, nicht raten“); erst bei den Adjektiven drehbar (guess).
-- Sprache: nur Deutsch (guess, wie latein-wortbaum).
+- Sprache: nur Deutsch (creator).
 - Geschichte: keine Figuren; ein Rundgang durch ein ausgedachtes Römermuseum, jede Seite beginnt an einem Ausstellungsstück mit lateinischem Schild (guess).
 - Kasusreihenfolge Nom., Gen., Dat., Akk., Abl., Vok.; Deklinationstabellen bei 360 px als zwei Tabellen (Singular, Plural) (creator).
 - Schreibaufgaben verlangen keine Makrons (`form: { accents: ok }`), der Aufgabentext sagt das (creator).
@@ -59,7 +59,7 @@ Lernende der Klassen 6 bis 8 (Latein als 2. Fremdsprache, 1. und 2. Lernjahr) ze
 - `o-deklination`: Drei Wortgruppen (-us, -er, -um), ein Fach mit gleichen Endungen ab Gen. Sg. Vokativ domine, fīlī. Neutrumregel (Nom. = Akk., Pl. -a). Fehlvorstellungen: -um ist immer Neutrum (auch Akk. Sg. m.); -a ist immer a-Deklination (auch Nom./Akk. Pl. n.); -us ist immer m. (Bäume f.: fāgus); puer und ager verlieren beide das e (puer behält es, ager nicht: der Genitiv zeigt es).
 - `dritte-deklination`: Der Nominativ verrät den Stamm nicht; erst der Genitiv zeigt ihn (rēx, rēgis → rēg-). Darum Nom. + Gen. + Genus zusammen lernen. Fehlvorstellungen: Genus aus der Endung raten (corpus n., nicht m.); -ēs nur Nominativ (auch Akk. und Vok. Pl.); -ibus nur Dativ.
 - `adjektive-a-o-deklination`: Das Adjektiv richtet sich in Kasus, Numerus und Genus (KNG) nach dem Nomen; am Regal dreht der Genus-Regler jetzt mit. Fehlvorstellung: „gleiche Endung = passt zusammen“ (agricola bonus, rēx bonus passen; puella bonus nicht).
-- Alle Seiten: „Bestimmen heißt alle Möglichkeiten nennen“: Mehrfachauswahl bei -ae, -ī, -īs, -um, -ō, -ēs, -ibus.
+- Alle Seiten: „Bestimmen heißt alle Möglichkeiten nennen“: Mehrfachauswahl bei -ae, -ī, -īs, -um, -ō, -ēs, -ibus. Das Feedback nennt jeweils alle Möglichkeiten und wie Satz oder Adjektiv entscheidet, ohne Satzlehre (creator). Museumsschilder sind Rahmen, keine Pflichtlektüre (creator).
 
 ### Üben (Muster)
 
@@ -120,9 +120,10 @@ Lernende der Klassen 6 bis 8 (Latein als 2. Fremdsprache, 1. und 2. Lernjahr) ze
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Ja – Recherche und Plan freigegeben. 1. Sprache: nur Deutsch. 2. Suchbegriffe: passen; ergänze „Latein Klasse 6“ und „Endungen bestimmen“. Regal-Baustein per Tastatur, aria-live, 360 px ohne seitliches Scrollen, verrät keine Lösung; mehrdeutige Endungen: Feedback nennt alle Möglichkeiten; Museum: Schilder sind Rahmen.
 
 ### Answers
 
@@ -132,10 +133,10 @@ Lernende der Klassen 6 bis 8 (Latein als 2. Fremdsprache, 1. und 2. Lernjahr) ze
 - Hurdles: „Vokativ korrekt (domine, fīlī; sonst = Nominativ) … Genusregeln mit Ausnahmen ehrlich (agricola, nauta m.; Bäume f.). 3. Deklination: Nominativ + Genitiv zusammen lernen (rēx, rēgis), Genus nicht aus der Endung raten. Neutrumregel (Nom. = Akk., Pl. auf -a). KNG-Kongruenz bei Adjektiven (agricola bonus). Zweideutige Endungen (-ae, -ī, -īs, -um) gezielt üben: Formen bestimmen heißt alle Möglichkeiten nennen.“ (creator)
 - Content: „Was du aus Issue, Karte und diesen Regeln ableiten kannst, entscheidest du selbst“ (creator); der Assistent schreibt die Inhalte aus Karte und Quellen, jedes Lemma mit Längen nach Wiktionary.
 - Amount: „Erste Version = nur Kapitel 1 (5-6). Lege das Regal so an, dass spätere Kapitel daran anbauen können.“ (creator)
-- Languages: nur Deutsch (guess; im Checkpoint gefragt).
+- Languages: „nur Deutsch.“ (creator)
 - Look and feel: fixed by the archetype.
 - Terms: Regal, Fach (Deklinationsfach), Stamm, Endung, Baustein, Drehregler; Fall (Kasus), Zahl (Numerus), Geschlecht (Genus) (creator: „deutsch mit lateinischem Namen in Klammern“).
-- Finding the app: Latein Deklination, Kasus bestimmen, a-Deklination, o-Deklination, 3. Deklination, Adjektive KNG, Latein 1. Lernjahr (guess; im Checkpoint gefragt).
+- Finding the app: „passen; ergänze ‚Latein Klasse 6‘ und ‚Endungen bestimmen‘.“ (creator) → Latein Deklination, Kasus bestimmen, Endungen bestimmen, a-Deklination, o-Deklination, 3. Deklination, Adjektive KNG, Latein 1. Lernjahr, Latein Klasse 6.
 
 ## Plan
 
@@ -146,20 +147,21 @@ Lernende der Klassen 6 bis 8 (Latein als 2. Fremdsprache, 1. und 2. Lernjahr) ze
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Ja – Recherche und Plan freigegeben.
 
 ### Content method
 
@@ -205,7 +207,7 @@ Lernende der Klassen 6 bis 8 (Latein als 2. Fremdsprache, 1. und 2. Lernjahr) ze
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
@@ -216,11 +218,17 @@ Lernende der Klassen 6 bis 8 (Latein als 2. Fremdsprache, 1. und 2. Lernjahr) ze
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite: Regal-Baustein (src/components/Regal.vue/.ts/.test.ts, Daten src/data/faecher.yaml) und Seite stamm-und-endung/a-deklination komplett: Einstieg, Erklärung mit Regal (puella), Merke, Wörter, 5 Übungen, Rückblick
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Seite stamm-und-endung/das-brauchst-du: Wiederholung latein/wortarten (Lernangabe von Nomen und Adjektiv), 1 Übung
+- [ ] Seite stamm-und-endung/kasus-numerus-genus: sechs Fälle mit Fragen, Stamm und Endung, Regal mit leeren Fächern, 5 Übungen
+- [ ] Seite stamm-und-endung/o-deklination: dominus, ager, dōnum am Regal, Vokativ, Neutrumregel, 5 Übungen
+- [ ] Seite stamm-und-endung/dritte-deklination: Stamm aus dem Genitiv (rēx, rēgis; nōmen, nōminis), Genus lernen, 5 Übungen
+- [ ] Seite stamm-und-endung/adjektive-a-o-deklination: bonus, bona, bonum mit Genus-Regler, KNG, pulcher/miser, Rückblick-Bild des Regals nach Kapitel 1, 5 Übungen
+<!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
