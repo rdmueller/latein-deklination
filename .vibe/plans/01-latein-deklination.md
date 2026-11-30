@@ -36,6 +36,7 @@ Lernende der Klassen 6 bis 8 (Latein als 2. Fremdsprache, 1. und 2. Lernjahr) ze
 - Sprache: nur Deutsch (creator).
 - Geschichte: keine Figuren; ein Rundgang durch ein ausgedachtes Römermuseum, jede Seite beginnt an einem Ausstellungsstück mit lateinischem Schild (guess).
 - Kasusreihenfolge Nom., Gen., Dat., Akk., Abl., Vok.; Deklinationstabellen bei 360 px als zwei Tabellen (Singular, Plural) (creator).
+- Kein `scope`: die App hat keine `open-task` und folgt keinem Material des Creators (guess).
 - Schreibaufgaben verlangen keine Makrons (`form: { accents: ok }`), der Aufgabentext sagt das (creator).
 
 ## Notes
@@ -211,19 +212,20 @@ Lernende der Klassen 6 bis 8 (Latein als 2. Fremdsprache, 1. und 2. Lernjahr) ze
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite: Regal-Baustein (src/components/Regal.vue/.ts/.test.ts, Daten src/data/faecher.yaml) und Seite stamm-und-endung/a-deklination komplett: Einstieg, Erklärung mit Regal (puella), Merke, Wörter, 5 Übungen, Rückblick
+- [x] Musterseite: Regal-Baustein (src/components/Regal.vue/.ts/.test.ts, Daten src/data/faecher.yaml) und Seite stamm-und-endung/a-deklination komplett: Einstieg, Erklärung mit Regal (puella), Merke, Wörter, 5 Übungen, Rückblick
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
+- [x] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-- [ ] Seite stamm-und-endung/das-brauchst-du: Wiederholung latein/wortarten (Lernangabe von Nomen und Adjektiv), 1 Übung
+      Creator: Musterseite a-Deklination + Regal: Ja, freigegeben – die übrigen Seiten nach diesem Muster.
+- [x] Seite stamm-und-endung/das-brauchst-du: Wiederholung latein/wortarten (Lernangabe von Nomen und Adjektiv), 1 Übung
 - [ ] Seite stamm-und-endung/kasus-numerus-genus: sechs Fälle mit Fragen, Stamm und Endung, Regal mit leeren Fächern, 5 Übungen
 - [ ] Seite stamm-und-endung/o-deklination: dominus, ager, dōnum am Regal, Vokativ, Neutrumregel, 5 Übungen
 - [ ] Seite stamm-und-endung/dritte-deklination: Stamm aus dem Genitiv (rēx, rēgis; nōmen, nōminis), Genus lernen, 5 Übungen

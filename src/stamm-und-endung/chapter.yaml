@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Stamm und Endung
 summary: Die sechs Fälle, die a-, o- und 3. Deklination und die Adjektive auf -us, -a, -um.
-pages: [a-deklination]
+pages: [das-brauchst-du, kasus-numerus-genus, a-deklination, o-deklination]
