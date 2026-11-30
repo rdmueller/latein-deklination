@@ -40,7 +40,7 @@ blocks:
         text: >-
           Im Regal bekommt das 3. Fach zwei neue Teile. **Mischstämme** haben im Genitiv Plural *-ium*, sonst die
           Endungen von *rēx*. Du erkennst sie so: Nominativ und Genitiv haben gleich viele Silben und enden auf *-is*
-          oder *-ēs* (*cīvis, cīvis* Bürger), oder der Stamm endet auf zwei Konsonanten (*urbs, urb-is*).
+          oder *-ēs* (*cīvis, cīvis* Bürger), oder der Genitiv hat eine Silbe mehr als der Nominativ und der Stamm endet auf zwei Konsonanten (*urbs, urb-is*).
 
 
           **Neutra auf -e, -al, -ar** (*mare, maris* Meer) haben außerdem den Ablativ Singular auf *-ī* und den Plural
@@ -120,21 +120,20 @@ blocks:
           - type: text
             text: >-
               **Gleich viele Silben reicht nicht:** Die Wörter müssen im Nominativ auch auf -is oder -ēs enden.
-              *pater, patris* hat zwar gleich viele Silben, endet aber auf -er: Genitiv Plural *patrum*.
+              *pater, patris* hat zwar gleich viele Silben, endet aber auf -er: Genitiv Plural *patrum*. Die zweite Regel gilt für *pater* auch nicht, obwohl *patr-* auf zwei Konsonanten endet: Der Genitiv hat keine Silbe mehr.
 
 
               **Ein Konsonant reicht nicht:** Bei *rēx, rēg-is* steht vor -is nur ein Konsonant: *rēgum*.
 
 
-              **Ablativ auf -ī:** nur bei den Neutra auf -e, -al, -ar. *urbs* hat den Ablativ *urbe*.
+              **Ablativ auf -ī:** Von den Nomen dieser Seite haben ihn nur die Neutra auf -e, -al, -ar. *urbs* hat den Ablativ *urbe*.
   - type: section
     id: woerter
     title: Wörter für die Übungen
     blocks:
       - type: text
         text: >-
-          So sprichst du sie aus: Ein Strich heißt: lang sprechen. Bei *animal* ist das a vor dem l nur im Nominativ
-          kurz, sonst lang: *animālis*.
+          So sprichst du sie aus: Ein Strich heißt: lang sprechen. Bei *animal* ist das a vor dem l nur in der Form *animal* kurz (Nominativ, Akkusativ, Vokativ Singular), sonst lang: *animālis*.
       - type: vocabulary
         caption: Wörter für die Übungen
         languages: { source: de, target: la }
@@ -158,16 +157,16 @@ blocks:
             info: "Ja: gleich viele Silben und Nominativ auf -is."
           - text: "pater, patris"
             correct: false
-            info: "Nein: gleich viele Silben, aber Nominativ auf -er. Also patrum."
+            info: "Nein: Nominativ auf -er, und der Genitiv hat keine Silbe mehr. Also patrum."
           - text: "mōns, montis"
             correct: true
-            info: "Ja: Der Stamm mont- endet auf zwei Konsonanten."
+            info: "Ja: Genitiv mit einer Silbe mehr, Stamm mont- auf zwei Konsonanten."
           - text: "mercātor, mercātōris"
             correct: false
             info: "Nein: Vor -is steht nur ein Konsonant. Also mercātōrum."
           - text: "nox, noctis"
             correct: true
-            info: "Ja: Der Stamm noct- endet auf zwei Konsonanten."
+            info: "Ja: Genitiv mit einer Silbe mehr, Stamm noct- auf zwei Konsonanten."
           - text: "rēx, rēgis"
             correct: false
             info: "Nein: Vor -is steht nur ein Konsonant. Also rēgum."
@@ -181,7 +180,7 @@ blocks:
           - { left: "ars, artis", right: artium }
           - { left: "homō, hominis", right: hominum }
         distractors: [partum, mātrium]
-        explanation: "pars und ars: Stamm auf zwei Konsonanten, also -ium."
+        explanation: "pars, ars: eine Silbe mehr, zwei Konsonanten, also -ium. māter, mātris: mātrum."
       - type: language-task
         id: i-tabelle
         task: "Fülle die Plural-Formen von animal (Lebewesen, n.) aus. Längenstriche musst du nicht schreiben."
@@ -199,7 +198,7 @@ blocks:
             - [Ablativ, "[animālibus]"]
             - [Vokativ, "[animālia]"]
         hint: "Stamm animāl- aus dem Genitiv. animal ist ein Neutrum auf -al."
-        explanation: "Neutra auf -al: Nominativ, Akkusativ und Vokativ Plural auf -ia, Genitiv Plural auf -ium."
+        explanation: "Neutra auf -al: Plural auf -ia, Genitiv Plural auf -ium."
       - type: multiple-choice
         id: i-alle
         text: "Bestimme animālī (animal heißt Lebewesen). Kreuze alle Möglichkeiten an."
@@ -240,7 +239,7 @@ blocks:
             target: arte
             mistakes:
               - answer: arti
-                message: "Den Ablativ auf -ī haben nur die Neutra auf -e, -al, -ar. ars hat arte."
+                message: "ars ist kein Neutrum auf -e, -al, -ar: Ablativ arte."
           - cue: "hostis · Genitiv Plural"
             target: hostium
             mistakes:
@@ -256,10 +255,9 @@ blocks:
         explanation: "Die Aussage stimmt nicht: Mischstämme und Neutra auf -e, -al, -ar haben -ium, zum Beispiel urbium."
   - type: section
     id: rueckblick
-    title: Das 3. Fach ist vollständig
+    title: Die wichtigsten Sonderfälle des 3. Fachs
     blocks:
       - type: text
         text: >-
-          Jetzt kennst du auch die Sonderfälle des 3. Fachs: Bei Mischstämmen und Neutra auf -e, -al, -ar steht ein i
-          vor der Endung. Im nächsten Saal liegt ein Rechenbrett. Dort lernst du die lateinischen Zahlwörter, und eines
+          Jetzt kennst du auch die Sonderfälle des 3. Fachs: Mischstämme haben im Genitiv Plural -ium, die Neutra auf -e, -al, -ar dazu den Ablativ auf -ī und den Plural auf -ia. Im nächsten Saal liegt ein Rechenbrett. Dort lernst du die lateinischen Zahlwörter, und eines
           davon ist selbst ein i-Stamm.

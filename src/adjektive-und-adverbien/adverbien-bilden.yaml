@@ -63,7 +63,7 @@ blocks:
         blocks:
           - type: text
             text: >-
-              **Nicht verwechseln:** *laetē* (froh, als Adverb) und *laetae* (Formen des Adjektivs) klingen fast gleich.
+              **Nicht verwechseln:** *laetē* (froh, als Adverb) und *laetae* (Formen des Adjektivs) sehen fast gleich aus.
               Das Adverb hat ein langes ē und passt zu keinem Nomen.
 
 
@@ -101,7 +101,7 @@ blocks:
             info: "Ja: Stamm miser- und -ē."
           - text: misera
             correct: false
-            info: "Nein: Das ist eine Form des Adjektivs (feminin)."
+            info: "Nein: Das ist eine Form des Adjektivs (feminin Singular oder Neutrum Plural)."
           - text: fēlīciter
             correct: true
             info: "Ja: Stamm fēlīc- und -iter."
@@ -114,7 +114,7 @@ blocks:
           - text: pulchrae
             correct: false
             info: "Nein: Das ist eine Form des Adjektivs, kein Adverb auf -ē."
-        explanation: "Adverbien enden auf -ē, -iter oder -er und passen zu keinem Nomen."
+        explanation: "Adverbien, die von Adjektiven gebildet werden, enden meist auf -ē, -iter oder -er (Stamm auf -nt-) und passen zu keinem Nomen."
       - type: language-task
         id: adv-waehlen
         task: Adjektiv oder Adverb? Wähle die passende Form.
@@ -197,5 +197,5 @@ blocks:
       - type: text
         text: >-
           Geschafft! Am Wagenrennen weißt du jetzt: *celeriter* sagt, wie der Wagen fährt. Dein Regal hat fünf Fächer,
-          und du kannst Adjektive aller Fächer und Adverbien bilden. Als Nächstes könnten die Steigerungsformen kommen:
+          und du kannst Adjektive der a-/o- und der 3. Deklination und Adverbien bilden. Als Nächstes könnten die Steigerungsformen kommen:
           schneller, am schnellsten.

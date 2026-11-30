@@ -41,8 +41,7 @@ blocks:
         text: >-
           Der Zahlenstrahl zeigt die Grundzahlen von eins bis zehn. Die eingerahmten Zahlen *ūnus*, *duo* und *trēs*
           werden dekliniert und richten sich nach ihrem Nomen. Die grauen Zahlen von *quattuor* bis *decem* bleiben immer
-          gleich, ebenso *centum* (hundert) und *mīlle* (tausend). Für die Zahlwörter gibt es kein eigenes Fach im
-          Regal: *ūnus*, *duo* und *trēs* haben eigene Formen.
+          gleich, ebenso *centum* (hundert) und *mīlle* (tausend). *ūnus* und *trēs* folgen fast bekannten Fächern, *duo* hat eigene Endungen. Darum zeigen hier Tabellen statt des Regals die Formen.
       - type: figure
         image: images/zahlenstrahl.svg
         alt: "Zahlenstrahl von 1 bis 10. Darunter eingerahmt: 1 ūnus, 2 duo, 3 trēs. Grau daneben: 4 quattuor, 5 quīnque, 6 sex, 7 septem, 8 octō, 9 novem, 10 decem."
@@ -134,10 +133,10 @@ blocks:
         pairs:
           - { left: prīmus, right: ūnus }
           - { left: secundus, right: duo }
-          - { left: quīntus, right: quīnque }
-          - { left: nōnus, right: novem }
+          - { left: sextus, right: sex }
+          - { left: septimus, right: septem }
           - { left: decimus, right: decem }
-        distractors: [octō, sex]
+        distractors: [novem, octō]
         explanation: "prīmus und secundus sehen ihrer Grundzahl gar nicht ähnlich: Die musst du lernen."
       - type: language-task
         id: zahl-kng
@@ -145,20 +144,20 @@ blocks:
         languages: { source: de, target: la }
         mode: choice
         items:
-          - cue: "zwei Mädchen (Nominativ)"
-            target: "[duae] puellae"
-            distractors: [[duo, duōs]]
-          - cue: "drei Tempel (Akkusativ)"
-            target: "[tria] templa"
+          - cue: "zwei Seeleute (Nominativ)"
+            target: "[duo] nautae"
+            distractors: [[duae, duōs]]
+          - cue: "drei Hörner (Akkusativ)"
+            target: "[tria] cornua"
             distractors: [[trēs, trium]]
           - cue: "mit zwei Seeleuten (Ablativ)"
             target: "[duōbus] nautīs"
             distractors: [[duābus, duōs]]
-          - cue: "einem Soldaten (Dativ)"
-            target: "[ūnī] mīlitī"
-            distractors: [[ūnō, ūnīus]]
+          - cue: "eines einzigen Mädchens (Genitiv)"
+            target: "[ūnīus] puellae"
+            distractors: [[ūnae, ūnī]]
         hint: "Welches Geschlecht hat das Nomen? nauta ist ein Mann."
-        explanation: "duae puellae (f.), tria templa (n.), duōbus nautīs (nauta ist m.), ūnī mīlitī (Dativ von ūnus)."
+        explanation: "duo nautae und duōbus nautīs (nauta ist m.), tria cornua (n.), ūnīus puellae (Genitiv von ūnus in allen Geschlechtern)."
       - type: language-task
         id: zahl-bilden
         task: "Bilde die Form. Längenstriche musst du nicht schreiben."
@@ -179,13 +178,13 @@ blocks:
           - cue: "ūnus (maskulin) · Genitiv"
             target: ūnīus
             mistakes:
-              - answer: uno
-                message: "ūnus bildet den Genitiv nicht wie bonus, sondern auf -īus: ūnīus."
+              - answer: uni
+                message: "ūnī ist der Dativ. ūnus bildet den Genitiv nicht wie bonus (bonī), sondern auf -īus: ūnīus."
         hint: "Schau in die drei Tabellen oben."
         explanation: "trium, duābus, ūnīus."
       - type: multiple-choice
         id: zahl-alle
-        text: "Bestimme tribus. Kreuze alle Möglichkeiten an."
+        text: "Bestimme tribus (von trēs). Kreuze alle Möglichkeiten an."
         options:
           - text: Genitiv
             correct: false
@@ -202,7 +201,7 @@ blocks:
         explanation: "tribus ist Dativ oder Ablativ, für alle drei Geschlechter."
       - type: true-false
         id: zahl-quattuor
-        text: "quattuor wird dekliniert wie trēs: Der Genitiv heißt quattuōrum."
+        text: "quattuor wird dekliniert wie trēs."
         answer: false
         hint: Schau auf die Farben im Zahlenstrahl.
         explanation: "Die Aussage stimmt nicht: quattuor bleibt immer gleich, wie alle Grundzahlen von vier bis zehn."

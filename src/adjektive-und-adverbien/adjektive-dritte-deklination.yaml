@@ -44,7 +44,7 @@ blocks:
           einer Form für alle. Bei den einendigen steht der Genitiv dabei: Er zeigt den Stamm.
 
 
-          Alle drei Arten bekommen die Endungen der i-Stämme: Ablativ Singular *-ī*, Genitiv Plural *-ium*, Neutrum
+          Fast alle diese Adjektive bekommen die Endungen der i-Stämme: Ablativ Singular *-ī*, Genitiv Plural *-ium*, Neutrum
           Plural *-ia*. Im Regal steht *fortis*. Dreh jetzt auch am Regler **Geschlecht (Genus)**: Maskulin und feminin
           sind gleich, das Neutrum wechselt ins Fach der Neutra.
       - type: vue-component
@@ -125,7 +125,7 @@ blocks:
               nicht. Wenige Adjektive haben doch -e; sie kommen hier nicht vor.
 
 
-              **Das e bei -er:** *ācer, ācris* verliert es, *celer, celeris* behält es. Die Lernangabe zeigt es.
+              **Das e bei -er:** *ācer, ācris* verliert es, *celer, celeris* behält es. Die Lernangabe zeigt es. *celer* hat außerdem den Genitiv Plural *celerum*.
   - type: section
     id: woerter
     title: Wörter für die Übungen
