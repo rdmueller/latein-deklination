@@ -1,0 +1,217 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zahlwörter
+description: "Die lateinischen Grundzahlen bis zehn und die Ordnungszahlen erkennen und ūnus, duo, trēs deklinieren."
+competencies: [zahlwoerter]
+blocks:
+  - type: section
+    id: einstieg
+    title: "Am Rechenbrett: drei ist nicht gleich drei"
+    blocks:
+      - type: text
+        text: >-
+          Im nächsten Saal liegt ein römisches Rechenbrett mit Kugeln. Auf dem Schild steht *trēs* (drei). Daneben
+          zeigt eine Tafel zwei Beispiele: *trēs puellae* (drei Mädchen) und *tria dōna* (drei Geschenke). Nach dieser
+          Seite erkennst du die Grundzahlen bis zehn und die Ordnungszahlen und kannst ūnus, duo und trēs deklinieren.
+          Du brauchst dafür die KNG-Regel und die i-Stämme von der Seite davor.
+      - type: figure
+        image: images/schild-tres.svg
+        alt: Ein Rechenbrett mit Kugeln auf drei Stangen, darunter ein Schild mit dem Wort trēs.
+        caption: Das Schild am Rechenbrett.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: zahl-einstieg
+        text: "Warum heißt es trēs puellae, aber tria dōna?"
+        options:
+          - text: tria ist eine andere Zahl als trēs.
+            correct: false
+            info: "Nein: Beide heißen drei."
+          - text: Das Zahlwort richtet sich nach dem Geschlecht des Nomens.
+            correct: true
+            info: "Genau: puellae ist feminin, dōna neutrum. Wie ein Adjektiv passt sich trēs an."
+          - text: tria steht im Singular.
+            correct: false
+            info: "Nein: Drei Geschenke sind Plural, tria ist eine Pluralform."
+        explanation: "Die Zahlwörter eins bis drei richten sich nach dem Nomen, wie Adjektive (KNG)."
+  - type: section
+    id: erklaerung
+    title: Drei Zahlwörter werden dekliniert, die anderen nicht
+    blocks:
+      - type: text
+        text: >-
+          Der Zahlenstrahl zeigt die Grundzahlen von eins bis zehn. Die eingerahmten Zahlen *ūnus*, *duo* und *trēs*
+          werden dekliniert und richten sich nach ihrem Nomen. Die grauen Zahlen von *quattuor* bis *decem* bleiben immer
+          gleich, ebenso *centum* (hundert) und *mīlle* (tausend). Für die Zahlwörter gibt es kein eigenes Fach im
+          Regal: *ūnus*, *duo* und *trēs* haben eigene Formen.
+      - type: figure
+        image: images/zahlenstrahl.svg
+        alt: "Zahlenstrahl von 1 bis 10. Darunter eingerahmt: 1 ūnus, 2 duo, 3 trēs. Grau daneben: 4 quattuor, 5 quīnque, 6 sex, 7 septem, 8 octō, 9 novem, 10 decem."
+        caption: "Eingerahmt: wird dekliniert. Grau: bleibt immer gleich."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: "ūnus (eins): wie bonus, aber Genitiv ūnīus und Dativ ūnī"
+        header: [Fall, m., f., n.]
+        rows:
+          - [Nom., ūnus, ūna, ūnum]
+          - [Gen., "**ūnīus**", "**ūnīus**", "**ūnīus**"]
+          - [Dat., "**ūnī**", "**ūnī**", "**ūnī**"]
+          - [Akk., ūnum, ūnam, ūnum]
+          - [Abl., ūnō, ūnā, ūnō]
+      - type: table
+        caption: "duo (zwei): nur Plural"
+        header: [Fall, m., f., n.]
+        rows:
+          - [Nom., duo, duae, duo]
+          - [Gen., duōrum, duārum, duōrum]
+          - [Dat., duōbus, duābus, duōbus]
+          - [Akk., duōs, duās, duo]
+          - [Abl., duōbus, duābus, duōbus]
+      - type: table
+        caption: "trēs (drei): nur Plural, ein i-Stamm"
+        header: [Fall, m. und f., n.]
+        rows:
+          - [Nom., trēs, tria]
+          - [Gen., trium, trium]
+          - [Dat., tribus, tribus]
+          - [Akk., trēs, tria]
+          - [Abl., tribus, tribus]
+      - type: text
+        text: >-
+          Die Tabellen haben keinen Vokativ: Zahlwörter braucht man in der Anrede kaum. Die **Ordnungszahlen** (der
+          erste, der zweite …) werden alle wie *bonus, bona, bonum* dekliniert. Sie stehen unten in der Wörterliste.
+  - type: section
+    id: merke
+    title: Stolpersteine bei den Zahlwörtern
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              **ūnus** sieht aus wie *bonus*, hat aber im Genitiv *ūnīus* und im Dativ *ūnī*, in allen drei
+              Geschlechtern.
+
+
+              **duo** hat eigene Endungen: *-ōbus*, *-ābus* im Dativ und Ablativ.
+
+
+              **trēs** ist ein i-Stamm: Genitiv *trium*.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du sie aus: c wie k, qu wie kw. Also *decem* wie „dekem“, *quīnque* wie „kwiin-kwe“. Ein Strich
+          heißt: lang sprechen. Die Nomen der Übungen kennst du von den Seiten davor.
+      - type: vocabulary
+        caption: Ordnungszahlen für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: prīmus, forms: [prīma, prīmum], source: der erste }
+          - { target: secundus, forms: [secunda, secundum], source: der zweite }
+          - { target: tertius, forms: [tertia, tertium], source: der dritte }
+          - { target: quārtus, forms: [quārta, quārtum], source: der vierte }
+          - { target: quīntus, forms: [quīnta, quīntum], source: der fünfte }
+          - { target: sextus, forms: [sexta, sextum], source: der sechste }
+          - { target: septimus, forms: [septima, septimum], source: der siebte }
+          - { target: octāvus, forms: [octāva, octāvum], source: der achte }
+          - { target: nōnus, forms: [nōna, nōnum], source: der neunte }
+          - { target: decimus, forms: [decima, decimum], source: der zehnte }
+  - type: section
+    id: uebung
+    title: Zahlen erkennen und deklinieren
+    blocks:
+      - type: ordering
+        id: zahl-reihenfolge
+        text: Bring die Grundzahlen in die richtige Reihenfolge, von der kleinsten zur größten.
+        items: [quattuor, quīnque, sex, septem, octō, novem]
+        explanation: "4 quattuor, 5 quīnque, 6 sex, 7 septem, 8 octō, 9 novem."
+      - type: matching
+        id: zahl-ordnung
+        text: Ordne jeder Ordnungszahl die passende Grundzahl zu.
+        pairs:
+          - { left: prīmus, right: ūnus }
+          - { left: secundus, right: duo }
+          - { left: quīntus, right: quīnque }
+          - { left: nōnus, right: novem }
+          - { left: decimus, right: decem }
+        distractors: [octō, sex]
+        explanation: "prīmus und secundus sehen ihrer Grundzahl gar nicht ähnlich: Die musst du lernen."
+      - type: language-task
+        id: zahl-kng
+        task: Wähle das Zahlwort, das in Kasus, Numerus und Genus zum Nomen passt.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - cue: "zwei Mädchen (Nominativ)"
+            target: "[duae] puellae"
+            distractors: [[duo, duōs]]
+          - cue: "drei Tempel (Akkusativ)"
+            target: "[tria] templa"
+            distractors: [[trēs, trium]]
+          - cue: "mit zwei Seeleuten (Ablativ)"
+            target: "[duōbus] nautīs"
+            distractors: [[duābus, duōs]]
+          - cue: "einem Soldaten (Dativ)"
+            target: "[ūnī] mīlitī"
+            distractors: [[ūnō, ūnīus]]
+        hint: "Welches Geschlecht hat das Nomen? nauta ist ein Mann."
+        explanation: "duae puellae (f.), tria templa (n.), duōbus nautīs (nauta ist m.), ūnī mīlitī (Dativ von ūnus)."
+      - type: language-task
+        id: zahl-bilden
+        task: "Bilde die Form. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok }
+        items:
+          - cue: "trēs · Genitiv"
+            target: trium
+            mistakes:
+              - answer: trerum
+                message: "trēs ist ein i-Stamm des 3. Fachs: Genitiv trium."
+          - cue: "duo (feminin) · Dativ"
+            target: duābus
+            mistakes:
+              - answer: duis
+                message: "duo hat eigene Endungen: Dativ feminin duābus."
+          - cue: "ūnus (maskulin) · Genitiv"
+            target: ūnīus
+            mistakes:
+              - answer: uno
+                message: "ūnus bildet den Genitiv nicht wie bonus, sondern auf -īus: ūnīus."
+        hint: "Schau in die drei Tabellen oben."
+        explanation: "trium, duābus, ūnīus."
+      - type: multiple-choice
+        id: zahl-alle
+        text: "Bestimme tribus. Kreuze alle Möglichkeiten an."
+        options:
+          - text: Genitiv
+            correct: false
+            info: "Nein: Der Genitiv heißt trium."
+          - text: Dativ
+            correct: true
+            info: "Ja: tribus ist Dativ, in allen Geschlechtern."
+          - text: Ablativ
+            correct: true
+            info: "Ja: tribus ist auch Ablativ."
+          - text: Nominativ
+            correct: false
+            info: "Nein: Der Nominativ heißt trēs oder tria."
+        explanation: "tribus ist Dativ oder Ablativ, für alle drei Geschlechter."
+      - type: true-false
+        id: zahl-quattuor
+        text: "quattuor wird dekliniert wie trēs: Der Genitiv heißt quattuōrum."
+        answer: false
+        hint: Schau auf die Farben im Zahlenstrahl.
+        explanation: "Die Aussage stimmt nicht: quattuor bleibt immer gleich, wie alle Grundzahlen von vier bis zehn."
+  - type: section
+    id: rueckblick
+    title: Das Kapitel ist geschafft
+    blocks:
+      - type: text
+        text: >-
+          Du kennst jetzt die Grundzahlen bis zehn, die Ordnungszahlen bis zum zehnten und die Formen von ūnus, duo und
+          trēs. Damit ist das Kapitel „Neue Fächer im Regal“ geschafft: Dein Regal hat jetzt ein u-Fach, ein e-Fach und
+          die Sonderfälle des 3. Fachs. Im nächsten Kapitel geht es um Adjektive des 3. Fachs und um Adverbien.
