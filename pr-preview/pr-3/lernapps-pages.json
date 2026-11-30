@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "strand": "latein/formenlehre",
+  "pages": [
+    {
+      "path": "stamm-und-endung/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "latein/wortarten"
+    },
+    {
+      "path": "stamm-und-endung/kasus-numerus-genus/",
+      "title": "Kasus, Numerus und Genus",
+      "competencies": [
+        "kasus-numerus-genus"
+      ]
+    },
+    {
+      "path": "stamm-und-endung/a-deklination/",
+      "title": "a-Deklination",
+      "competencies": [
+        "a-deklination"
+      ]
+    },
+    {
+      "path": "stamm-und-endung/o-deklination/",
+      "title": "o-Deklination",
+      "competencies": [
+        "o-deklination"
+      ]
+    },
+    {
+      "path": "stamm-und-endung/dritte-deklination/",
+      "title": "3. Deklination",
+      "competencies": [
+        "dritte-deklination"
+      ]
+    },
+    {
+      "path": "stamm-und-endung/adjektive-a-o-deklination/",
+      "title": "Adjektive der a- und o-Deklination",
+      "competencies": [
+        "adjektive-a-o-deklination"
+      ]
+    },
+    {
+      "path": "neue-faecher/u-deklination/",
+      "title": "u-Deklination",
+      "competencies": [
+        "u-deklination"
+      ]
+    }
+  ]
+}
