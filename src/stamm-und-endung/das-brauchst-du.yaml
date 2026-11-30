@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Wortarten und die Lernangabe von Nomen und Adjektiv."
+recap: [latein/wortarten]
+blocks:
+  - type: text
+    text: >-
+      Willkommen im Römermuseum! Auf dem Rundgang liest du Schilder mit lateinischen Wörtern. Bevor es losgeht:
+      Kannst du das schon? *Ich kann die Wortarten Substantiv, Adjektiv, Verb, Pronomen, Adverb, Präposition und
+      Konjunktion unterscheiden.* In dieser App geht es um zwei davon: das Nomen (Substantiv) und das Adjektiv.
+  - type: table
+    caption: Woran du Nomen und Adjektiv in der Wörterliste erkennst
+    header: [Wortart, Lernangabe]
+    rows:
+      - [Nomen, "rosa, rosae f. (die Rose): Wort, Genitiv, Geschlecht"]
+      - [Adjektiv, "altus, alta, altum (hoch): drei Formen für die drei Geschlechter"]
+      - [Verb, "laudāre (loben): Infinitiv als Grundform, meist auf -re"]
+  - type: text
+    text: >-
+      Ein Strich über einem Vokal (wie in *laudāre*) heißt: lang sprechen. Die Lernangabe brauchst du auf jeder
+      Seite. Lerne zu jedem Nomen immer den Genitiv und das Geschlecht mit. Auf der nächsten Seite lernst du die sechs lateinischen Fälle.
+  - type: single-choice
+    id: wiederholung-lernangabe
+    text: Welche Lernangabe gehört zu einem Nomen?
+    options:
+      - text: "clārus, clāra, clārum (hell)"
+        correct: false
+        info: "Drei Formen nebeneinander: Das ist ein Adjektiv."
+      - text: "lūna, lūnae f. (der Mond)"
+        correct: true
+        info: "Wort, Genitiv und Geschlecht: So steht ein Nomen in der Wörterliste."
+      - text: "laudāre (loben)"
+        correct: false
+        info: "Das ist die Grundform eines Verbs."
+    explanation: Ein Nomen lernst du mit Genitiv und Geschlecht, ein Adjektiv mit seinen drei Formen.

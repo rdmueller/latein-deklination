@@ -1,0 +1,268 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: 3. Deklination
+description: "Das 3. Fach im Regal: den Stamm aus dem Genitiv finden und Wörter wie rēx, rēgis bilden und bestimmen."
+competencies: [dritte-deklination]
+blocks:
+  - type: section
+    id: einstieg
+    title: "An der Statue: zwei Schilder, ein Wort?"
+    blocks:
+      - type: text
+        text: >-
+          Im nächsten Saal steht die Statue eines Königs mit zwei Schildern: *rēx* und *rēgis*. Nach dieser Seite findest
+          du den Stamm solcher Wörter und kannst sie in allen Fällen bilden und bestimmen. Du kennst schon das a- und
+          das o-Fach.
+      - type: figure
+        image: images/schild-rex.svg
+        alt: Eine Statue mit Krone, darunter zwei Schilder mit den Wörtern rēx und rēgis.
+        caption: Die beiden Schilder an der Statue.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: dritte-einstieg
+        text: "rēx heißt der König, rēgis heißt des Königs. Was zeigt dir rēgis, was rēx nicht zeigt?"
+        options:
+          - text: Das Geschlecht
+            correct: false
+            info: "Das Geschlecht zeigt keine der beiden Formen, es steht im Wörterbuch."
+          - text: Den Stamm rēg-
+            correct: true
+            info: "Genau: Ohne die Endung -is bleibt rēg-. In rēx ist das g im x versteckt."
+          - text: Die Zahl
+            correct: false
+            info: "Beide Formen sind Singular."
+        explanation: "In rēx steckt der Stamm rēg- versteckt. Erst der Genitiv zeigt ihn."
+  - type: section
+    id: erklaerung
+    title: Der Genitiv verrät den Stamm
+    blocks:
+      - type: text
+        text: >-
+          Ins 3. Fach kommen Wörter mit dem Genitiv auf *-is*. Ihr Nominativ sieht ganz verschieden aus: *rēx*,
+          *nōmen* (Name). Er zeigt den Stamm oft nicht. Darum lernst du immer **Nominativ, Genitiv und Geschlecht**
+          zusammen: *rēx, rēgis m.*; *nōmen, nōminis n.* Der Stamm ist der Genitiv ohne *-is*: *rēg-*, *nōmin-*.
+
+
+          Drück die Pfeile ◀ ▶. Im Nominativ siehst du einen ganzen Block: Diese Form musst du lernen. In allen
+          anderen Fällen kommt die Endung an den Stamm *rēg-*. Das 3. Fach hat auch eine Hälfte für Neutra.
+      - type: vue-component
+        id: regal-rex
+        component: Regal
+        props:
+          faecher: { data: faecher }
+          zeigen: [a, o-mf, o-n, k-mf, k-n]
+          kasus: [Nominativ, Genitiv, Dativ, Akkusativ, Ablativ, Vokativ]
+          kasusKurz: [Nom., Gen., Dat., Akk., Abl., Vok.]
+          wort:
+            stamm: rēg
+            bedeutung: König
+            varianten:
+              - { genus: m, fach: k-mf, nominativ: rēx }
+          texte:
+            fall: Fall (Kasus)
+            spalteFall: Fall
+            zahl: Zahl (Numerus)
+            geschlecht: Geschlecht (Genus)
+            zurueck: zurück
+            weiter: weiter
+            singular: Singular
+            plural: Plural
+            genera: [maskulin, feminin, neutrum]
+            genusFest: steht im Wörterbuch fest
+            form: Die Form
+            stamm: Stamm
+            endung: Endung
+            ohneEndung: Diese Form hat keine Endung.
+            lernform: "Diese Form zeigt den Stamm nicht: Lerne sie mit dem Genitiv."
+            ansage: "{form}: {kasus} {numerus}, {genus}."
+            gleich: "Dieselbe Form auch: {liste}."
+            einzig: Diese Form gibt es in diesem Fach nur einmal.
+            regal: "Das Regal: {numerus}"
+            kommtSpaeter: kommt später
+            wieNom: wie Nom.
+            nomLernen: Nom. lernen
+            ohneWort: Hier steht bald ein Wort.
+        nojs: |
+          Das Regal zeigt das 3. Fach mit rēx, rēgis (König), Stamm rēg-, maskulin.
+
+          Singular: rēx, rēgis, rēgī, rēgem, rēge, rēx. Plural: rēgēs, rēgum, rēgibus, rēgēs, rēgibus, rēgēs.
+      - type: table
+        caption: "Zum Nachlesen: Singular"
+        header: [Fall, rēx (m.), nōmen (n.)]
+        rows:
+          - [Nom., rēx, nōmen]
+          - [Gen., "rēg**is**", "nōmin**is**"]
+          - [Dat., "rēg**ī**", "nōmin**ī**"]
+          - [Akk., "rēg**em**", nōmen]
+          - [Abl., "rēg**e**", "nōmin**e**"]
+          - [Vok., rēx, nōmen]
+      - type: table
+        caption: "Zum Nachlesen: Plural"
+        header: [Fall, rēx (m.), nōmen (n.)]
+        rows:
+          - [Nom., "rēg**ēs**", "nōmin**a**"]
+          - [Gen., "rēg**um**", "nōmin**um**"]
+          - [Dat., "rēg**ibus**", "nōmin**ibus**"]
+          - [Akk., "rēg**ēs**", "nōmin**a**"]
+          - [Abl., "rēg**ibus**", "nōmin**ibus**"]
+          - [Vok., "rēg**ēs**", "nōmin**a**"]
+  - type: section
+    id: merke
+    title: Stolpersteine im 3. Fach
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              **Geschlecht nicht raten:** Im 3. Fach verrät die Endung das Geschlecht nicht sicher. Ein Wort auf -us kann hier neutrum sein, ein Wort auf -x maskulin oder feminin. Lerne es mit dem Wörterbuch.
+
+
+              **-ēs** steht dreimal: Nominativ, Akkusativ und Vokativ Plural. **-ibus** steht zweimal: Dativ und
+              Ablativ Plural. **-um** ist hier Genitiv Plural.
+
+
+              **Neutrum-Regel** wie im o-Fach: Nominativ = Akkusativ = Vokativ, im Plural auf -a.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du sie aus: c wie k, v wie w. Also *vōcis* wie „wohkis“. Lerne
+          bei jedem Wort Nominativ, Genitiv und Geschlecht.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: mīles, forms: [mīlitis], gender: m, source: der Soldat }
+          - { target: homō, forms: [hominis], gender: m, source: der Mensch }
+          - { target: pater, forms: [patris], gender: m, source: der Vater }
+          - { target: mercātor, forms: [mercātōris], gender: m, source: der Händler }
+          - { target: māter, forms: [mātris], gender: f, source: die Mutter }
+          - { target: lēx, forms: [lēgis], gender: f, source: das Gesetz }
+          - { target: vōx, forms: [vōcis], gender: f, source: die Stimme }
+          - { target: corpus, forms: [corporis], gender: n, source: der Körper }
+  - type: section
+    id: uebung
+    title: Den Stamm finden, Formen bilden und bestimmen
+    blocks:
+      - type: matching
+        id: dritte-genitiv
+        text: Ordne jedem Nominativ seinen Genitiv zu.
+        pairs:
+          - { left: mīles, right: mīlitis }
+          - { left: lēx, right: lēgis }
+          - { left: homō, right: hominis }
+          - { left: corpus, right: corporis }
+          - { left: vōx, right: vōcis }
+        distractors: [mīlis, corpī]
+        explanation: "Der Genitiv auf -is zeigt den Stamm: mīlit-, lēg-, homin-, corpor-, vōc-."
+      - type: language-task
+        id: dritte-stamm
+        task: "Schreib den Stamm. Er ist der Genitiv ohne -is. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok, hyphen: ok }
+        items:
+          - cue: "mīles, mīlitis"
+            target: "mīlit(-|)"
+            mistakes:
+              - answer: mīle
+                message: "Der Nominativ zeigt den Stamm nicht. Nimm den Genitiv mīlitis und streich -is."
+          - cue: "pater, patris"
+            target: "patr(-|)"
+            mistakes:
+              - answer: pater
+                message: "Im Genitiv patris fällt das e weg. Streich -is: patr-."
+          - cue: "corpus, corporis"
+            target: "corpor(-|)"
+            mistakes:
+              - answer: corp
+                message: "corpus gehört nicht ins o-Fach. Der Genitiv corporis ohne -is ergibt corpor-."
+        hint: "Den Genitiv findest du in der Lernangabe hinter dem Komma."
+        explanation: "mīlit-, patr-, corpor-: immer der Genitiv ohne -is."
+      - type: language-task
+        id: dritte-tabelle
+        task: "Fülle die Formen von pater (Vater, m.) aus. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok }
+        table:
+          caption: pater, patris m.
+          header: [Fall, Singular, Plural]
+          rows:
+            - [Nom., pater, "[patrēs]"]
+            - [Gen., patris, "[patrum]"]
+            - [Dat., "[patrī]", "[patribus]"]
+            - [Akk., "[patrem]", "[patrēs]"]
+            - [Abl., "[patre]", "[patribus]"]
+            - [Vok., "[pater]", "[patrēs]"]
+        hint: "Stamm patr-, dann die Endungen aus dem 3. Fach (m., f.)."
+        explanation: "Alle Formen außer dem Nominativ bauen auf patr- auf."
+      - type: multiple-choice
+        id: dritte-alle
+        text: "Bestimme vōcēs (vōx heißt Stimme). Kreuze alle Möglichkeiten an."
+        options:
+          - text: Nominativ Plural
+            correct: true
+            info: "Ja: die Stimmen."
+          - text: Genitiv Plural
+            correct: false
+            info: "Nein: Genitiv Plural ist vōcum."
+          - text: Akkusativ Plural
+            correct: true
+            info: "Ja: -ēs ist auch Akkusativ Plural."
+          - text: Genitiv Singular
+            correct: false
+            info: "Nein: Genitiv Singular ist vōcis."
+          - text: Dativ Plural
+            correct: false
+            info: "Nein: Dativ Plural ist vōcibus."
+          - text: Vokativ Plural
+            correct: true
+            info: "Ja: Der Vokativ ist gleich dem Nominativ."
+        explanation: "vōcēs hat drei Möglichkeiten. Welche gemeint ist, zeigt der Satz."
+      - type: true-false
+        id: dritte-genus
+        text: "corpus endet auf -us. Also ist corpus maskulin."
+        answer: false
+        hint: "Schau in die Wörterliste: Was steht hinter corpus?"
+        explanation: "Die Aussage stimmt nicht: corpus, corporis ist neutrum. Im 3. Fach zeigt die Endung das Geschlecht nicht."
+      - type: language-task
+        id: dritte-bilden
+        task: "Bilde die Form. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok }
+        items:
+          - cue: "lēx · Ablativ Singular"
+            target: lēge
+            mistakes:
+              - answer: lēgī
+                message: "-ī ist Dativ Singular. Der Ablativ Singular endet im 3. Fach auf -e."
+          - cue: "māter · Akkusativ Singular"
+            target: mātrem
+            mistakes:
+              - answer: māterem
+                message: "Der Stamm kommt aus dem Genitiv mātris: mātr-. Das e fällt weg."
+          - cue: "mercātor · Dativ Plural"
+            target: mercātōribus
+            mistakes:
+              - answer: mercātōrīs
+                message: "-īs gehört ins a- und o-Fach. Im 3. Fach endet der Dativ Plural auf -ibus."
+          - cue: "corpus · Akkusativ Plural"
+            target: corpora
+            mistakes:
+              - answer: corporēs
+                message: "corpus ist neutrum: Akkusativ wie Nominativ, im Plural auf -a."
+        hint: "Erst den Stamm aus dem Genitiv, dann die Endung aus dem passenden Teil des 3. Fachs."
+        explanation: "lēge, mātrem, mercātōribus, corpora."
+  - type: section
+    id: rueckblick
+    title: Drei Fächer stehen im Regal
+    blocks:
+      - type: text
+        text: >-
+          Jetzt kennst du das a-, das o- und das 3. Fach. Beim 3. Fach lernst du Nominativ, Genitiv und Geschlecht
+          zusammen. Im letzten Saal geht es um Wörter, die zu einem Nomen passen müssen: die Adjektive.

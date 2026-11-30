@@ -1,0 +1,23 @@
+# Die Fächer des Regals: ein Datensatz pro Deklination und Genusgruppe. Endungen in der Reihenfolge
+# Nominativ, Genitiv, Dativ, Akkusativ, Ablativ, Vokativ. "–" heißt: wie der Nominativ Singular (Lernform).
+# Spätere Kapitel hängen hier neue Fächer an (u, e, i-Stämme).
+- id: a
+  titel: a-Fach
+  sg: [a, ae, ae, am, ā, a]
+  pl: [ae, ārum, īs, ās, īs, ae]
+- id: o-mf
+  titel: "o-Fach: -us, -er"
+  sg: [us, ī, ō, um, ō, e]
+  pl: [ī, ōrum, īs, ōs, īs, ī]
+- id: o-n
+  titel: "o-Fach: -um (n.)"
+  sg: [um, ī, ō, um, ō, um]
+  pl: [a, ōrum, īs, a, īs, a]
+- id: k-mf
+  titel: 3. Fach (m., f.)
+  sg: ["–", is, ī, em, e, "–"]
+  pl: [ēs, um, ibus, ēs, ibus, ēs]
+- id: k-n
+  titel: 3. Fach (n.)
+  sg: ["–", is, ī, "–", e, "–"]
+  pl: [a, um, ibus, a, ibus, a]

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: latein/formenlehre
+title: "Der Deklinationsbaukasten: Nomen und Adjektive"
+intro: >-
+  Ein lateinisches Nomen besteht aus einem festen Stamm und einer Endung, die du austauschen kannst. Die Endung
+  zeigt Fall, Zahl und Geschlecht. In einem Regal mit Fächern baust du die Formen zusammen und lernst, sie zu
+  bestimmen. Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
+languages: [de]
+chapters: [stamm-und-endung]

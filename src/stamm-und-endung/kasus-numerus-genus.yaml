@@ -1,0 +1,175 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Kasus, Numerus und Genus
+description: "Die sechs lateinischen Fälle, Singular und Plural, die drei Geschlechter – und warum die Endung so wichtig ist."
+competencies: [kasus-numerus-genus]
+blocks:
+  - type: section
+    id: einstieg
+    title: "Im Eingangssaal: Wem zeigt der Wächter etwas?"
+    blocks:
+      - type: text
+        text: >-
+          Am Eingang des Museums sagt ein Wächter: „Ich zeige dem Mädchen den Helm des Soldaten.“ Nach dieser Seite
+          kannst du die sechs lateinischen Fälle nennen und bei einem Nomen Fall, Zahl und Geschlecht bestimmen. Du brauchst dafür die Lernangabe von der Seite davor und die Fälle, die du aus dem Deutschen kennst.
+      - type: single-choice
+        id: knf-einstieg
+        text: "„Ich zeige dem Mädchen den Helm des Soldaten.“ Welche Wörter antworten auf die Frage Wem?"
+        options:
+          - text: des Soldaten
+            correct: false
+            info: "des Soldaten antwortet auf Wessen? Das ist der Genitiv."
+          - text: dem Mädchen
+            correct: true
+            info: "Ja: Wem zeige ich etwas? Dem Mädchen. Das ist der Dativ."
+          - text: den Helm
+            correct: false
+            info: "den Helm antwortet auf Wen oder was? Das ist der Akkusativ."
+        explanation: Im Deutschen zeigt vor allem der Artikel (der, des, dem, den) den Fall.
+  - type: section
+    id: erklaerung
+    title: "Fall, Zahl und Geschlecht: die Zeilen im Regal"
+    blocks:
+      - type: text
+        text: >-
+          Ein Nomen kann in verschiedenen **Fällen (Kasus)** stehen. Im Deutschen gibt es vier, im Lateinischen sechs.
+          Dazu kommen der **Ablativ** (unter anderem Womit? Wodurch?) und der **Vokativ**, der Anredefall („He, Markus!“).
+
+
+          Latein hat keinen Artikel. Den Fall zeigt die **Endung**: *amīc-us* (der Freund), *amīc-ī* (des Freundes),
+          *amīc-ō* (dem Freund). Der vordere Teil bleibt gleich: Das ist der **Stamm**, ein fester Baustein. Die Endung
+          ist ein austauschbarer Baustein.
+
+
+          Die Endung zeigt auch die **Zahl (Numerus)**: Singular (eins) oder Plural (mehrere). Und jedes Nomen hat ein
+          **Geschlecht (Genus)**: maskulin (m.), feminin (f.) oder neutrum (n.). Es steht im Wörterbuch.
+      - type: text
+        text: >-
+          Stell dir ein Regal vor: Wörter mit denselben Endungen bilden eine Gruppe, eine Deklination, und jede Deklination hat ein Fach. Im Regal unten hat jeder Fall eine Zeile, in der Reihenfolge der Schulbücher. Drück beim Regler **Fall
+          (Kasus)** auf ◀ oder ▶: Der Pfeil ▶ wandert zur passenden Zeile, daneben steht die Frage. Mit **Zahl
+          (Numerus)** schaltest du zwischen Singular und Plural. Die Fächer mit den Endungen öffnest du auf den nächsten
+          Seiten.
+      - type: vue-component
+        id: regal-leer
+        component: Regal
+        props:
+          faecher: { data: faecher }
+          zeigen: []
+          kasus: [Nominativ, Genitiv, Dativ, Akkusativ, Ablativ, Vokativ]
+          kasusKurz: [Nom., Gen., Dat., Akk., Abl., Vok.]
+          fragen: [Wer oder was?, Wessen?, Wem?, Wen oder was?, Womit? Wodurch?, Anrede]
+          texte:
+            fall: Fall (Kasus)
+            spalteFall: Fall
+            zahl: Zahl (Numerus)
+            geschlecht: Geschlecht (Genus)
+            zurueck: zurück
+            weiter: weiter
+            singular: Singular
+            plural: Plural
+            genera: [maskulin, feminin, neutrum]
+            genusFest: steht beim Wort im Wörterbuch
+            form: Die Form
+            stamm: Stamm
+            endung: Endung
+            ohneEndung: Diese Form hat keine Endung.
+            lernform: "Diese Form zeigt den Stamm nicht: Lerne sie mit dem Genitiv."
+            ansage: "{form}: {kasus} {numerus}, {genus}."
+            gleich: "Dieselbe Form auch: {liste}."
+            einzig: Diese Form gibt es in diesem Fach nur einmal.
+            regal: "Das Regal: {numerus}"
+            kommtSpaeter: kommt auf der nächsten Seite
+            wieNom: wie Nom.
+            nomLernen: Nom. lernen
+            ohneWort: "Hier steht ab der nächsten Seite ein Wort: Stamm + Endung."
+        nojs: |
+          Das Regal hat sechs Zeilen, eine für jeden Fall: Nominativ (Wer oder was?), Genitiv (Wessen?), Dativ (Wem?), Akkusativ (Wen oder was?), Ablativ (Womit? Wodurch?), Vokativ (Anrede). Die Fächer mit den Endungen sind noch geschlossen.
+  - type: section
+    id: merke
+    title: Zwei Dinge, die du dir merken solltest
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Das Geschlecht gehört zum Wort, nicht zur Sache. Bei Personen passt es meist: *amīcus* (Freund) ist m.,
+              *amīca* (Freundin) ist f. Bei Dingen musst du es lernen: *dōnum* (das Geschenk) ist n., *rosa* (die
+              Rose) ist f. wie im Deutschen, aber *mūrus* (die Mauer) ist m. Oft passt es also nicht.
+
+
+              Manche Endungen stehen in mehreren Zeilen. Dann nennst du beim Bestimmen alle Möglichkeiten.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "So sprichst du sie aus: c wie k, ae wie „ai“. Also *fēminae* wie „feh-mi-nai“."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: puer, forms: [puerī], gender: m, source: der Junge }
+          - { target: fēmina, forms: [fēminae], gender: f, source: die Frau }
+          - { target: templum, forms: [templī], gender: n, source: der Tempel }
+  - type: section
+    id: uebung
+    title: Fälle nennen und bestimmen
+    blocks:
+      - type: matching
+        id: knf-fragen
+        text: Ordne jedem Fall seine Frage zu.
+        pairs:
+          - { left: Nominativ, right: Wer oder was? }
+          - { left: Genitiv, right: Wessen? }
+          - { left: Dativ, right: Wem? }
+          - { left: Akkusativ, right: Wen oder was? }
+          - { left: Ablativ, right: Womit? Wodurch? }
+          - { left: Vokativ, right: "Anrede: He, Markus!" }
+        explanation: Die vier deutschen Fragen kennst du schon. Neu sind Ablativ und Vokativ.
+      - type: ordering
+        id: knf-reihenfolge
+        text: Bring die sechs Fälle in die Reihenfolge der Schulbücher.
+        items: [Nominativ, Genitiv, Dativ, Akkusativ, Ablativ, Vokativ]
+        explanation: "Die vier deutschen Fälle zuerst, dann Ablativ und Vokativ: Nom., Gen., Dat., Akk., Abl., Vok."
+      - type: single-choice
+        id: knf-stamm
+        text: "Vergleiche fēmina (die Frau) und fēminae (der Frau). Welcher Teil ist der Stamm?"
+        options:
+          - text: fē-
+            correct: false
+            info: "Zu kurz: Auch -min- bleibt in beiden Formen gleich."
+          - text: fēmina-
+            correct: false
+            info: "Zu lang: Das a ist schon ein Teil der Endung, in fēminae steht -ae."
+          - text: fēmin-
+            correct: true
+            info: "Ja: fēmin- steht in beiden Formen, danach kommt die Endung -a oder -ae."
+        explanation: Der Stamm ist der Teil, der in allen Formen gleich bleibt.
+      - type: true-false
+        id: knf-genus
+        text: "templum heißt der Tempel. Also ist templum maskulin."
+        answer: false
+        hint: Schau in der Wörterliste, was hinter templum steht.
+        explanation: "Die Aussage stimmt nicht: templum ist neutrum (n.). Das Geschlecht gehört zum lateinischen Wort."
+      - type: single-choice
+        id: knf-zahl
+        text: "puer (der Junge) ist maskulin. Welches Geschlecht hat das Wort im Plural (die Jungen)?"
+        options:
+          - text: neutrum
+            correct: false
+            info: "Nein: Im Wörterbuch steht puer, puerī m., und das gilt auch im Plural."
+          - text: feminin
+            correct: false
+            info: "Nein: Der Plural ändert das Geschlecht nicht."
+          - text: maskulin
+            correct: true
+            info: "Ja: puer ist maskulin, im Singular und im Plural."
+        explanation: Die Zahl ändert sich, das Geschlecht eines Nomens bleibt immer gleich.
+  - type: section
+    id: rueckblick
+    title: Die sechs Zeilen stehen
+    blocks:
+      - type: text
+        text: >-
+          Du kennst jetzt die sechs Zeilen jedes Fachs, Singular und Plural und die drei Geschlechter. Im nächsten Saal
+          öffnest du das erste Fach: das a-Fach.

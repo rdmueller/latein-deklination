@@ -1,0 +1,244 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Adjektive der a- und o-Deklination
+description: "Adjektive wie bonus, bona, bonum bilden und dem passenden Nomen zuordnen: die KNG-Regel."
+competencies: [adjektive-a-o-deklination]
+blocks:
+  - type: section
+    id: einstieg
+    title: "Am Relief: passt bonus zu agricola?"
+    blocks:
+      - type: text
+        text: >-
+          Im letzten Saal hängt ein Steinrelief mit einem Bauern. Auf dem Schild steht *agricola bonus*: ein guter
+          Bauer. Nach dieser Seite kannst du Adjektive bilden und zum passenden Nomen stellen. Du kennst dafür schon
+          das a-, das o- und das 3. Fach.
+      - type: figure
+        image: images/schild-agricola.svg
+        alt: Ein Steinrelief mit einem Mann und einem Weinstock, darunter ein Schild mit den Wörtern agricola bonus.
+        caption: Das Schild am Relief.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: adj-einstieg
+        text: "agricola endet auf -a, bonus auf -us. Passen die beiden trotzdem zusammen?"
+        options:
+          - text: "Nein: Die Endungen sind verschieden."
+            correct: false
+            info: "Gleiche Endungen sind nicht nötig. Es kommt auf Fall, Zahl und Geschlecht an."
+          - text: "Ja: agricola ist maskulin, und bonus ist die maskuline Form."
+            correct: true
+            info: "Genau: agricola ist ein Mann, also maskulin. Darum steht bonus maskulin."
+        explanation: Ein Adjektiv richtet sich nach dem Nomen, nicht nach dessen Endung.
+  - type: section
+    id: erklaerung
+    title: Das Adjektiv richtet sich nach seinem Nomen
+    blocks:
+      - type: text
+        text: >-
+          Ein Adjektiv hat drei Formen, eine für jedes Geschlecht: *bonus* (m.), *bona* (f.), *bonum* (n.). Die
+          maskuline Form nimmt die Endungen von *dominus*, die feminine die von *puella*, die Form für neutrum die von *dōnum*.
+
+
+          Das Adjektiv steht im selben **Kasus**, **Numerus** und **Genus** wie sein Nomen. Diese Regel heißt kurz
+          **KNG**: *puella bona*, *dōnum bonum*, *agricola bonus*, *rēx bonus* (Genitiv *rēgis bonī*).
+
+
+          Jetzt kannst du auch den Regler **Geschlecht (Genus)** drehen. Er wechselt das Fach: m. und n. ins o-Fach,
+          f. ins a-Fach. Der Stamm *bon-* bleibt.
+      - type: vue-component
+        id: regal-bonus
+        component: Regal
+        props:
+          faecher: { data: faecher }
+          zeigen: [a, o-mf, o-n, k-mf, k-n]
+          kasus: [Nominativ, Genitiv, Dativ, Akkusativ, Ablativ, Vokativ]
+          kasusKurz: [Nom., Gen., Dat., Akk., Abl., Vok.]
+          wort:
+            stamm: bon
+            bedeutung: gut
+            varianten:
+              - { genus: m, fach: o-mf, nominativ: bonus }
+              - { genus: f, fach: a, nominativ: bona }
+              - { genus: n, fach: o-n, nominativ: bonum }
+          texte:
+            fall: Fall (Kasus)
+            spalteFall: Fall
+            zahl: Zahl (Numerus)
+            geschlecht: Geschlecht (Genus)
+            zurueck: zurück
+            weiter: weiter
+            singular: Singular
+            plural: Plural
+            genera: [maskulin, feminin, neutrum]
+            genusFest: steht im Wörterbuch fest
+            form: Die Form
+            stamm: Stamm
+            endung: Endung
+            ohneEndung: Diese Form hat keine Endung.
+            lernform: "Diese Form zeigt den Stamm nicht: Lerne sie mit dem Genitiv."
+            ansage: "{form}: {kasus} {numerus}, {genus}."
+            gleich: "Dieselbe Form auch: {liste}."
+            einzig: Diese Form gibt es in diesem Fach nur einmal.
+            regal: "Das Regal: {numerus}"
+            kommtSpaeter: kommt später
+            wieNom: wie Nom.
+            nomLernen: Nom. lernen
+            ohneWort: Hier steht bald ein Wort.
+        nojs: |
+          Das Regal zeigt das Adjektiv bonus, bona, bonum (gut), Stamm bon-. Maskulin im o-Fach: bonus, bonī, bonō, bonum, bonō, bone; Plural bonī, bonōrum, bonīs, bonōs, bonīs, bonī. Feminin im a-Fach: bona, bonae, bonae, bonam, bonā, bona; Plural bonae, bonārum, bonīs, bonās, bonīs, bonae. Neutrum im o-Fach: bonum, bonī, bonō, bonum, bonō, bonum; Plural bona, bonōrum, bonīs, bona, bonīs, bona.
+      - type: table
+        caption: "Zum Nachlesen: Singular"
+        header: [Fall, m., f., n.]
+        rows:
+          - [Nom., "bon**us**", "bon**a**", "bon**um**"]
+          - [Gen., "bon**ī**", "bon**ae**", "bon**ī**"]
+          - [Dat., "bon**ō**", "bon**ae**", "bon**ō**"]
+          - [Akk., "bon**um**", "bon**am**", "bon**um**"]
+          - [Abl., "bon**ō**", "bon**ā**", "bon**ō**"]
+          - [Vok., "bon**e**", "bon**a**", "bon**um**"]
+      - type: table
+        caption: "Zum Nachlesen: Plural, Endungen an bon-"
+        header: [Fall, m., f., n.]
+        rows:
+          - [Nom., "-ī", "-ae", "-a"]
+          - [Gen., "-ōrum", "-ārum", "-ōrum"]
+          - [Dat., "-īs", "-īs", "-īs"]
+          - [Akk., "-ōs", "-ās", "-a"]
+          - [Abl., "-īs", "-īs", "-īs"]
+          - [Vok., "-ī", "-ae", "-a"]
+  - type: section
+    id: merke
+    title: Stolpersteine bei Adjektiven
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              **KNG heißt nicht: gleiche Endung.** Das Adjektiv nimmt die Endungen seines eigenen Fachs. Darum kann neben einem Nomen aus dem 3. Fach ein Adjektiv wie *bonus* mit Endungen aus dem a- oder o-Fach stehen: *rēgis bonī*.
+
+
+              **Adjektive auf -er:** Wie bei den Nomen bleibt das e manchmal, manchmal fällt es weg. Die Lernangabe
+              zeigt es: *niger, nigra, nigrum* (schwarz) verliert das e, *tener, tenera, tenerum* (zart) behält es. Der Vokativ Singular ist bei ihnen wie der Nominativ: *niger*, *tener*.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du sie aus: c und ch wie k, ae wie „ai“, v wie w. Also *pulcher* wie „pulker“, *laetus* wie „laitus“.
+          Adjektive lernst du mit allen drei Formen. Die Nomen der Übungen kennst du von den Seiten davor.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: magnus, forms: [magna, magnum], source: groß }
+          - { target: parvus, forms: [parva, parvum], source: klein }
+          - { target: laetus, forms: [laeta, laetum], source: froh }
+          - { target: longus, forms: [longa, longum], source: lang }
+          - { target: pulcher, forms: [pulchra, pulchrum], source: schön }
+          - { target: miser, forms: [misera, miserum], source: "arm, elend" }
+  - type: section
+    id: uebung
+    title: Adjektive bilden und zuordnen
+    blocks:
+      - type: language-task
+        id: adj-waehlen
+        task: Wähle die Form des Adjektivs, die in Kasus, Numerus und Genus zum Nomen passt.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - cue: "nauta · froh"
+            target: "nauta [laetus]"
+            distractors: [[laeta, laetum]]
+          - cue: "via · lang"
+            target: "via [longa]"
+            distractors: [[longus, longum]]
+          - cue: "corpus · groß"
+            target: "corpus [magnum]"
+            distractors: [[magnus, magna]]
+          - cue: "mīles · klein"
+            target: "mīles [parvus]"
+            distractors: [[parva, parvum]]
+        hint: "Schau auf das Geschlecht des Nomens, nicht auf seine Endung."
+        explanation: "nauta ist m., via f., corpus n., mīles m. Das Adjektiv nimmt dieses Geschlecht."
+      - type: matching
+        id: adj-zuordnen
+        text: Ordne jedem Nomen das Adjektiv zu, das in Kasus, Numerus und Genus passt.
+        pairs:
+          - { left: silvās, right: magnās }
+          - { left: mātrī, right: laetae }
+          - { left: corpora, right: parva }
+          - { left: bellōrum, right: longōrum }
+          - { left: patrem, right: miserum }
+        distractors: [magnōs, laetō]
+        explanation: "silvās f. Akk. Pl., mātrī f. Dat. Sg., corpora n. Pl., bellōrum n. Gen. Pl., patrem m. Akk. Sg."
+      - type: multiple-choice
+        id: adj-kng
+        text: Welche Paare passen in Kasus, Numerus und Genus zusammen? Kreuze alle an.
+        options:
+          - text: agricola magnus
+            correct: true
+            info: "Ja: agricola ist maskulin, magnus auch."
+          - text: puella magnus
+            correct: false
+            info: "Nein: puella ist feminin, also puella magna."
+          - text: rēx parvus
+            correct: true
+            info: "Ja: rēx ist maskulin, parvus auch."
+          - text: dōnum magna
+            correct: false
+            info: "Nein: dōnum ist neutrum, also dōnum magnum."
+          - text: lēgēs longās
+            correct: true
+            info: "Ja: beide feminin, Akkusativ Plural."
+        explanation: "Es zählen Kasus, Numerus und Genus des Nomens, nicht seine Endung."
+      - type: language-task
+        id: adj-bilden
+        task: "Bilde Nomen und Adjektiv in der verlangten Form. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok }
+        items:
+          - cue: "silva + magnus · Ablativ Plural"
+            target: silvīs magnīs
+            mistakes:
+              - answer: silvīs magnōs
+                message: "-ōs ist Akkusativ Plural. Für den Ablativ Plural brauchst du -īs."
+          - cue: "vōx + laetus · Akkusativ Singular"
+            target: vōcem laetam
+            mistakes:
+              - answer: vōcem laetem
+                message: "vōx ist feminin. Das Adjektiv nimmt die Endungen des a-Fachs: Akkusativ -am."
+          - cue: "puer + pulcher · Nominativ Plural"
+            target: puerī pulchrī
+            mistakes:
+              - answer: puerī pulcherī
+                message: "pulcher verliert das e, wie pulchra zeigt: pulchrī."
+          - cue: "fēmina + miser · Genitiv Singular"
+            target: fēminae miserae
+            mistakes:
+              - answer: fēminae misrae
+                message: "miser behält das e, wie misera zeigt: miserae."
+        hint: "Erst das Geschlecht des Nomens, dann die Endung aus dem passenden Fach an den Stamm des Adjektivs."
+        explanation: "silvīs magnīs, vōcem laetam, puerī pulchrī, fēminae miserae."
+      - type: true-false
+        id: adj-endung
+        text: Nomen und Adjektiv, die zusammengehören, haben immer dieselbe Endung.
+        answer: false
+        hint: Denk an ein maskulines Nomen aus dem a-Fach oder an ein Nomen aus dem 3. Fach.
+        explanation: "Die Aussage stimmt nicht: Gleich sind Kasus, Numerus und Genus, nicht die Buchstaben."
+  - type: section
+    id: rueckblick
+    title: Dein Regal nach Kapitel 1
+    blocks:
+      - type: figure
+        image: images/regal-kapitel-1.svg
+        alt: "Ein Regal mit vier Fächern: a-Fach mit puella, o-Fach mit dominus und dōnum, 3. Fach mit rēx und nōmen. Das vierte Fach ist grau beschriftet mit u-Fach, e-Fach und i-Stämme."
+        caption: "Schwarz: deine drei vollen Fächer mit ihren Musterwörtern und den Endungen im Nominativ und Genitiv. Grau: Fächer, die später dazukommen. Unten: die Lernangabe, mit der du jedes Nomen lernst."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: >-
+          Geschafft! Du kannst Nomen in drei Fächern bilden und bestimmen und Adjektive nach der KNG-Regel dazustellen.
+          Später kommen neue Fächer dazu: das u-Fach und das e-Fach (u- und e-Deklination) und die i-Stämme, Sonderfälle des 3. Fachs.
