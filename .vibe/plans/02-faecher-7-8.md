@@ -120,6 +120,7 @@ Keine Wiederholungsseite nötig: alle Voraussetzungen stehen in Kapitel 1 oder f
 - Entry: „grades: [6, 7, 8, 9] – Stufe 7-8 = 3. Lernjahr: BY Kl. 8, HE/NW Kl. 9; summary um Kapitel 2+3 ergänzen.“ (creator)
 - Neue Regeln: „Kongruenz Subjekt–Prädikat in jedem Satz prüfen (Neutrum Plural → Prädikat im Plural); kein Einheitstrick pro Seite; Aufgaben nicht per Buchstaben-/Klangvergleich lösbar; mehrdeutige Formen nie als ‚heißt nicht X, sondern Y‘; jede Seite verständlich ohne Wiederholungsseite; nie ‚jeder/alle‘ bei Ausnahmen; Fakten einer Geschichte vor jedem Satz prüfen.“ (creator)
 - Look and feel, Begriffe: unverändert wie in Version 1 (guess).
+- Musterseite: „Musterseite u-Deklination: Ja, freigegeben – mit einer Korrektur (impetūs → Wort mit gebräuchlichem Plural), dann die übrigen fünf Seiten nach diesem Muster.“ (creator)
 - Ordnungszahlen: „prīmus–decimus: reicht.“ (creator)
 - „nāvis hat im Abl. Sg. nāvī oder nāve – beide gelten lassen (oder meiden). brevis nur verwenden, wenn geprüft. Bei portūs und rēs: ‚alle Möglichkeiten‘ wie im Kapitel 1.“ (creator)
 

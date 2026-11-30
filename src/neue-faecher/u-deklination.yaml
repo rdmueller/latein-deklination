@@ -197,27 +197,27 @@ blocks:
         explanation: "Im Plural steht flūctūs dreimal: Nominativ, Akkusativ und Vokativ. Dativ und Ablativ: flūctibus."
       - type: multiple-choice
         id: u-dekl-alle
-        text: "Bestimme impetūs (impetus heißt Angriff). Kreuze alle Möglichkeiten an."
+        text: "Bestimme exercitūs (exercitus heißt Heer). Kreuze alle Möglichkeiten an."
         options:
           - text: Genitiv Singular
             correct: true
-            info: "Ja: des Angriffs."
+            info: "Ja: des Heeres."
           - text: Dativ Singular
             correct: false
-            info: "Nein: Dativ Singular ist impetuī."
+            info: "Nein: Dativ Singular ist exercituī."
           - text: Nominativ Plural
             correct: true
-            info: "Ja: die Angriffe."
+            info: "Ja: die Heere."
           - text: Akkusativ Plural
             correct: true
             info: "Ja: -ūs ist auch Akkusativ Plural."
           - text: Nominativ Singular
             correct: false
-            info: "Nein: Der Nominativ Singular hat ein kurzes u, impetus."
+            info: "Nein: Der Nominativ Singular hat ein kurzes u, exercitus."
           - text: Vokativ Plural
             correct: true
             info: "Ja: Der Vokativ ist gleich dem Nominativ."
-        explanation: "impetūs hat vier Möglichkeiten. Welche gemeint ist, zeigt der Satz."
+        explanation: "exercitūs hat vier Möglichkeiten. Welche gemeint ist, zeigt der Satz."
       - type: language-task
         id: u-dekl-bilden
         task: "Bilde die Form. Längenstriche musst du nicht schreiben."
