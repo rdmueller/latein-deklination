@@ -15,7 +15,8 @@ description: Use for any content work in this app - researching, writing, extend
 
 ## Competencies
 
-Strand-App `latein/formenlehre`. Version 1 = Kapitel 1. Spätere Kapitel kommen als `increment/<stufe>`.
+Strand-App `latein/formenlehre`. Version 1 = Kapitel 1 (Stufe 5-6); Inkrement 7-8 = Kapitel 2 und 3. Spätere
+Kapitel kommen als `increment/<stufe>`.
 
 Kapitel `stamm-und-endung` (Stufe 5-6), Seiten in `src/stamm-und-endung/`:
 
@@ -33,9 +34,26 @@ Jede Seite hat eine Einstiegsaufgabe (`<präfix>-einstieg`, nicht auf der Recap-
 in `uebung`, z. B. a-Deklination: `a-dekl-zuordnen` (matching), `a-dekl-tabelle` (table), `a-dekl-alle`
 (multiple-choice), `a-dekl-bilden` (write), `a-dekl-genus` (true-false).
 
-Geplante Kapitel (Karte, nicht gebaut): 2 „Neue Fächer im Regal“ (7-8): `u-deklination`, `e-deklination`,
-`dritte-deklination-i-staemme`, `zahlwoerter`; 3 „Adjektive der 3. Deklination und Adverbien“ (7-8):
-`adjektive-dritte-deklination`, `adverbien-bilden`; 4 „Steigern und vergleichen“ (9-10): `komparation-adjektive`,
+Kapitel `neue-faecher` „Neue Fächer im Regal“ (Stufe 7-8), Seiten in `src/neue-faecher/`:
+
+| Datei | `competencies` | Ich kann … |
+|---|---|---|
+| `u-deklination.yaml` | `u-deklination` | Substantive der u-Deklination wie portus und manus bilden und bestimmen. |
+| `e-deklination.yaml` | `e-deklination` | Substantive der e-Deklination wie res und dies bilden und bestimmen. |
+| `dritte-deklination-i-staemme.yaml` | `dritte-deklination-i-staemme` | die Besonderheiten der i-Stämme und Mischstämme der 3. Deklination erkennen, zum Beispiel mare, mari und urbs, urbium. |
+| `zahlwoerter.yaml` | `zahlwoerter` | die lateinischen Grundzahlen bis zehn und die häufigsten Ordnungszahlen erkennen und unus, duo, tres deklinieren. |
+
+Kapitel `adjektive-und-adverbien` „Adjektive der 3. Deklination und Adverbien“ (Stufe 7-8), Seiten in
+`src/adjektive-und-adverbien/`:
+
+| Datei | `competencies` | Ich kann … |
+|---|---|---|
+| `adjektive-dritte-deklination.yaml` | `adjektive-dritte-deklination` | ein-, zwei- und dreiendige Adjektive der 3. Deklination wie felix, fortis und acer bilden und bestimmen. |
+| `adverbien-bilden.yaml` | `adverbien-bilden` | Adverbien aus Adjektiven bilden, zum Beispiel laete aus laetus und fortiter aus fortis. |
+
+Präfixe der Exercise ids im Inkrement: `u-dekl-`, `e-dekl-`, `i-`, `zahl-`, `adj3-`, `adv-`.
+
+Geplant (Karte, nicht gebaut): Kapitel 4 „Steigern und vergleichen“ (9-10): `komparation-adjektive`,
 `komparation-adverbien`. Nicht in dieser App: Pronomen (#530), Partizipien (#534), Kasusfunktionen im Satz (#533),
 römische Zahlzeichen (#540).
 
@@ -52,7 +70,12 @@ römische Zahlzeichen (#540).
   Ausstellungsstück mit lateinischem Schild (Mosaik, Vitrine, Statue, Grabstein). Die Schilder sind Rahmen, keine
   Pflichtlektüre.
 - Das Regal wächst: Seite 1 leere Fächer, Seite 2 a-Fach, Seite 3 o-Fach, Seite 4 3. Fach, Seite 5 Genus-Regler
-  aktiv; Rückblick der Seite 5 zeigt das ganze Regal nach Kapitel 1.
+  aktiv; Rückblick der Seite 5 zeigt das ganze Regal nach Kapitel 1. Kapitel 2 öffnet u-Fach, e-Fach, Mischstämme
+  und Neutra auf -e/-al/-ar; Kapitel 3 die Adjektive der 3. Deklination (Genus-Regler fortis/forte). Zahlwörter und
+  Adverbien haben kein Regal (eigene Formen bzw. keine Deklination); dort Tabellen, Zahlenstrahl, Bausteintabelle.
+- Geschichte im Inkrement: das Obergeschoss des Museums, je Seite ein Saal (Hafenmodell portus/portūs,
+  Kalenderstein diēs, Stadtmodell urbs/urbium, Rechenbrett trēs, Siegerkranz mīles fortis, Wagenrennen celeriter).
+  Jede Seite nennt im Einstieg die Seite oder das Kapitel, auf dem sie aufbaut, und löst im Rückblick ihr Schild auf.
 
 ## Terminology
 
@@ -101,6 +124,20 @@ Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü)
 - dritte-deklination: E rēx, rēgis m. König; nōmen, nōminis n. Name; Ü mīles, mīlitis m. Soldat; lēx, lēgis f.
   Gesetz; vōx, vōcis f. Stimme; pater, patris m. Vater; māter, mātris f. Mutter; corpus, corporis n. Körper;
   homō, hominis m. Mensch; mercātor, mercātōris m. Händler.
+- u-deklination: E portus, portūs m. Hafen; cornū, cornūs n. Horn; Ü exercitus Heer, senātus Senat, cursus Lauf,
+  flūctus Welle, adventus Ankunft, impetus Angriff (nicht im Plural abfragen), manus f. Hand, genū n. Knie.
+- e-deklination: E diēs, diēī m. Tag; Ü rēs, reī f. Sache, spēs, speī f. Hoffnung, fidēs, fideī f. Treue, faciēs,
+  faciēī f. Gesicht, aciēs, aciēī f. Schlachtreihe. rēs/spēs/fidēs: `sonder` für Gen. und Dat. Sg. (-eī).
+- dritte-deklination-i-staemme: E urbs, urbis f. Stadt; cīvis, cīvis m. Bürger; mare, maris n. Meer; Ü hostis m.
+  Feind, mōns, montis m. Berg, nox, noctis f. Nacht, pars, partis f. Teil, ars, artis f. Kunst, animal, animālis n.
+  Lebewesen (Stamm animāl-). mare nicht im Gen. Pl. abfragen; nāvis meiden (Abl. nāvī/nāve).
+- zahlwoerter: ūnus–decem, centum, mīlle; prīmus–decimus (wie bonus).
+- adjektive-dritte-deklination: E fortis, forte tapfer; ācer, ācris, ācre scharf; fēlīx, fēlīcis glücklich; Ü
+  facilis, facile leicht; trīstis, trīste traurig; ingēns, ingentis riesig; celer, celeris, celere schnell. Ausnahmen
+  mit Abl. -e (vetus, pauper, dīves) nicht verwenden.
+- adverbien-bilden: E laetē, fortiter, ācriter, prūdenter (prūdēns, prūdentis klug), bene, facile; Ü miser →
+  miserē (auch miseriter), pulcher → pulchrē, fēlīx → fēlīciter, sapiēns, sapientis weise → sapienter. trīstis
+  (Adverb trīste) und longus (longē/longiter) nicht als Regelbeispiele.
 - adjektive: E bonus, bona, bonum gut; niger, nigra, nigrum schwarz; tener, tenera, tenerum zart; Ü magnus, -a, -um groß; parvus, -a, -um klein; laetus, -a, -um froh; longus,
   -a, -um lang; pulcher, pulchra, pulchrum schön; miser, misera, miserum arm, elend (+ Nomen der Seiten 2–4).
 - Nur Wörter mit Gen. Pl. -um in der 3. Deklination (keine i-Stämme vor Kapitel 2).
@@ -109,13 +146,18 @@ Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü)
 ## Figures
 
 - Vue-Baustein `Regal` (`src/components/Regal.vue`, Logik `Regal.ts`, Test `Regal.test.ts`), kein Übungsbaustein.
-  Props: `faecher: { data: faecher }`, `zeigen` (ids der geöffneten Fächer: a, o-mf, o-n, k-mf, k-n), `kasus` und
+  Props: `faecher: { data: faecher }`, `zeigen` (ids der geöffneten Fächer: a, o-mf, o-n, k-mf, k-n, u-mf, u-n, e,
+  k-mix, k-i-n, k-i-adj; Reihenfolge der Spalten = Reihenfolge in `faecher.yaml`), `kasus` und
   `kasusKurz` (sechs Namen), `fragen` (nur Seite kasus-numerus-genus), `wort` (`stamm`, `bedeutung`, `varianten`:
-  je `genus`, `fach`, `nominativ`, optional `vokativ` – Pflicht bei -er- und -ius-Wörtern, sonst entsteht „puere“),
+  je `genus`, `fach`, `nominativ`, optional `vokativ` – Pflicht bei -er- und -ius-Wörtern, sonst entsteht „puere“ –
+  und optional `sonder`: Liste `{ kasus, numerus, form }` für einzelne abweichende Formen wie reī),
   `texte` (alle Beschriftungen; Block auf jeder Seite gleich, Vorlage `a-deklination.yaml`). Mehr als eine Variante
   (Adjektiv) macht den Genus-Regler drehbar. Ohne `wort` zeigt das Regal nur Zeilen und Fragen. Es zeigt die
   offenen Fächer und ein graues Vorschaufach; bei schmaler Breite nur das Fach des Worts und seine Nachbarn.
-  Tastatur: Tab, Enter, Pfeiltasten. Drei Drehregler als Buttons ◀ ▶ mit
+  Tastatur: Tab, Enter, Pfeiltasten. Ein Nominativ, den das Fach als „–“ führt (rēx, urbs, mare, fortis), steht
+  als ganzer Block (Lernform). Knopfnamen enthalten das Wort (zwei Regale auf einer Seite). ▼ markiert das
+  Fach des Worts, ein dicker Rahmen das Feld der eingestellten Form. Ein Regal pro Seite; ein zweites Wort in die
+  Tabellen. Drei Drehregler als Buttons ◀ ▶ mit
   Beschriftung („Fall: Dativ“), Zustand per `aria-live`. Darunter die Form: Stamm (volle Linie, Baustein-Farbe)
   + Endung (gestrichelt, zweite Farbe), daneben die Bestimmung als Satz. Darunter das Regal: Zeile = Fall, Spalte =
   Fach, gewählte Zeile markiert (Farbe + Pfeil). Bei 360 px nur das aktive Fach und seine Nachbarn; kein seitliches
@@ -123,7 +165,9 @@ Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü)
   Übungen.
 - `nojs`: die Tabellen Singular und Plural des Erklärworts als Text.
 - Museumsschilder (`src/images/schild-*.svg`, erzeugt mit gleicher Vorlage: Ausstellungsstück + Messingschild,
-  Schrift 40 bei 640 px): puellae, dōna, rēx/rēgis, agricola bonus. Sie zeigen nur das Wort der Einstiegsaufgabe.
+  Schrift 40 bei 640 px; Vorlage-Skript mit Arten vitrine, statue, relief, hafen, kalender, stadt, abakus, kranz,
+  wagen): puellae, dōna, rēx/rēgis, agricola bonus, portus/portūs, diēs, urbs/urbium, trēs, mīles fortis, celeriter.
+- Zahlenstrahl (`zahlenstrahl.svg`) und Regal nach drei Kapiteln (`regal-kapitel-3.svg`). Sie zeigen nur das Wort der Einstiegsaufgabe.
 - SVG „Dein Regal nach Kapitel 1“ (`src/images/regal-kapitel-1.svg`), selbst gezeichnet, Schrift ≥ 24 bei 640 px,
   unten rechts frei (Lizenz-Badge). CC BY 4.0. Jede Farbe/Form im Text erklärt.
 - Farben des Bausteins: Stamm und Endung je mit eigener Farbe und zweitem Merkmal (Linie voll/gestrichelt), Texte über
@@ -161,3 +205,13 @@ Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü)
 - Fehlerantworten in `mistakes` so, wie Lernende sie wirklich schreiben (purī, nicht prī).
 - Tabellen immer mit allen sechs Fällen, auch in Übungen (Fund Fachprüfung).
 - Bilder: unten ein leerer Streifen für das Lizenz-Badge (Fund 360-px-Durchsicht).
+- Ein Regal pro Seite; die Regal-Tabelle zeigt das Fach des Worts und zwei Fächer daneben (Handy: eines), damit
+  Spalten bei 1280 px nicht in Buchstaben zerfallen (Fund Lernenden-Check Inkrement 7-8).
+- Fehlerantworten in `mistakes` ohne Längenstriche schreiben (advento, genus): mit `accents: ok` greifen Formen mit
+  Strich nicht (Fund Lernenden-Check).
+- Einstieg nicht per Augenschein lösbar machen; das Schild der Seite im Rückblick auflösen; der Rückblick nennt den
+  nächsten Saal nicht ausführlich, weil die nächste Seite ihn beschreibt (Fund Lernenden-Check).
+- Fachbegriffe vor dem ersten Gebrauch erklären, auch in Regal-Spaltentiteln (i-Stamm, Mischstamm) (Fund Lernenden-Check).
+- Regeln mit Bedingungen vollständig: Mischstamm „zwei Konsonanten“ nur, wenn der Genitiv eine Silbe mehr hat
+  (sonst patrium); keine „alle“ bei Ausnahmen (celer: celerum) (Fund Fachprüfung).
+- Aufgaben mit KNG nicht so wählen, dass gleiche Endungen die Lösung verraten (duae puellae) (Fund Fachprüfung).

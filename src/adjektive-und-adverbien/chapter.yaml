@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Adjektive der 3. Deklination und Adverbien
+summary: Adjektive wie fortis, fēlīx und ācer bilden und Adverbien aus Adjektiven ableiten.
+pages: [adjektive-dritte-deklination, adverbien-bilden]
+selfAssessment:
+  pages:
+    - exercises:
+        - /adjektive-und-adverbien/adjektive-dritte-deklination/#adj3-kng
+        - /adjektive-und-adverbien/adjektive-dritte-deklination/#adj3-bilden
+    - exercises:
+        - /adjektive-und-adverbien/adverbien-bilden/#adv-waehlen
+        - /adjektive-und-adverbien/adverbien-bilden/#adv-bilden

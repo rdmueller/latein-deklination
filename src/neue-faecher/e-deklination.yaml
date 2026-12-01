@@ -1,0 +1,261 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: e-Deklination
+description: "Das e-Fach im Regal: Wörter wie diēs und rēs in allen Fällen bilden und bestimmen."
+competencies: [e-deklination]
+blocks:
+  - type: section
+    id: einstieg
+    title: "Am Kalenderstein: ein Tag oder viele?"
+    blocks:
+      - type: text
+        text: >-
+          Im nächsten Saal steht ein römischer Kalenderstein. In seine Löcher steckten die Römer einen Stift für jeden
+          Tag. Auf dem Schild steht *diēs*. Nach dieser Seite kannst du Wörter wie *diēs* (Tag) in allen Fällen bilden
+          und bestimmen. Du brauchst dafür die Lernangabe mit dem Genitiv, wie auf der Seite davor.
+      - type: figure
+        image: images/schild-dies.svg
+        alt: Ein römischer Kalenderstein mit Löchern für die Tage, darunter ein Schild mit dem Wort diēs.
+        caption: Das Schild am Kalenderstein.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: e-dekl-einstieg
+        text: "Der Museumsführer sagt zu diesem Schild: „Hier zählten die Römer die Tage des Monats.“ Wie ist diēs hier gemeint?"
+        options:
+          - text: Singular, ein Tag
+            correct: false
+            info: "Das Schild könnte auch einen Tag meinen. Der Führer spricht aber von vielen Tagen."
+          - text: Plural, die Tage
+            correct: true
+            info: "Genau: Der Satz des Führers zeigt, dass viele Tage gemeint sind."
+        explanation: "diēs kann Singular oder Plural sein. Hier entscheidet, was der Führer dazu sagt."
+  - type: section
+    id: erklaerung
+    title: Ein Fach, in dem fast überall ein e steht
+    blocks:
+      - type: text
+        text: >-
+          Ins e-Fach kommen die Wörter mit dem Genitiv auf *-eī* oder *-ēī*: *diēs, diēī m.* Alle Endungen beginnen mit einem *e*. Das e-Fach ist klein: Es hat nur wenige Wörter, die meisten davon feminin.
+
+
+          Im Regal steht *diēs*: der Stamm *di-* im vollen Rahmen, die Endung im gestrichelten Rahmen. Drück die Pfeile
+          ◀ ▶ bei Fall und Zahl. ▼ zeigt das Fach, ▶ den Fall, das Feld deiner Endung ist blau umrandet. Unter der Form
+          steht, wo dieselbe Form noch vorkommt.
+      - type: vue-component
+        id: regal-dies
+        component: Regal
+        props:
+          faecher: { data: faecher }
+          zeigen: [a, o-mf, o-n, k-mf, k-n, u-mf, u-n, e]
+          kasus: [Nominativ, Genitiv, Dativ, Akkusativ, Ablativ, Vokativ]
+          kasusKurz: [Nom., Gen., Dat., Akk., Abl., Vok.]
+          wort:
+            stamm: di
+            bedeutung: Tag
+            varianten:
+              - { genus: m, fach: e, nominativ: diēs }
+          texte:
+            fall: Fall (Kasus)
+            spalteFall: Fall
+            zahl: Zahl (Numerus)
+            geschlecht: Geschlecht (Genus)
+            zurueck: zurück
+            weiter: weiter
+            singular: Singular
+            plural: Plural
+            genera: [maskulin, feminin, neutrum]
+            genusFest: steht im Wörterbuch fest
+            form: Die Form
+            stamm: Stamm
+            endung: Endung
+            ohneEndung: Diese Form hat keine Endung.
+            lernform: "Diese Form zeigt den Stamm nicht: Lerne sie mit dem Genitiv."
+            ansage: "{form}: {kasus} {numerus}, {genus}."
+            gleich: "Dieselbe Form auch: {liste}."
+            einzig: Diese Form gibt es in diesem Fach nur einmal.
+            regal: "Das Regal: {numerus}"
+            kommtSpaeter: kommt später
+            wieNom: wie Nom.
+            nomLernen: Nom. lernen
+            ohneWort: Hier steht bald ein Wort.
+        nojs: |
+          Das Regal zeigt das e-Fach mit diēs, diēī (Tag), Stamm di-, maskulin.
+
+          Singular: diēs, diēī, diēī, diem, diē, diēs. Plural: diēs, diērum, diēbus, diēs, diēbus, diēs.
+      - type: table
+        caption: "Zum Nachlesen: diēs im Singular"
+        header: [Fall, Form]
+        rows:
+          - [Nominativ, "di**ēs**"]
+          - [Genitiv, "di**ēī**"]
+          - [Dativ, "di**ēī**"]
+          - [Akkusativ, "di**em**"]
+          - [Ablativ, "di**ē**"]
+          - [Vokativ, "di**ēs**"]
+      - type: table
+        caption: "Zum Nachlesen: diēs im Plural"
+        header: [Fall, Form]
+        rows:
+          - [Nominativ, "di**ēs**"]
+          - [Genitiv, "di**ērum**"]
+          - [Dativ, "di**ēbus**"]
+          - [Akkusativ, "di**ēs**"]
+          - [Ablativ, "di**ēbus**"]
+          - [Vokativ, "di**ēs**"]
+  - type: section
+    id: merke
+    title: Stolpersteine im e-Fach
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              **-ēī oder -eī:** Im Genitiv und Dativ Singular bleibt das e lang, wenn davor ein Vokal steht (*di-ēī*).
+              Steht davor ein Konsonant, ist das e kurz: Endung *-eī*.
+
+
+              **-ēs:** steht bei *diēs* fünfmal: im Nominativ und Vokativ Singular und im Nominativ, Akkusativ und Vokativ Plural.
+
+
+              **Geschlecht:** Fast alle Wörter im e-Fach sind feminin. *diēs* ist maskulin; als „Termin“ kommt es auch
+              feminin vor.
+
+
+              **Plural:** Alle Formen im Plural haben nur *diēs* und *rēs*. Die anderen Wörter des Fachs kommen fast nur
+              im Singular vor.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du sie aus: c wie k. Also *faciēs* wie „faki-ehs“ und *aciēs* wie „aki-ehs“. Ein Strich heißt:
+          lang sprechen.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: rēs, forms: [reī], gender: f, source: "die Sache, das Ding" }
+          - { target: spēs, forms: [speī], gender: f, source: die Hoffnung }
+          - { target: fidēs, forms: [fideī], gender: f, source: "die Treue, das Vertrauen" }
+          - { target: faciēs, forms: [faciēī], gender: f, source: das Gesicht }
+          - { target: aciēs, forms: [aciēī], gender: f, source: die Schlachtreihe }
+  - type: section
+    id: uebung
+    title: Formen bilden und bestimmen
+    blocks:
+      - type: matching
+        id: e-dekl-faecher
+        text: Ordne jeder Lernangabe ihr Fach im Regal zu.
+        pairs:
+          - { left: "spēs, speī", right: e-Fach }
+          - { left: "cursus, cursūs", right: u-Fach }
+          - { left: "lēx, lēgis", right: 3. Fach }
+          - { left: "silva, silvae", right: a-Fach }
+          - { left: "servus, servī", right: o-Fach }
+        explanation: "Der Genitiv zeigt das Fach: -eī e-Fach, -ūs u-Fach, -is 3. Fach, -ae a-Fach, -ī o-Fach."
+      - type: language-task
+        id: e-dekl-dativ
+        task: Wähle den Dativ Singular. Achte auf den Längenstrich.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - cue: "aciēs · Dativ Singular"
+            target: "[aciēī]"
+            distractors: [[acieī, aciēs]]
+          - cue: "spēs · Dativ Singular"
+            target: "[speī]"
+            distractors: [[spēī, spem]]
+          - cue: "fidēs · Dativ Singular"
+            target: "[fideī]"
+            distractors: [[fidēī, fidem]]
+        hint: "Steht vor der Endung ein Vokal oder ein Konsonant?"
+        explanation: "Der Dativ sieht aus wie der Genitiv: aciēī mit langem e nach dem Vokal i, speī und fideī mit kurzem e nach p und d."
+      - type: language-task
+        id: e-dekl-tabelle
+        task: "Fülle die Singular-Formen von rēs (Sache) aus. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok }
+        table:
+          caption: rēs, reī f. im Singular
+          header: [Fall, Form]
+          rows:
+            - [Nominativ, rēs]
+            - [Genitiv, reī]
+            - [Dativ, "[reī]"]
+            - [Akkusativ, "[rem]"]
+            - [Ablativ, "[rē]"]
+            - [Vokativ, "[rēs]"]
+        hint: "Der Stamm ist nur r-. Dativ wie Genitiv."
+        explanation: "rēs, reī, reī, rem, rē, rēs. Genitiv und Dativ sind gleich."
+      - type: multiple-choice
+        id: e-dekl-alle
+        text: "Bestimme rēs (Sache). Kreuze alle Möglichkeiten an."
+        options:
+          - text: Nominativ Singular
+            correct: true
+            info: "Ja: die Sache."
+          - text: Genitiv Singular
+            correct: false
+            info: "Nein: Genitiv Singular ist reī."
+          - text: Nominativ Plural
+            correct: true
+            info: "Ja: die Sachen."
+          - text: Akkusativ Singular
+            correct: false
+            info: "Nein: Akkusativ Singular ist rem."
+          - text: Akkusativ Plural
+            correct: true
+            info: "Ja: -ēs ist auch Akkusativ Plural."
+          - text: Vokativ Singular
+            correct: true
+            info: "Ja: Der Vokativ ist gleich dem Nominativ."
+          - text: Vokativ Plural
+            correct: true
+            info: "Ja: auch im Plural gleich dem Nominativ."
+        explanation: "rēs hat viele Möglichkeiten. Welche gemeint ist, zeigen Verb und Adjektiv im Satz."
+      - type: language-task
+        id: e-dekl-bilden
+        task: "Bilde die Form. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok }
+        items:
+          - cue: "rēs · Genitiv Plural"
+            target: rērum
+            mistakes:
+              - answer: rorum
+                message: "-ōrum gehört ins o-Fach. Im e-Fach endet der Genitiv Plural auf -ērum."
+          - cue: "spēs · Akkusativ Singular"
+            target: spem
+            mistakes:
+              - answer: spes
+                message: "spēs ist der Nominativ. Der Akkusativ Singular endet auf -em."
+          - cue: "faciēs · Ablativ Singular"
+            target: faciē
+            mistakes:
+              - answer: faciei
+                message: "-ēī ist Genitiv oder Dativ. Der Ablativ Singular endet auf -ē."
+          - cue: "rēs · Dativ Plural"
+            target: rēbus
+            mistakes:
+              - answer: reibus
+                message: "Im Dativ Plural steht -ēbus direkt am Stamm r-: rēbus."
+        hint: "Nimm den Stamm und hänge die Endung aus dem e-Fach an."
+        explanation: "rērum, spem, faciē, rēbus."
+      - type: true-false
+        id: e-dekl-genus
+        text: Alle Wörter im e-Fach sind feminin.
+        answer: false
+        hint: Denk an das Wort im Regal.
+        explanation: "Die Aussage stimmt nicht: Die meisten sind feminin, aber diēs ist maskulin."
+  - type: section
+    id: rueckblick
+    title: Das e-Fach steht
+    blocks:
+      - type: text
+        text: >-
+          Dein Regal hat jetzt auch ein e-Fach. Am Kalenderstein war *diēs* Plural, weil der Führer von vielen Tagen
+          sprach. Im nächsten Saal kehrst du zum 3. Fach zurück: Einige seiner Wörter verhalten sich ein wenig anders.

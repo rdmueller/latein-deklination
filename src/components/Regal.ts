@@ -24,6 +24,15 @@ export interface Variante {
   nominativ: string;
   /** Only where the vocative singular is not stem + ending, e.g. puer, fīlī. */
   vokativ?: string;
+  /** Single forms that differ from stem + ending, e.g. reī (not rēī) of rēs. */
+  sonder?: Sonderform[];
+}
+
+/** One form of a word that differs from its compartment. */
+export interface Sonderform {
+  kasus: number;
+  numerus: Numerus;
+  form: string;
 }
 
 /** The word on the shelf: a stem and one variant per gender (a noun has one, an adjective three). */
@@ -56,13 +65,23 @@ function teile(ganz: string, stamm: string): Form {
     : { ganz, geteilt: false, stamm: "", endung: "" };
 }
 
+/** A dictionary form shown as one block: it must be learnt, e.g. rēx, urbs, mare. */
+function ganzeForm(ganz: string): Form {
+  return { ganz, geteilt: false, stamm: "", endung: "" };
+}
+
 /** The form of a word in a case and number: the nominative singular from the dictionary, else stem + ending. */
 export function form(wort: Wort, variante: Variante, fach: Fach, kasus: number, numerus: Numerus): Form {
-  if (numerus === "sg" && kasus === 0) return teile(variante.nominativ, wort.stamm);
+  const sonder = variante.sonder?.find((s) => s.kasus === kasus && s.numerus === numerus);
+  if (sonder) return teile(sonder.form, wort.stamm);
+  if (numerus === "sg" && kasus === 0)
+    return endung(fach, 0, "sg") === WIE_NOMINATIV
+      ? ganzeForm(variante.nominativ)
+      : teile(variante.nominativ, wort.stamm);
   if (numerus === "sg" && kasus === KASUS - 1 && variante.vokativ !== undefined)
     return teile(variante.vokativ, wort.stamm);
   const e = endung(fach, kasus, numerus);
-  if (e === WIE_NOMINATIV) return teile(variante.nominativ, wort.stamm);
+  if (e === WIE_NOMINATIV) return ganzeForm(variante.nominativ);
   return { ganz: wort.stamm + e, geteilt: true, stamm: wort.stamm, endung: e };
 }
 

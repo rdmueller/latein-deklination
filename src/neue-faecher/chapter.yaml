@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Neue Fächer im Regal
+summary: Die u- und die e-Deklination, die i-Stämme der 3. Deklination und die Zahlwörter.
+pages: [u-deklination, e-deklination, dritte-deklination-i-staemme, zahlwoerter]
+selfAssessment:
+  pages:
+    - exercises:
+        - /neue-faecher/u-deklination/#u-dekl-alle
+        - /neue-faecher/u-deklination/#u-dekl-bilden
+        - /neue-faecher/e-deklination/#e-dekl-alle
+    - exercises:
+        - /neue-faecher/e-deklination/#e-dekl-bilden
+        - /neue-faecher/dritte-deklination-i-staemme/#i-erkennen
+        - /neue-faecher/dritte-deklination-i-staemme/#i-bilden
+    - exercises:
+        - /neue-faecher/zahlwoerter/#zahl-kng
+        - /neue-faecher/zahlwoerter/#zahl-alle

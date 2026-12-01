@@ -1,0 +1,273 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: u-Deklination
+description: "Das u-Fach im Regal: Wörter wie portus und cornū in allen Fällen bilden und bestimmen."
+competencies: [u-deklination]
+blocks:
+  - type: section
+    id: einstieg
+    title: "Am Hafenmodell: zwei fast gleiche Schilder"
+    blocks:
+      - type: text
+        text: >-
+          Das Römermuseum hat ein Obergeschoss. Im ersten Saal steht das Modell eines Hafens. Darunter hängen zwei
+          Schilder: *portus* und *portūs*. Nach dieser Seite kannst du Wörter wie *portus* (Hafen) in allen Fällen
+          bilden und bestimmen. Du brauchst dafür das Regal aus dem Kapitel „Stamm und Endung“, besonders das o-Fach.
+      - type: figure
+        image: images/schild-portus.svg
+        alt: Ein Modell eines Hafens mit einem Schiff, darunter zwei Schilder mit den Wörtern portus und portūs.
+        caption: Die beiden Schilder am Hafenmodell.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: u-dekl-einstieg
+        text: "Im Wörterbuch steht: portus, portūs m. (der Hafen). Welches der beiden Schilder zeigt den Genitiv Singular?"
+        options:
+          - text: portus
+            correct: false
+            info: "portus ist die erste Form der Lernangabe, also der Nominativ."
+          - text: portūs
+            correct: true
+            info: "Genau: Die zweite Form der Lernangabe ist der Genitiv. Nur der Längenstrich unterscheidet ihn vom Nominativ."
+          - text: Keines von beiden
+            correct: false
+            info: "Doch: Die Lernangabe nennt Nominativ und Genitiv."
+        explanation: "portūs ist Genitiv Singular, kann aber noch mehr sein. Das siehst du gleich im neuen Fach."
+  - type: section
+    id: erklaerung
+    title: Ein neues Fach mit dem Genitiv auf -ūs
+    blocks:
+      - type: text
+        text: >-
+          Im Regal kommt ein neues Fach dazu: das u-Fach. Hinein kommen die Wörter mit dem Genitiv auf *-ūs*:
+          *portus, portūs m.* Die meisten enden im Nominativ auf *-us* wie *dominus*. Darum zeigt erst der Genitiv das Fach:
+          *dominus, dominī* gehört ins o-Fach, *portus, portūs* ins u-Fach. Die meisten Wörter im u-Fach sind maskulin.
+          Nur wenige Wörter sind neutrum und enden auf *-ū*, wie *cornū* (Horn).
+
+
+          Im Regal steht *portus*: der Stamm *port-* im vollen Rahmen, die Endung im gestrichelten Rahmen. Drück die Pfeile ◀ ▶ bei Fall und Zahl. ▼ zeigt das Fach, ▶ den Fall, das Feld deiner Endung ist blau umrandet. Unter der Form steht, wo dieselbe Form noch vorkommt. Das Regal zeigt das Fach deines Worts und die Fächer daneben, auf dem Handy nur die direkten Nachbarn. Die Formen von *cornū* stehen in den Tabellen.
+      - type: vue-component
+        id: regal-portus
+        component: Regal
+        props:
+          faecher: { data: faecher }
+          zeigen: [a, o-mf, o-n, k-mf, k-n, u-mf, u-n]
+          kasus: [Nominativ, Genitiv, Dativ, Akkusativ, Ablativ, Vokativ]
+          kasusKurz: [Nom., Gen., Dat., Akk., Abl., Vok.]
+          wort:
+            stamm: port
+            bedeutung: Hafen
+            varianten:
+              - { genus: m, fach: u-mf, nominativ: portus }
+          texte:
+            fall: Fall (Kasus)
+            spalteFall: Fall
+            zahl: Zahl (Numerus)
+            geschlecht: Geschlecht (Genus)
+            zurueck: zurück
+            weiter: weiter
+            singular: Singular
+            plural: Plural
+            genera: [maskulin, feminin, neutrum]
+            genusFest: steht im Wörterbuch fest
+            form: Die Form
+            stamm: Stamm
+            endung: Endung
+            ohneEndung: Diese Form hat keine Endung.
+            lernform: "Diese Form zeigt den Stamm nicht: Lerne sie mit dem Genitiv."
+            ansage: "{form}: {kasus} {numerus}, {genus}."
+            gleich: "Dieselbe Form auch: {liste}."
+            einzig: Diese Form gibt es in diesem Fach nur einmal.
+            regal: "Das Regal: {numerus}"
+            kommtSpaeter: kommt später
+            wieNom: wie Nom.
+            nomLernen: Nom. lernen
+            ohneWort: Hier steht bald ein Wort.
+        nojs: |
+          Das Regal zeigt das u-Fach mit portus, portūs (Hafen), Stamm port-, maskulin.
+
+          Singular: portus, portūs, portuī, portum, portū, portus. Plural: portūs, portuum, portibus, portūs, portibus, portūs.
+      - type: table
+        caption: "Zum Nachlesen: Singular"
+        header: [Fall, portus (m.), cornū (n.)]
+        rows:
+          - [Nom., "port**us**", "corn**ū**"]
+          - [Gen., "port**ūs**", "corn**ūs**"]
+          - [Dat., "port**uī**", "corn**ū**"]
+          - [Akk., "port**um**", "corn**ū**"]
+          - [Abl., "port**ū**", "corn**ū**"]
+          - [Vok., "port**us**", "corn**ū**"]
+      - type: table
+        caption: "Zum Nachlesen: Plural"
+        header: [Fall, portus (m.), cornū (n.)]
+        rows:
+          - [Nom., "port**ūs**", "corn**ua**"]
+          - [Gen., "port**uum**", "corn**uum**"]
+          - [Dat., "port**ibus**", "corn**ibus**"]
+          - [Akk., "port**ūs**", "corn**ua**"]
+          - [Abl., "port**ibus**", "corn**ibus**"]
+          - [Vok., "port**ūs**", "corn**ua**"]
+  - type: section
+    id: merke
+    title: Stolpersteine im u-Fach
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              **-us oder -ūs:** *portus* ist Nominativ oder Vokativ Singular. *-ūs* steht im Fach für -us viermal: einmal im Singular, dreimal im Plural. Ohne Längenstrich entscheidet der Satz. Bei *portus* findest du im Dativ und Ablativ Plural auch *portubus*.
+
+
+              **cornū:** Bei den Neutra auf -ū ist *-ūs* nur Genitiv Singular.
+
+
+              **Geschlecht:** Die Wörter auf -us im u-Fach sind meist maskulin. Eine wichtige Ausnahme ist *manus*
+              (Hand): Sie ist feminin.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du sie aus: c wie k, v wie w. Also *exercitus* wie „exerkitus“. Ein Strich heißt: lang
+          sprechen. Achte beim Lernen auf den Genitiv: Er zeigt das u-Fach.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: exercitus, forms: [exercitūs], gender: m, source: das Heer }
+          - { target: senātus, forms: [senātūs], gender: m, source: der Senat }
+          - { target: cursus, forms: [cursūs], gender: m, source: der Lauf }
+          - { target: flūctus, forms: [flūctūs], gender: m, source: die Welle }
+          - { target: adventus, forms: [adventūs], gender: m, source: die Ankunft }
+          - { target: impetus, forms: [impetūs], gender: m, source: der Angriff }
+          - { target: manus, forms: [manūs], gender: f, source: die Hand }
+          - { target: genū, forms: [genūs], gender: n, source: das Knie }
+  - type: section
+    id: uebung
+    title: Formen bilden und bestimmen
+    blocks:
+      - type: multiple-choice
+        id: u-dekl-fach
+        text: Welche Wörter gehören ins u-Fach? Schau auf den Genitiv und kreuze alle an.
+        options:
+          - text: "cursus, cursūs"
+            correct: true
+            info: "Ja: Genitiv auf -ūs."
+          - text: "amīcus, amīcī"
+            correct: false
+            info: "Nein: Genitiv auf -ī, also o-Fach."
+          - text: "impetus, impetūs"
+            correct: true
+            info: "Ja: Genitiv auf -ūs."
+          - text: "fāgus, fāgī"
+            correct: false
+            info: "Nein: Genitiv auf -ī, also o-Fach."
+          - text: "flūctus, flūctūs"
+            correct: true
+            info: "Ja: Genitiv auf -ūs."
+        explanation: "cursus, impetus und flūctus haben den Genitiv auf -ūs, amīcus und fāgus auf -ī."
+      - type: matching
+        id: u-dekl-zuordnen
+        text: "Ordne jeder Form von exercitus (Heer) ihren Fall und ihre Zahl zu."
+        pairs:
+          - { left: exercituī, right: Dativ Singular }
+          - { left: exercitum, right: Akkusativ Singular }
+          - { left: exercituum, right: Genitiv Plural }
+          - { left: exercitū, right: Ablativ Singular }
+        distractors: [Dativ Plural, Nominativ Singular]
+        explanation: "Bei exercitus ist -uī Dativ, -um Akkusativ, -ū Ablativ Singular; -uum ist Genitiv Plural."
+      - type: language-task
+        id: u-dekl-tabelle
+        task: "Fülle die Plural-Formen von flūctus (Welle) aus. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok }
+        table:
+          caption: flūctus, flūctūs m. im Plural
+          header: [Fall, Form]
+          rows:
+            - [Nominativ, flūctūs]
+            - [Genitiv, "[flūctuum]"]
+            - [Dativ, "[flūctibus]"]
+            - [Akkusativ, "[flūctūs]"]
+            - [Ablativ, "[flūctibus]"]
+            - [Vokativ, "[flūctūs]"]
+        hint: "Der Stamm flūct- bleibt. flūctus steht im u-Fach, nicht im o-Fach: Genitiv Plural also nicht auf -ōrum."
+        explanation: "Im Plural steht flūctūs dreimal: Nominativ, Akkusativ und Vokativ. Dativ und Ablativ: flūctibus."
+      - type: multiple-choice
+        id: u-dekl-alle
+        text: "Bestimme exercitūs (exercitus heißt Heer). Kreuze alle Möglichkeiten an."
+        options:
+          - text: Genitiv Singular
+            correct: true
+            info: "Ja: des Heeres."
+          - text: Dativ Singular
+            correct: false
+            info: "Nein: Dativ Singular ist exercituī."
+          - text: Nominativ Plural
+            correct: true
+            info: "Ja: die Heere."
+          - text: Akkusativ Plural
+            correct: true
+            info: "Ja: -ūs ist auch Akkusativ Plural."
+          - text: Nominativ Singular
+            correct: false
+            info: "Nein: Der Nominativ Singular hat ein kurzes u, exercitus."
+          - text: Vokativ Plural
+            correct: true
+            info: "Ja: Der Vokativ ist gleich dem Nominativ."
+        explanation: "exercitūs hat vier Möglichkeiten. Welche gemeint ist, zeigt der Satz."
+      - type: language-task
+        id: u-dekl-bilden
+        task: "Bilde die Form. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok }
+        items:
+          - cue: "adventus · Dativ Singular"
+            target: adventuī
+            mistakes:
+              - answer: advento
+                message: "-ō ist der Dativ im o-Fach. adventus, adventūs steht im u-Fach: Dativ -uī."
+          - cue: "cursus · Genitiv Plural"
+            target: cursuum
+            mistakes:
+              - answer: cursorum
+                message: "-ōrum gehört ins o-Fach. Im u-Fach endet der Genitiv Plural auf -uum."
+          - cue: "genū · Nominativ Plural"
+            target: genua
+            mistakes:
+              - answer: genus
+                message: "genū ist neutrum: Nominativ Plural auf -a."
+          - cue: "manus · Akkusativ Plural"
+            target: manūs
+            mistakes:
+              - answer: manos
+                message: "-ōs gehört ins o-Fach. manus, manūs steht im u-Fach: Akkusativ Plural -ūs."
+        hint: "Nimm den Stamm (Genitiv ohne -ūs) und hänge die Endung aus dem u-Fach an."
+        explanation: "adventuī, cursuum, genua, manūs."
+      - type: language-task
+        id: u-dekl-kng
+        task: Wähle die Form des Adjektivs, die in Kasus, Numerus und Genus zum Nomen passt.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - cue: "manus (Nom.) · klein"
+            target: "manus [parva]"
+            distractors: [[parvus, parvum]]
+          - cue: "flūctūs (Nom. Pl.) · groß"
+            target: "flūctūs [magnī]"
+            distractors: [[magnae, magnus]]
+          - cue: "genū (Nom.) · lang"
+            target: "genū [longum]"
+            distractors: [[longus, longa]]
+        hint: "Welches Geschlecht hat das Nomen, und steht es im Singular oder Plural?"
+        explanation: "manus ist feminin (parva), flūctūs maskulin Plural (magnī), genū neutrum (longum)."
+  - type: section
+    id: rueckblick
+    title: Das u-Fach steht
+    blocks:
+      - type: text
+        text: >-
+          Dein Regal hat jetzt ein u-Fach. Jetzt weißt du auch, was das zweite Schild am Hafenmodell sein kann: *portūs* kann „des Hafens“ heißen oder im Plural „die Häfen“ (Nominativ, Akkusativ oder Vokativ). Im nächsten Saal öffnest du das e-Fach.
