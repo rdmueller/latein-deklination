@@ -261,9 +261,10 @@ keywords:
 - [x] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
 - [x] (skipped: Die Listing-PR in lernapps/apps öffnet laut Auftrag nicht dieser Agent; der geänderte Eintrag steht unter Notes für den Auftraggeber) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
-- [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
+- [x] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Den Katalogeintrag aktualisiere ich.
+- [x] If the plan changed since its last push, commit it on `main` and push again.
 
 ## Retrospective
 
@@ -271,7 +272,7 @@ keywords:
 
 ### Phases reached
 
-Commit; Recherche und Plan bestätigt, Musterseite bestätigt (mit einer Korrektur), veröffentlicht nach dem Merge von PR #3 durch einen Menschen. Pages-Lauf grün, neue Kapitel unter der Adresse geprüft.
+Commit; Recherche und Plan bestätigt, Musterseite bestätigt (mit einer Korrektur), veröffentlicht nach dem Merge von PR #3 durch einen Menschen. Pages-Lauf grün; alle 18 Seiten (Kapitel 1–3) live bei 360 px geprüft: Status 200, keine Seite breiter als 360 px. Den Katalogeintrag aktualisiert der Auftraggeber.
 
 ### Creator turns after the plan
 
