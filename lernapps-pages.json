@@ -41,6 +41,48 @@
       "competencies": [
         "adjektive-a-o-deklination"
       ]
+    },
+    {
+      "path": "neue-faecher/u-deklination/",
+      "title": "u-Deklination",
+      "competencies": [
+        "u-deklination"
+      ]
+    },
+    {
+      "path": "neue-faecher/e-deklination/",
+      "title": "e-Deklination",
+      "competencies": [
+        "e-deklination"
+      ]
+    },
+    {
+      "path": "neue-faecher/dritte-deklination-i-staemme/",
+      "title": "3. Deklination: i-Stämme",
+      "competencies": [
+        "dritte-deklination-i-staemme"
+      ]
+    },
+    {
+      "path": "neue-faecher/zahlwoerter/",
+      "title": "Zahlwörter",
+      "competencies": [
+        "zahlwoerter"
+      ]
+    },
+    {
+      "path": "adjektive-und-adverbien/adjektive-dritte-deklination/",
+      "title": "Adjektive der 3. Deklination",
+      "competencies": [
+        "adjektive-dritte-deklination"
+      ]
+    },
+    {
+      "path": "adjektive-und-adverbien/adverbien-bilden/",
+      "title": "Adverbien bilden",
+      "competencies": [
+        "adverbien-bilden"
+      ]
     }
   ]
 }

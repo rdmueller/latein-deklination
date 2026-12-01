@@ -48,6 +48,20 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „3. Deklination“ · Aufgaben A7, A8
 - „Adjektive der a- und o-Deklination“ · Aufgaben A9, A10
 
+### Kapitel „Neue Fächer im Regal“
+
+- Selbsteinschätzung des Kapitels
+- „u-Deklination“ · Aufgaben A11, A12
+- „e-Deklination“ · Aufgaben A13, A14
+- „3. Deklination: i-Stämme“ · Aufgaben A15, A16
+- „Zahlwörter“ · Aufgaben A17, A18
+
+### Kapitel „Adjektive der 3. Deklination und Adverbien“
+
+- Selbsteinschätzung des Kapitels
+- „Adjektive der 3. Deklination“ · Aufgaben A19, A20
+- „Adverbien bilden“ · Aufgaben A21, A22
+
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe knf-fragen der Seite „Kasus, Numerus und Genus“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
@@ -60,3 +74,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A8: Aufgabe dritte-bilden der Seite „3. Deklination“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A9: Aufgabe adj-zuordnen der Seite „Adjektive der a- und o-Deklination“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A10: Aufgabe adj-bilden der Seite „Adjektive der a- und o-Deklination“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A11: Aufgabe u-dekl-alle der Seite „u-Deklination“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A12: Aufgabe u-dekl-bilden der Seite „u-Deklination“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A13: Aufgabe e-dekl-alle der Seite „e-Deklination“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A14: Aufgabe e-dekl-bilden der Seite „e-Deklination“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A15: Aufgabe i-erkennen der Seite „3. Deklination: i-Stämme“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A16: Aufgabe i-bilden der Seite „3. Deklination: i-Stämme“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A17: Aufgabe zahl-kng der Seite „Zahlwörter“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A18: Aufgabe zahl-alle der Seite „Zahlwörter“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A19: Aufgabe adj3-kng der Seite „Adjektive der 3. Deklination“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A20: Aufgabe adj3-bilden der Seite „Adjektive der 3. Deklination“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A21: Aufgabe adv-waehlen der Seite „Adverbien bilden“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A22: Aufgabe adv-bilden der Seite „Adverbien bilden“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

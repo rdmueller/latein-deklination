@@ -53,7 +53,7 @@ Bild: Ein Mosaik aus bunten Steinchen, darunter ein Messingschild mit dem Wort p
 
 Ein Nomen durch alle Fälle zu bilden heißt deklinieren. Wörter, die dieselben Endungen bekommen, gehören zu einer Deklination. Stell dir ein Regal vor: Jede Deklination hat ein eigenes Fach, jede Zeile im Fach ist ein Fall (Kasus). Ins a-Fach kommen die Wörter mit dem Genitiv auf *-ae*; ihr Nominativ endet auf *-a*. Der Stamm *puell-* ist ein fester Baustein (voller Rahmen), die Endung ein austauschbarer Baustein (gestrichelter Rahmen). Ein Strich über einem Vokal (ā, ī) heißt: lang sprechen.
 
-Drück beim Regler **Fall (Kasus)** auf ◀ oder ▶ und schau, welche Endung an *puell-* kommt. Mit **Zahl (Numerus)** schaltest du auf Plural. Das Geschlecht (Genus) steht fest: *puella* ist feminin, das steht im Wörterbuch. Im Regal zeigt ▶ den eingestellten Fall, das Fach deines Worts ist blau umrandet. Die anderen Fächer öffnest du auf den nächsten Seiten.
+Drück beim Regler **Fall (Kasus)** auf ◀ oder ▶ und schau, welche Endung an *puell-* kommt. Mit **Zahl (Numerus)** schaltest du auf Plural. Das Geschlecht (Genus) steht fest: *puella* ist feminin, das steht im Wörterbuch. Im Regal zeigt ▶ den eingestellten Fall und ▼ das Fach deines Worts; das Feld deiner Endung ist blau umrandet. Die anderen Fächer öffnest du auf den nächsten Seiten.
 
 Interaktiv: Das Regal zeigt das a-Fach mit dem Wort puella (Mädchen), Stamm puell-, feminin. Singular: Nominativ puella, Genitiv puellae, Dativ puellae, Akkusativ puellam, Ablativ puellā, Vokativ puella. Plural: Nominativ puellae, Genitiv puellārum, Dativ puellīs, Akkusativ puellās, Ablativ puellīs, Vokativ puellae.
 
