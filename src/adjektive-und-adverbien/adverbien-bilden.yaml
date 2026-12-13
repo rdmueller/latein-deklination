@@ -17,6 +17,7 @@ blocks:
         alt: Ein Relief mit einem Rennwagen und einem Pferd, darunter ein Schild mit dem Wort celeriter.
         caption: Das Schild am Relief.
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: single-choice
         id: adv-einstieg
@@ -67,7 +68,7 @@ blocks:
               Das Adverb hat ein langes ē und passt zu keinem Nomen.
 
 
-              **Den Stamm vom Genitiv nehmen:** bei einendigen Adjektiven steckt er nicht im Nominativ: *fēlīx,
+              **Den Stamm vom Genitiv nehmen:** bei Adjektiven mit einer Form für alle Geschlechter (einendig) steckt er nicht im Nominativ: *fēlīx,
               fēlīcis*.
 
 
@@ -160,7 +161,7 @@ blocks:
               - answer: miserum
                 message: "miserum ist eine Form des Adjektivs. Das Adverb bekommt -ē: miserē."
         hint: "Erst den Stamm finden, dann prüfen: a-/o-Deklination, 3. Deklination oder Stamm auf -nt-?"
-        explanation: "pulchrē, fēlīciter, sapienter, miserē (selten auch miseriter)."
+        explanation: "pulchrē, fēlīciter, sapienter, miserē. Neben miserē kommt selten auch miseriter vor."
       - type: single-choice
         id: adv-ausnahme
         text: "Das Adverb zu bonus heißt bene. Was folgt daraus?"
@@ -183,16 +184,16 @@ blocks:
         explanation: "Die Aussage stimmt nicht: Ein Adverb hat nur eine Form und gehört zu keinem Nomen."
   - type: section
     id: rueckblick
-    title: Der Rundgang ist zu Ende
+    title: Das Kapitel ist geschafft
     blocks:
       - type: figure
         image: images/regal-kapitel-3.svg
         alt: "Ein Regal mit fünf Fächern: a-Fach, o-Fach, 3. Fach mit i-Stämmen, u-Fach und e-Fach, darunter die Adverb-Endungen -ē, -iter und -er."
         caption: "Dein Regal nach drei Kapiteln: fünf Fächer mit ihren Musterwörtern. Unten die Endungen, mit denen du Adverbien baust."
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: text
         text: >-
           Geschafft! Am Wagenrennen weißt du jetzt: *celeriter* sagt, wie der Wagen fährt. Dein Regal hat fünf Fächer,
-          und du kannst Adjektive der a-/o- und der 3. Deklination und Adverbien bilden. Als Nächstes könnten die Steigerungsformen kommen:
-          schneller, am schnellsten.
+          und du kannst Adjektive der a-/o- und der 3. Deklination und Adverbien bilden. Im nächsten Kapitel geht es unter das Dach des Museums, zu den Steigerungsformen: schneller, am schnellsten.

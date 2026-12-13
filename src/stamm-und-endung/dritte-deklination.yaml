@@ -17,6 +17,7 @@ blocks:
         alt: Eine Statue mit Krone, darunter zwei Schilder mit den Wörtern rēx und rēgis.
         caption: Die beiden Schilder an der Statue.
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: single-choice
         id: dritte-einstieg
@@ -236,22 +237,22 @@ blocks:
         mode: write
         form: { accents: ok }
         items:
-          - cue: "lēx · Ablativ Singular"
+          - cue: "lēx, lēgis · Ablativ Singular"
             target: lēge
             mistakes:
               - answer: lēgī
                 message: "-ī ist Dativ Singular. Der Ablativ Singular endet im 3. Fach auf -e."
-          - cue: "māter · Akkusativ Singular"
+          - cue: "māter, mātris · Akkusativ Singular"
             target: mātrem
             mistakes:
               - answer: māterem
                 message: "Der Stamm kommt aus dem Genitiv mātris: mātr-. Das e fällt weg."
-          - cue: "mercātor · Dativ Plural"
+          - cue: "mercātor, mercātōris · Dativ Plural"
             target: mercātōribus
             mistakes:
               - answer: mercātōrīs
                 message: "-īs gehört ins a- und o-Fach. Im 3. Fach endet der Dativ Plural auf -ibus."
-          - cue: "corpus · Akkusativ Plural"
+          - cue: "corpus, corporis · Akkusativ Plural"
             target: corpora
             mistakes:
               - answer: corporēs

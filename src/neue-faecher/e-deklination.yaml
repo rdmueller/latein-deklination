@@ -17,6 +17,7 @@ blocks:
         alt: Ein römischer Kalenderstein mit Löchern für die Tage, darunter ein Schild mit dem Wort diēs.
         caption: Das Schild am Kalenderstein.
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: single-choice
         id: e-dekl-einstieg
@@ -112,14 +113,14 @@ blocks:
           - type: text
             text: >-
               **-ēī oder -eī:** Im Genitiv und Dativ Singular bleibt das e lang, wenn davor ein Vokal steht (*di-ēī*).
-              Steht davor ein Konsonant, ist das e kurz: Endung *-eī*.
+              Steht davor ein Konsonant, ist das e kurz: Endung *-eī* (*r-eī* von *rēs*).
 
 
               **-ēs:** steht bei *diēs* fünfmal: im Nominativ und Vokativ Singular und im Nominativ, Akkusativ und Vokativ Plural.
 
 
-              **Geschlecht:** Fast alle Wörter im e-Fach sind feminin. *diēs* ist maskulin; als „Termin“ kommt es auch
-              feminin vor.
+              **Geschlecht:** Fast alle Wörter im e-Fach sind feminin. *diēs* ist maskulin. Als „Termin“ kommt *diēs*
+              auch feminin vor.
 
 
               **Plural:** Alle Formen im Plural haben nur *diēs* und *rēs*. Die anderen Wörter des Fachs kommen fast nur
@@ -223,22 +224,22 @@ blocks:
         mode: write
         form: { accents: ok }
         items:
-          - cue: "rēs · Genitiv Plural"
+          - cue: "rēs, reī · Genitiv Plural"
             target: rērum
             mistakes:
               - answer: rorum
                 message: "-ōrum gehört ins o-Fach. Im e-Fach endet der Genitiv Plural auf -ērum."
-          - cue: "spēs · Akkusativ Singular"
+          - cue: "spēs, speī · Akkusativ Singular"
             target: spem
             mistakes:
               - answer: spes
                 message: "spēs ist der Nominativ. Der Akkusativ Singular endet auf -em."
-          - cue: "faciēs · Ablativ Singular"
+          - cue: "faciēs, faciēī · Ablativ Singular"
             target: faciē
             mistakes:
               - answer: faciei
                 message: "-ēī ist Genitiv oder Dativ. Der Ablativ Singular endet auf -ē."
-          - cue: "rēs · Dativ Plural"
+          - cue: "rēs, reī · Dativ Plural"
             target: rēbus
             mistakes:
               - answer: reibus

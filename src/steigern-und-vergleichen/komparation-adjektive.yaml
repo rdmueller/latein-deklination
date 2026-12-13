@@ -1,0 +1,270 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Adjektive steigern
+description: "Vergleichsstufe (Komparativ) und Höchststufe (Superlativ) bilden und erkennen: altior, altissimus, auch ācerrimus und facillimus."
+competencies: [komparation-adjektive]
+blocks:
+  - type: section
+    id: einstieg
+    title: "An den Säulen: die eine ist höher"
+    blocks:
+      - type: text
+        text: >-
+          Unter dem Dach, im Saal der Sieger, stehen zwei verschieden hohe Säulen. Auf dem Schild steht *altior*: „höher“. Nach dieser Seite kannst du Adjektive steigern und gesteigerte Formen erkennen. Du brauchst dafür die Adjektive aus dem Kapitel „Adjektive der 3. Deklination und Adverbien“ und das 3. Fach mit *rēx*.
+      - type: figure
+        image: images/schild-altior.svg
+        alt: Zwei Säulen, die rechte höher als die linke, darunter ein Schild mit dem Wort altior.
+        caption: Ein ausgedachtes Schild an den Säulen.
+        source: eigene Zeichnung
+        author: Ralf D. Müller
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: komp-einstieg
+        text: "altus heißt hoch, altior höher. Wie heißt dann „länger“ zu longus, longa, longum?"
+        options:
+          - text: longōrum
+            correct: false
+            info: "longōrum ist der Genitiv Plural von longus, keine neue Stufe."
+          - text: longior
+            correct: true
+            info: "Genau: long- + -ior, wie alt- + -ior."
+          - text: longissimus
+            correct: false
+            info: "longissimus ist die dritte Stufe: „am längsten“ oder „sehr lang“."
+        explanation: "long- + -ior heißt „länger“."
+  - type: section
+    id: erklaerung
+    title: Drei Stufen mit demselben Stamm
+    blocks:
+      - type: text
+        text: >-
+          Ein Adjektiv hat drei Stufen: die **Grundstufe (Positiv)**: hoch, die **Vergleichsstufe (Komparativ)**: höher, und die **Höchststufe (Superlativ)**: am höchsten. Die zweite und dritte Stufe hängen ihren Baustein meist an den Stamm, den du am Genitiv findest: *prūdēns, prūdentis* → *prūdent-*.
+      - type: figure
+        image: images/treppe-steigerung.svg
+        alt: "Eine Treppe mit drei Stufen. Unten alt plus us, Grundstufe (Positiv), hoch. In der Mitte alt plus ior, Vergleichsstufe (Komparativ), höher. Oben alt plus issimus, Höchststufe (Superlativ), am höchsten."
+        caption: "Der Stamm alt- (volle Linie) bleibt, der Baustein danach (gestrichelt) wechselt."
+        source: eigene Zeichnung
+        author: Ralf D. Müller
+        licence: CC-BY-4.0
+      - type: text
+        text: >-
+          Die **Vergleichsstufe (Komparativ)** bekommt *-ior* für maskulin und feminin und *-ius* für neutrum. In den anderen Fällen ist *altiōr-* sein Stamm, wie *rēg-* bei *rēx*. Den Nominativ *altior* lernst du darum mit *altiōris*. Das o ist lang außer in *altior* und *altius*. Die Endungen sind die von *rēx* und *nōmen*, nicht die der i-Stämme und Mischstämme (-ium): *altiōre*, *altiōrum*, *altiōra* (Ausnahme *plūs*, nächste Seite). Für den Ablativ Singular lernst du *altiōre*; in Texten steht selten auch *altiōrī*. Dreh am Regler **Geschlecht (Genus)**: Maskulin und feminin sind gleich, das Neutrum wechselt ins Fach der Neutra.
+      - type: vue-component
+        id: regal-altior
+        component: Regal
+        props:
+          faecher: { data: faecher }
+          zeigen: [a, o-mf, o-n, k-mf, k-n, u-mf, u-n, e, k-mix, k-i-n, k-i-adj]
+          kasus: [Nominativ, Genitiv, Dativ, Akkusativ, Ablativ, Vokativ]
+          kasusKurz: [Nom., Gen., Dat., Akk., Abl., Vok.]
+          wort:
+            stamm: altiōr
+            bedeutung: höher
+            varianten:
+              - { genus: m, fach: k-mf, nominativ: altior }
+              - { genus: f, fach: k-mf, nominativ: altior }
+              - { genus: n, fach: k-n, nominativ: altius }
+          texte:
+            fall: Fall (Kasus)
+            spalteFall: Fall
+            zahl: Zahl (Numerus)
+            geschlecht: Geschlecht (Genus)
+            zurueck: zurück
+            weiter: weiter
+            singular: Singular
+            plural: Plural
+            genera: [maskulin, feminin, neutrum]
+            genusFest: steht im Wörterbuch fest
+            form: Die Form
+            stamm: Stamm
+            endung: Endung
+            ohneEndung: Diese Form hat keine Endung.
+            lernform: "Diese Form zeigt den Stamm nicht: Lerne sie mit dem Genitiv."
+            ansage: "{form}: {kasus} {numerus}, {genus}."
+            gleich: "Dieselbe Form auch: {liste}."
+            einzig: Diese Form gibt es in diesem Fach nur einmal.
+            regal: "Das Regal: {numerus}"
+            kommtSpaeter: kommt später
+            wieNom: wie Nom.
+            nomLernen: Nom. lernen
+            ohneWort: Hier steht bald ein Wort.
+        nojs: |
+          Das Regal zeigt die Vergleichsstufe (Komparativ) altior, altius (höher), Stamm altiōr-. Maskulin und feminin: altior, altiōris, altiōrī, altiōrem, altiōre, altior; Plural altiōrēs, altiōrum, altiōribus, altiōrēs, altiōribus, altiōrēs. Neutrum: altius, altiōris, altiōrī, altius, altiōre, altius; Plural altiōra, altiōrum, altiōribus, altiōra, altiōribus, altiōra.
+      - type: text
+        text: >-
+          Die **Höchststufe (Superlativ)** bekommt *-issimus, -issima, -issimum* und wird dekliniert wie *bonus*. Zwei Gruppen bilden
+          ihn anders: Adjektive auf *-er* hängen *-rimus* an den Nominativ. Sechs Adjektive auf *-lis* bekommen
+          *-limus*: *facilis, difficilis, similis, dissimilis, humilis, gracilis*.
+      - type: table
+        caption: "Grundstufe (Positiv), Vergleichsstufe (Komparativ), Höchststufe (Superlativ)"
+        header: ["Grund­stufe", "Vergleichs­stufe", "Höchst­stufe"]
+        rows:
+          - [altus, "alt**ior**, alt**ius**", "alt**issimus**"]
+          - [pulcher, "pulchr**ior**, pulchr**ius**", "pulcher**rimus**"]
+          - [facilis, "facil**ior**, facil**ius**", "facil**limus**"]
+      - type: section
+        id: uebersetzen
+        title: Steigerungsformen übersetzen
+        blocks:
+          - type: text
+            text: >-
+              *quam* heißt „als“: *altior quam* = „höher als“. Ohne Vergleich heißt die Vergleichsstufe (Komparativ) oft „ziemlich“ oder „zu“: *altior* = „ziemlich hoch“. Die Höchststufe (Superlativ) heißt „der höchste“ oder, ohne Vergleich, „sehr hoch“: Höchststufe ohne Vergleich (Elativ). Statt *quam* steht manchmal ein Ablativ, erklärt in der App [„Was die Fälle leisten“](https://rdmueller.github.io/latein-faelle/neue-karten/ablativ-weitere-funktionen/).
+  - type: section
+    id: merke
+    title: Stolpersteine beim Steigern
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              **-ius bei der Vergleichsstufe (Komparativ):** Als Adjektivform ist *altius* Nom., Akk. oder Vok. Sg. neutrum.
+
+
+              **-rimus:** *pulcher* behält in der Höchststufe (Superlativ) das e (*pulcherrimus*), auch wenn die Vergleichsstufe (Komparativ) es verliert (*pulchrior*).
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du sie aus: c wie k. Also *difficilis* wie „diffikilis“, *ācer* wie „aaker“. Ein Strich heißt:
+          lang sprechen.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: difficilis, forms: [difficile], source: schwierig }
+          - { target: longus, forms: [longa, longum], source: lang }
+          - { target: trīstis, forms: [trīste], source: traurig }
+          - { target: clārus, forms: [clāra, clārum], source: hell }
+          - { target: ācer, forms: [ācris, ācre], source: scharf }
+          - { target: celer, forms: [celeris, celere], source: schnell }
+  - type: section
+    id: uebung
+    title: Steigern und Formen erkennen
+    blocks:
+      - type: matching
+        id: komp-superlativ
+        text: Ordne jeder Grundstufe (Positiv) ihre Höchststufe (Superlativ) zu.
+        pairs:
+          - { left: "longus, longa, longum", right: longissimus }
+          - { left: "ācer, ācris, ācre", right: ācerrimus }
+          - { left: "difficilis, difficile", right: difficillimus }
+          - { left: "fēlīx, fēlīcis", right: fēlīcissimus }
+        distractors: [ācrissimus, difficilissimus, longior]
+        explanation: "-er: -rimus (ācerrimus); difficilis: -limus; sonst -issimus am Stamm (fēlīc-)."
+      - type: multiple-choice
+        id: komp-alle
+        text: "Bestimme fortiōrēs, die Vergleichsstufe (Komparativ) von fortis (tapfer). Kreuze alle Möglichkeiten an."
+        options:
+          - text: Nominativ Plural, maskulin oder feminin
+            correct: true
+            info: "Ja: -ēs wie rēgēs."
+          - text: Genitiv Singular
+            correct: false
+            info: "Nein: Der Genitiv Singular heißt fortiōris."
+          - text: Akkusativ Plural, maskulin oder feminin
+            correct: true
+            info: "Ja: Auch der Akkusativ Plural endet auf -ēs."
+          - text: Nominativ Plural, neutrum
+            correct: false
+            info: "Nein: Das Neutrum hat im Plural -a: fortiōra."
+          - text: Vokativ Plural, maskulin oder feminin
+            correct: true
+            info: "Ja: Der Vokativ Plural ist gleich dem Nominativ Plural."
+        explanation: "fortiōrēs: Nom., Akk. oder Vok. Plural, m. oder f."
+      - type: language-task
+        id: komp-kng
+        task: Wähle die Form, die in Kasus, Numerus und Genus zum Nomen passt.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - cue: "puellae (Nom. Pl.) · froher"
+            target: "puellae [laetiōrēs]"
+            distractors: [[laetiōra, laetiōrum]]
+            mistakes:
+              - { answer: laetiōra, message: "-a ist Neutrum Plural, puellae ist feminin." }
+          - cue: "dōnum (Nom. Sg.) · schöner"
+            target: "dōnum [pulchrius]"
+            distractors: [[pulchrior, pulchriōrem]]
+            mistakes:
+              - { answer: pulchrior, message: "pulchrior ist maskulin oder feminin, dōnum neutrum." }
+          - cue: "templa (Nom. Pl.) · heller"
+            target: "templa [clāriōra]"
+            distractors: [[clāriōrēs, clāra]]
+            mistakes:
+              - { answer: clāra, message: "clāra heißt „hell“, ohne -iōr-." }
+        hint: "Bestimme zuerst Kasus, Numerus und Genus des Nomens."
+        explanation: "puellae laetiōrēs (f.), dōnum pulchrius (n. Sg. auf -ius), templa clāriōra (n. Pl. auf -a)."
+      - type: language-task
+        id: komp-bilden
+        task: "Bilde die Form. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok }
+        items:
+          - cue: "longus, longa, longum · Vergleichsstufe (Komparativ), neutrum, Nominativ Singular"
+            target: longius
+            mistakes:
+              - answer: longior
+                message: "longior ist maskulin oder feminin. Das Neutrum bekommt -ius."
+          - cue: "trīstis, trīste · Vergleichsstufe (Komparativ), Genitiv Plural"
+            target: trīstiōrum
+            mistakes:
+              - answer: tristiorium
+                message: "Die Vergleichsstufe (Komparativ) geht nach rēx, nicht nach den i-Stämmen: Genitiv Plural -um."
+              - answer: tristium
+                message: "trīstium heißt „der traurigen“. Die Vergleichsstufe (Komparativ) braucht -iōr-."
+          - cue: "celer, celeris, celere · Höchststufe (Superlativ), maskulin, Nominativ Singular"
+            target: celerrimus
+            mistakes:
+              - answer: celerissimus
+                message: "celer endet auf -er: Hänge -rimus an den Nominativ."
+          - cue: "clārus, clāra, clārum · Höchststufe (Superlativ), feminin, Akkusativ Singular"
+            target: clārissimam
+            mistakes:
+              - answer: clarissimum
+                message: "Die Höchststufe (Superlativ) geht wie bonus: feminin Akkusativ Singular -am."
+        hint: "Erst den Stamm am Genitiv finden, dann -ior/-ius oder -issimus anhängen. Achte auf -er und -lis."
+        explanation: "longius, trīstiōrum, celerrimus, clārissimam."
+      - type: multiple-choice
+        id: komp-uebersetzen
+        text: "Wie kannst du via longissima (Nominativ) ohne Zusammenhang übersetzen? Kreuze alle passenden an."
+        options:
+          - text: der längste Weg
+            correct: true
+            info: "Ja: wenn der Weg mit anderen verglichen wird."
+          - text: ein längerer Weg
+            correct: false
+            info: "Nein: Das wäre die Vergleichsstufe (Komparativ) via longior."
+          - text: ein sehr langer Weg
+            correct: true
+            info: "Ja: wenn kein Vergleich gemeint ist."
+          - text: ein ziemlich langer Weg
+            correct: false
+            info: "Nein: „ziemlich lang“ ist die Vergleichsstufe (Komparativ) ohne Vergleich."
+        explanation: "Ohne Zusammenhang passen beide Lesarten der Höchststufe (Superlativ)."
+      - type: multiple-choice
+        id: komp-fehler
+        text: "Welche Verbindungen mit der Vergleichsstufe (Komparativ) von fortis sind richtig gebildet? Kreuze alle an."
+        options:
+          - text: nōmina fortiōria
+            correct: false
+            info: "Falsch: Neutrum Plural wie nōmina, also fortiōra."
+          - text: rēge fortiōre
+            correct: true
+            info: "Richtig: Ablativ Singular auf -e."
+          - text: mīlitum fortiōrium
+            correct: false
+            info: "Falsch: Genitiv Plural wie rēgum, also fortiōrum."
+          - text: rēgēs fortiōrēs
+            correct: true
+            info: "Richtig: Nominativ oder Akkusativ Plural auf -ēs."
+        explanation: "Endungen wie rēx, nicht wie die i-Stämme (fortis)."
+  - type: section
+    id: rueckblick
+    title: Höher, am höchsten
+    blocks:
+      - type: text
+        text: >-
+          Jetzt kannst du Adjektive steigern. Weiter hinten im Saal: Wörter, die anders steigern, wie „gut, besser, am besten“.

@@ -12,12 +12,14 @@ blocks:
           Im nächsten Saal liegt ein römisches Rechenbrett mit Kugeln. Auf dem Schild steht *trēs* (drei). Daneben
           zeigt eine Tafel zwei Beispiele: *trēs puellae* (drei Mädchen) und *tria dōna* (drei Geschenke). Nach dieser
           Seite erkennst du die Grundzahlen bis zehn und die Ordnungszahlen und kannst ūnus, duo und trēs deklinieren.
-          Du brauchst dafür die KNG-Regel aus dem Kapitel „Stamm und Endung“ und die i-Stämme von der Seite davor.
+          Du brauchst dafür die Übereinstimmung in Kasus, Numerus und Genus (KNG) aus dem Kapitel „Stamm und Endung“
+          und die Wörter mit Genitiv Plural auf -ium (i-Stämme) von der Seite davor.
       - type: figure
         image: images/schild-tres.svg
         alt: Ein Rechenbrett mit Kugeln auf drei Stangen, darunter ein Schild mit dem Wort trēs.
         caption: Das Schild am Rechenbrett.
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: single-choice
         id: zahl-einstieg
@@ -47,6 +49,7 @@ blocks:
         alt: "Zahlenstrahl von 1 bis 10. Darunter eingerahmt: 1 ūnus, 2 duo, 3 trēs. Grau daneben: 4 quattuor, 5 quīnque, 6 sex, 7 septem, 8 octō, 9 novem, 10 decem."
         caption: "Eingerahmt: wird dekliniert. Grau: bleibt immer gleich."
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: table
         caption: "ūnus (eins): wie bonus, aber Genitiv ūnīus und Dativ ūnī"
@@ -67,7 +70,7 @@ blocks:
           - [Akk., duōs, duās, duo]
           - [Abl., duōbus, duābus, duōbus]
       - type: table
-        caption: "trēs (drei): nur Plural, Genitiv wie bei den i-Stämmen"
+        caption: "trēs (drei): nur Plural, Genitiv auf -ium wie urbium"
         header: [Fall, m. und f., n.]
         rows:
           - [Nom., trēs, tria]
@@ -95,7 +98,7 @@ blocks:
               **duo** hat eigene Endungen: *-ōbus*, *-ābus* im Dativ und Ablativ.
 
 
-              **trēs** hat wie die i-Stämme den Genitiv auf *-ium*: *trium*.
+              **trēs** hat den Genitiv auf *-ium* wie *urbs, urbium* (i-Stamm): *trium*.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -169,7 +172,7 @@ blocks:
             target: trium
             mistakes:
               - answer: trerum
-                message: "trēs ist ein i-Stamm des 3. Fachs: Genitiv trium."
+                message: "trēs hat wie urbs den Genitiv auf -ium (i-Stamm): trium."
           - cue: "duo (feminin) · Dativ"
             target: duābus
             mistakes:
