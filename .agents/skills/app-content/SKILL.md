@@ -8,15 +8,15 @@ description: Use for any content work in this app - researching, writing, extend
 ## Curriculum
 
 - Latein als 2. Fremdsprache am Gymnasium. Stufe 5-6 der Lernlandkarte = 1. und 2. Lernjahr (meist Klasse 6 und 7),
-  7-8 = 3./4. Lernjahr, 9-10 = 5./6. Lernjahr. Katalog: `grades: [6, 7, 8]`.
+  7-8 = 3./4. Lernjahr, 9-10 = 5./6. Lernjahr. Katalog: `grades: [6, 7, 8, 9, 10]`.
 - Orientierung: die Lernlandkarte `map/latein.yaml` in lernapps/apps, Strang `latein/formenlehre`. Kein Lehrplan
   nötig; die Reihenfolge kommt aus `requires` der Karte.
 - Latein ist Reflexionssprache: keine Kommunikationssituationen, kein Hören/Sprechen (keine Stimme für Latein).
 
 ## Competencies
 
-Strand-App `latein/formenlehre`. Version 1 = Kapitel 1 (Stufe 5-6); Inkrement 7-8 = Kapitel 2 und 3. Spätere
-Kapitel kommen als `increment/<stufe>`.
+Strand-App `latein/formenlehre`. Version 1 = Kapitel 1 (Stufe 5-6); Inkrement 7-8 = Kapitel 2 und 3; Inkrement
+9-10 = Kapitel 4. Spätere Kapitel kommen als `increment/<stufe>`.
 
 Kapitel `stamm-und-endung` (Stufe 5-6), Seiten in `src/stamm-und-endung/`:
 
@@ -53,8 +53,15 @@ Kapitel `adjektive-und-adverbien` „Adjektive der 3. Deklination und Adverbien�
 
 Präfixe der Exercise ids im Inkrement: `u-dekl-`, `e-dekl-`, `i-`, `zahl-`, `adj3-`, `adv-`.
 
-Geplant (Karte, nicht gebaut): Kapitel 4 „Steigern und vergleichen“ (9-10): `komparation-adjektive`,
-`komparation-adverbien`. Nicht in dieser App: Pronomen (#530), Partizipien (#534), Kasusfunktionen im Satz (#533),
+Kapitel `steigern-und-vergleichen` „Steigern und vergleichen“ (Stufe 9-10), Seiten in `src/steigern-und-vergleichen/`:
+
+| Datei | `competencies` | Ich kann … |
+|---|---|---|
+| `komparation-adjektive.yaml` | `komparation-adjektive` | Komparativ und Superlativ von Adjektiven bilden und erkennen, auch bei unregelmäßigen wie bonus, melior, optimus. (Teil 1: regelmäßig, -rimus, -limus, Übersetzung) |
+| `unregelmaessige-steigerung.yaml` | `komparation-adjektive` | (Teil 2: bonus, malus, magnus, parvus, multus; plūs) |
+| `komparation-adverbien.yaml` | `komparation-adverbien` | gesteigerte Adverbien bilden und erkennen, zum Beispiel celerius und celerrime. |
+
+Präfixe: `komp-`, `unreg-`, `komp-adv-`. Damit ist der Nominalteil des Strangs formenlehre gebaut. Nicht in dieser App: Pronomen (#530), Partizipien (#534), Kasusfunktionen im Satz (#533),
 römische Zahlzeichen (#540).
 
 ## Content structure
@@ -75,6 +82,13 @@ römische Zahlzeichen (#540).
   Adverbien haben kein Regal (eigene Formen bzw. keine Deklination); dort Tabellen, Zahlenstrahl, Bausteintabelle.
 - Geschichte im Inkrement: das Obergeschoss des Museums, je Seite ein Saal (Hafenmodell portus/portūs,
   Kalenderstein diēs, Stadtmodell urbs/urbium, Rechenbrett trēs, Siegerkranz mīles fortis, Wagenrennen celeriter).
+  Kapitel 4: der Saal der Sieger unter dem Dach (Säulen altior, Siegertafel optimus, Läufer-Relief celerius). Die
+  Schilder sind als „ausgedachtes Schild“ beschriftet und ahmen keine echte Inschrift nach (creator).
+- Kapitel 4: Die Vergleichsstufe (Komparativ) steht im Regal als Wort `altior` mit Stamm `altiōr` in `k-mf`
+  (m., f.) und `k-n` (n.); daneben liegen die i-Stamm-Fächer (-um gegen -ium). Höchststufe, Unregelmäßige und
+  Adverbien in Tabellen; Treppe `treppe-steigerung.svg` (alt+us/ior/issimus). Steigerungstabellen mit Kopf
+  „Grund­stufe, Vergleichs­stufe, Höchst­stufe“ (weiches Trennzeichen, sonst zu breit bei 360 px), die lateinischen
+  Namen in der Caption.
   Jede Seite nennt im Einstieg die Seite oder das Kapitel, auf dem sie aufbaut, und löst im Rückblick ihr Schild auf.
 
 ## Terminology
@@ -144,6 +158,15 @@ Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü)
 - adverbien-bilden: E laetē, fortiter, ācriter, prūdenter (prūdēns, prūdentis klug), bene, facile; Ü miser →
   miserē (auch miseriter), pulcher → pulchrē, fēlīx → fēlīciter, sapiēns, sapientis weise → sapienter. trīstis
   (Adverb trīste) und longus (longē/longiter) nicht als Regelbeispiele.
+- komparation-adjektive: E altus → altior, altissimus (Regal, Treppe), prūdēns (Stamm am Genitiv), pulcher →
+  pulchrior, pulcherrimus, facilis → facillimus; Ü longus, laetus, fortis, trīstis, clārus, celer, ācer, fēlīx,
+  difficilis (schwierig). Ablativ Sg. der Vergleichsstufe: Form der App -e (altiōre), -ī nur als Satz daneben
+  (Regel 99). plūs ist die Ausnahme mit Gen. Pl. plūrium (Seite 2).
+- unregelmaessige-steigerung: bonus – melior – optimus, malus – peior – pessimus (peior, maior ohne Strich),
+  magnus – maior – maximus, parvus – minor – minimus, multus – plūs – plūrimus; Ü pecūnia, aqua.
+- komparation-adverbien: E laetē, celeriter, facile (→ facillimē); unregelmäßig bene, male, magnopere (sehr),
+  parum (zu wenig), multum; Ü fortiter, ācriter, miserē, fēlīciter, male; nūntius m. Bote, currit, labōrat, volat.
+  longē/longissimē nicht als Regelbeispiel (wie in Kapitel 3).
 - adjektive: E bonus, bona, bonum gut; niger, nigra, nigrum schwarz; tener, tenera, tenerum zart; Ü magnus, -a, -um groß; parvus, -a, -um klein; laetus, -a, -um froh; longus,
   -a, -um lang; pulcher, pulchra, pulchrum schön; miser, misera, miserum arm, elend (+ Nomen der Seiten 2–4).
 - Nur Wörter mit Gen. Pl. -um in der 3. Deklination (keine i-Stämme vor Kapitel 2).
@@ -172,7 +195,8 @@ Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü)
 - `nojs`: die Tabellen Singular und Plural des Erklärworts als Text.
 - Museumsschilder (`src/images/schild-*.svg`, erzeugt mit gleicher Vorlage: Ausstellungsstück + Messingschild,
   Schrift 40 bei 640 px; Vorlage-Skript mit Arten vitrine, statue, relief, hafen, kalender, stadt, abakus, kranz,
-  wagen): puellae, dōna, rēx/rēgis, agricola bonus, portus/portūs, diēs, urbs/urbium, trēs, mīles fortis, celeriter.
+  wagen, saeulen, tafel, laeufer): puellae, dōna, rēx/rēgis, agricola bonus, portus/portūs, diēs, urbs/urbium, trēs,
+  mīles fortis, celeriter, altior, optimus, celerius. Alle Bilder: `author: Ralf D. Müller`, CC BY 4.0.
 - Zahlenstrahl (`zahlenstrahl.svg`) und Regal nach drei Kapiteln (`regal-kapitel-3.svg`). Sie zeigen nur das Wort der Einstiegsaufgabe.
 - SVG „Dein Regal nach Kapitel 1“ (`src/images/regal-kapitel-1.svg`), selbst gezeichnet, Schrift ≥ 24 bei 640 px,
   unten rechts frei (Lizenz-Badge). CC BY 4.0. Jede Farbe/Form im Text erklärt.
@@ -185,6 +209,8 @@ Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü)
 - Wiktionary (en), Kopfzeilen `la-noun`/`la-adj` jedes Lemmas, geöffnet 2026-11-30: Längen, Genitiv, Genus.
   Neues Wort → erst dort prüfen.
 - Wikipedia (de) „Lateinische Grammatik“ (Genus, Vokativ, Deklinationen): nur Fakten, keine Sätze.
+- Wikipedia (de) „Lateinische Grammatik“, Abschnitte Steigerung (Adjektive, Adverbien), geöffnet 2026-12-13.
+- Ablativ des Vergleichs: Link auf latein-faelle, Seite `neue-karten/ablativ-weitere-funktionen/`.
 - Wiederholung: latein-wortbaum (https://rdmueller.github.io/latein-wortbaum/), Begriffe Wortart, Lernangabe.
 
 ## Adding a chapter or round
@@ -223,3 +249,7 @@ Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü)
 - Aufgaben mit KNG nicht so wählen, dass gleiche Endungen die Lösung verraten (duae puellae) (Fund Fachprüfung).
 - Aufgaben der Selbsteinschätzung sind ohne Wortblock, Glossen und Übersetzung der Seite lösbar: Schreibaufgaben
   nennen die Lernangabe im `cue` (Regel 96 des Auftraggebers, Inkrement 9-10).
+- Eine Abbildung und das Regal dürfen nicht verschiedene Stämme zeigen: Treppe alt-, Regal altiōr- → im Text
+  erklären, dass altiōr- der Stamm der übrigen Fälle ist, wie rēg- bei rēx (Fund Lernenden-Check Inkrement 9-10).
+- Endungen als ganze Formen nennen (altiōrum), nicht einmal „-um“ und einmal „-ōrum“ (Fund Lernenden-Check).
+- Längenangaben vollständig: „lang außer in altior und altius“, nie „ab dem Genitiv“ (Fund Fachprüfung).
