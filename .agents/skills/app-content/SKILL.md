@@ -92,6 +92,12 @@ römische Zahlzeichen (#540).
 - Aussprache restituiert: c/ch = k, ae = ai, v = w; als Text vor dem Wortblock, nie im `note`.
 - Namen im deutschen Text deutsch; Latein nur, wo Latein gezeigt wird.
 - „Bestimmen“ heißt: alle Möglichkeiten nennen (Fall, Zahl, Geschlecht).
+- Regel 97: Fachbegriffe in Regeln, Meldungen und Aufgaben zuerst deutsch, der Fachbegriff in Klammern:
+  Grundstufe (Positiv), Vergleichsstufe (Komparativ), Höchststufe (Superlativ), Höchststufe ohne Vergleich (Elativ).
+  Die Fallnamen (Nominativ …) bleiben wie in Kapitel 1 eingeführt.
+- Regel 98: Zeigt das einzige Beispiel einen Sonderfall, kommt ein zweites dazu, das die Regel allgemein zeigt.
+- Regel 99: Zwei gültige Formen (altiōre/altiōrī, miserē/miseriter) optisch getrennt: zuerst die Form der App als
+  klare Antwort, dann in eigenem Satz die andere; nie gemischt in einer Tabelle.
 - Jedes lateinische Wort hat in der ganzen App genau eine Bedeutung (siehe Wortliste unter Exercise patterns).
 
 ## Exercise patterns
