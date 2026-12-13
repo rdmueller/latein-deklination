@@ -94,6 +94,33 @@ Keine Wiederholungsseite nötig: alle Voraussetzungen stehen in Kapitel 1 oder f
 - Wiktionary (en), Kopfzeilen der neuen Lemmata, geöffnet am 2026-11-30 (Liste unter „Wörter“).
 - Inhaltsleitfaden der App und Plan 01.
 
+### Geänderter Katalog-Eintrag
+
+Nur `grades`, `summary` und `keywords` ändern sich; alle übrigen Felder bleiben wie im Eintrag der Version 1.
+
+```yaml
+grades: [6, 7, 8, 9]
+summary: >-
+  Ein lateinisches Nomen besteht aus festem Stamm und austauschbarer Endung. In einem Regal mit Fächern stellst du
+  mit drei Drehreglern Fall, Zahl und Geschlecht ein, bildest und bestimmst Nomen der a-, o-, 3., u- und
+  e-Deklination und stellst Adjektive nach der KNG-Regel dazu. Dazu kommen die Zahlwörter bis zehn, die Adjektive
+  der 3. Deklination und die Adverbien. Für Latein als zweite Fremdsprache, erstes bis drittes Lernjahr.
+keywords:
+  - Latein Deklination
+  - Kasus bestimmen
+  - Endungen bestimmen
+  - a-Deklination
+  - o-Deklination
+  - 3. Deklination
+  - u-Deklination
+  - e-Deklination
+  - Adjektive KNG
+  - Adverbien Latein
+  - Zahlwörter Latein
+  - Latein 1. Lernjahr
+  - Latein Klasse 6
+```
+
 ## Explore
 
 <!--
@@ -222,20 +249,22 @@ Keine Wiederholungsseite nötig: alle Voraussetzungen stehen in Kapitel 1 oder f
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Merge liegt jetzt beim Menschen. Bis dahin nichts auf increment/7-8 pushen. Nach dem Merge: Deploy, Adresse, Retro, Plan-PR (neuer Branch auf main-Basis – kein Rebase, kein Force), neue main-SHA an mich.
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: Die Listing-PR in lernapps/apps öffnet laut Auftrag nicht dieser Agent; der geänderte Eintrag steht unter Notes für den Auftraggeber) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
-- [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
+- [x] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Den Katalogeintrag aktualisiere ich.
+- [x] If the plan changed since its last push, commit it on `main` and push again.
 
 ## Retrospective
 
@@ -243,12 +272,19 @@ Keine Wiederholungsseite nötig: alle Voraussetzungen stehen in Kapitel 1 oder f
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit; Recherche und Plan bestätigt, Musterseite bestätigt (mit einer Korrektur), veröffentlicht nach dem Merge von PR #3 durch einen Menschen. Pages-Lauf grün; alle 18 Seiten (Kapitel 1–3) live bei 360 px geprüft: Status 200, keine Seite breiter als 360 px. Den Katalogeintrag aktualisiert der Auftraggeber.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+2: Freigabe der Musterseite u-Deklination mit einer Korrektur (impetūs hat kaum einen Plural → exercitūs), Hinweis zum Merge durch einen Menschen und den Schritten danach.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Keine Wiederholungsseiten: Alle Voraussetzungen der neuen Kompetenzen liegen in der App (gegen die Karte geprüft).
+- Regal-Erweiterung `sonder` für einzelne abweichende Formen (reī), statt eines eigenen Fachs pro Wort.
+- Zahlwörter und Adverbien ohne Regal: Tabellen, Zahlenstrahl, Bausteintabelle.
+- Slices selbst nacheinander geschrieben, keine Sub-Agents, weil alle Seiten Regal und `faecher.yaml` teilen.
+- Look and feel und Begriffe wie in Version 1; das Museum als „Obergeschoss“ mit neuen Sälen.
+- Die Laufzeit gibt bei Zuordnen, Wählen und Tabellen keine Rückmeldung pro Eintrag; die Gründe stehen darum in `explanation` (gemeldet in app-templates#262).
+- `mistakes` ohne Längenstriche, weil Lernende bei `accents: ok` meist ohne Striche schreiben.
+- Katalog-Eintrag: keywords um u-/e-Deklination, Adverbien und Zahlwörter ergänzt; die Listing-PR öffnet laut Auftrag nicht dieser Agent.
