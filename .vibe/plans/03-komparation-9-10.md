@@ -198,14 +198,15 @@ Wer die Selbsteinschätzung macht, hat den Wortblock nicht vor sich. Diese Schre
 - [x] Scheibe 1 (Musterseite), komparation-adjektive: Kapitel steigern-und-vergleichen anlegen, Seite komparation-adjektive mit Regal (altior in k-mf/k-n), Treppe-Bild, Schild altior, Übungen. Selbst, kein Sub-Agent (teilt Regal, app.yaml, chapter.yaml). Check, Commit.
 - [x] Scheibe 2, komparation-adjektive: Seite unregelmaessige-steigerung (bonus … multus, plūs). Selbst, kein Sub-Agent. Check, Commit.
 - [x] Regeln 97–99 auf den Seiten der Kapitel 1–3 prüfen und anwenden (Fachbegriffe deutsch zuerst, zweites Beispiel, zwei Konventionen getrennt)
-- [ ] Scheibe 3, komparation-adverbien: Seite komparation-adverbien (-ius, -issimē, -errimē, facillimē, Unregelmäßige). Selbst, kein Sub-Agent. Check, Commit.
-- [ ] Scheibe 4: Selbsteinschätzung Kapitel 4 nach Regel 96, Rückblick des Kapitels. Selbst. Check, Commit.
+- [x] Scheibe 3, komparation-adverbien: Seite komparation-adverbien (-ius, -issimē, -errimē, facillimē, Unregelmäßige). Selbst, kein Sub-Agent. Check, Commit.
+- [x] Scheibe 4: Selbsteinschätzung Kapitel 4 nach Regel 96, Rückblick des Kapitels. Selbst. Check, Commit.
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
-- [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
+- [x] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
+      Creator: Ja, die Seiten 2 und 3 dürfen diesem Muster folgen.
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
