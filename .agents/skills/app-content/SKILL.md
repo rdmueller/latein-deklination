@@ -160,12 +160,13 @@ Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü)
   (Adverb trīste) und longus (longē/longiter) nicht als Regelbeispiele.
 - komparation-adjektive: E altus → altior, altissimus (Regal, Treppe), prūdēns (Stamm am Genitiv), pulcher →
   pulchrior, pulcherrimus, facilis → facillimus; Ü longus, laetus, fortis, trīstis, clārus, celer, ācer, fēlīx,
-  difficilis (schwierig). Ablativ Sg. der Vergleichsstufe: Form der App -e (altiōre), -ī nur als Satz daneben
+  difficilis (schwierig); KNG-Auswahl mit templa clāriōra (fortis heißt in der App „tapfer“). Ablativ Sg. der Vergleichsstufe: Form der App -e (altiōre), -ī nur als Satz daneben
   (Regel 99). plūs ist die Ausnahme mit Gen. Pl. plūrium (Seite 2).
 - unregelmaessige-steigerung: bonus – melior – optimus, malus – peior – pessimus (peior, maior ohne Strich),
   magnus – maior – maximus, parvus – minor – minimus, multus – plūs – plūrimus; Ü pecūnia, aqua.
 - komparation-adverbien: E laetē, celeriter, facile (→ facillimē); unregelmäßig bene, male, magnopere (sehr),
-  parum (zu wenig), multum; Ü fortiter, ācriter, miserē, fēlīciter, male; nūntius m. Bote, currit, labōrat, volat.
+  parum (zu wenig), multum (male mit kurzem e, neu in Kapitel 4); Ü fortiter, ācriter, miserē, fēlīciter, male;
+  nūntius m. Bote, serva f. Sklavin, currit, labōrat, volat; quam-Satz „Servus celerius quam nūntius currit“.
   longē/longissimē nicht als Regelbeispiel (wie in Kapitel 3).
 - adjektive: E bonus, bona, bonum gut; niger, nigra, nigrum schwarz; tener, tenera, tenerum zart; Ü magnus, -a, -um groß; parvus, -a, -um klein; laetus, -a, -um froh; longus,
   -a, -um lang; pulcher, pulchra, pulchrum schön; miser, misera, miserum arm, elend (+ Nomen der Seiten 2–4).
@@ -253,3 +254,7 @@ Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü)
   erklären, dass altiōr- der Stamm der übrigen Fälle ist, wie rēg- bei rēx (Fund Lernenden-Check Inkrement 9-10).
 - Endungen als ganze Formen nennen (altiōrum), nicht einmal „-um“ und einmal „-ōrum“ (Fund Lernenden-Check).
 - Längenangaben vollständig: „lang außer in altior und altius“, nie „ab dem Genitiv“ (Fund Fachprüfung).
+- Merke-Kästen nennen die Regel, nicht die Formen, die eine Übung derselben Seite abfragt (minus, plūrium), und keine
+  Beispielsätze, die eine Übung per Analogie lösen (Fund Fachprüfung Inkrement 9-10).
+- Die Säle der Geschichte zählen: Kapitel 4 spielt in einem Saal (Eingang, Mitte, Ende), nicht in „nächsten“ Sälen
+  (Fund Lernenden-Check).

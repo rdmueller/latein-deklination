@@ -78,6 +78,12 @@ Wer die Selbsteinschätzung macht, hat den Wortblock nicht vor sich. Diese Schre
 - Lernenden-Prüfung: Treppe (Stamm alt-) und Regal (Stamm altiōr-) widersprachen sich → Text erklärt altiōr- als Stamm der übrigen Fälle wie rēg- bei rēx. „-um“ und „-ōrum“ uneinheitlich → ganze Formen altiōrum, altiōra. m. und f. gleich → im Text gesagt. Einstieg per Augenschein lösbar → Vorhersage longior. Zuordnen per Wortanfang lösbar → Ablenker longior. Choice ohne Gründe → mistakes je Item. tristium ohne Meldung → ergänzt. Übersetzungs-Feedback „mit Vergleich“ verwirrend → umformuliert. trīstis, clārus ohne Bedeutung → in die Wörterliste.
 - Fachprüfung: „Alle drei haben denselben Stamm“ falsch bei -er (pulchrior/pulcherrimus) → „meist“. „Ab dem Genitiv ist das o lang“ falsch (altius) → „außer in altior und altius“. Merke altius nah an „nicht X, sondern Y“ → umformuliert. wahr/falsch nur Wiederholung → Fehlersuche komp-fehler.
 
+### Prüfungen des ganzen Kapitels (behoben)
+
+- Fachprüfung Seiten 2 und 3: „Bausteine bleiben“ und „tausche -us gegen -ē“ ohne Ausnahme → „meist“, Ausnahmen plūs, plūrimum. Merke verriet minus, maius, plūrium und per Analogie longius → Merke nennt nur Regeln. Fehlender Vokativ bei longius ergänzt. Triviale Übungen ersetzt: Formen-Bedeutungs-Zuordnung statt Tabelle abschreiben, minōribus statt Wiederholung von fortiōrēs, „mehrere Mädchen“ (plūrēs/plūra/plūs) statt plūs aquae, Deutung des Schilds celerius, quam-Satz statt wahr/falsch.
+- Lernenden-Check Kapitel 4: Säle widersprüchlich („nächster/letzter Saal“) → ein Saal der Sieger (Eingang, Mitte, Ende). „aus Kapitel 3“ → Kapiteltitel. fortis einmal „stark“ → templa clāriōra. male, multum neu genannt, serva in die Wörterliste. melior stand nicht auf der Tafel → Frage umformuliert. „ohne Zusammenhang“ nach einem Satz → Satz gestrichen, „ziemlich schnell“ als Ablenker.
+- Bleibt (Laufzeit): Zuordnen und Tabellen nennen nach falscher Antwort keinen Grund pro Eintrag (app-templates#262).
+
 ### Quellen
 
 - Lernlandkarte Latein, https://lernapps.net/apps/map/latein.json, geöffnet 2026-12-13: Kompetenzen und `requires`.

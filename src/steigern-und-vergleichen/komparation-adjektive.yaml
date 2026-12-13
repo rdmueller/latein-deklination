@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Unter dem Dach liegt der Saal der Sieger. Am Eingang stehen zwei verschieden hohe Säulen. Auf dem Schild steht *altior*: „höher“. Nach dieser Seite kannst du Adjektive steigern und gesteigerte Formen erkennen. Du brauchst dafür die Adjektive der 3. Deklination aus Kapitel 3 und das 3. Fach mit *rēx*.
+          Unter dem Dach, im Saal der Sieger, stehen zwei verschieden hohe Säulen. Auf dem Schild steht *altior*: „höher“. Nach dieser Seite kannst du Adjektive steigern und gesteigerte Formen erkennen. Du brauchst dafür die Adjektive aus dem Kapitel „Adjektive der 3. Deklination und Adverbien“ und das 3. Fach mit *rēx*.
       - type: figure
         image: images/schild-altior.svg
         alt: Zwei Säulen, die rechte höher als die linke, darunter ein Schild mit dem Wort altior.
@@ -47,7 +47,7 @@ blocks:
         licence: CC-BY-4.0
       - type: text
         text: >-
-          Die **Vergleichsstufe (Komparativ)** bekommt *-ior* für maskulin und feminin und *-ius* für neutrum. In den anderen Fällen ist *altiōr-* sein Stamm, wie *rēg-* bei *rēx*. Den Nominativ *altior* lernst du darum mit dem Genitiv *altiōris*. Das o ist lang außer in *altior* und *altius*. Die Endungen sind die von *rēx* und *nōmen*, nicht die der i-Stämme: *altiōre*, *altiōrum*, *altiōra* (Ausnahme *plūs*, nächste Seite). Für den Ablativ Singular lernst du *altiōre*; in Texten steht selten auch *altiōrī*. Dreh am Regler **Geschlecht (Genus)**: Maskulin und feminin sind gleich, das Neutrum wechselt ins Fach der Neutra.
+          Die **Vergleichsstufe (Komparativ)** bekommt *-ior* für maskulin und feminin und *-ius* für neutrum. In den anderen Fällen ist *altiōr-* sein Stamm, wie *rēg-* bei *rēx*. Den Nominativ *altior* lernst du darum mit *altiōris*. Das o ist lang außer in *altior* und *altius*. Die Endungen sind die von *rēx* und *nōmen*, nicht die der i-Stämme und Mischstämme (-ium): *altiōre*, *altiōrum*, *altiōra* (Ausnahme *plūs*, nächste Seite). Für den Ablativ Singular lernst du *altiōre*; in Texten steht selten auch *altiōrī*. Dreh am Regler **Geschlecht (Genus)**: Maskulin und feminin sind gleich, das Neutrum wechselt ins Fach der Neutra.
       - type: vue-component
         id: regal-altior
         component: Regal
@@ -189,13 +189,13 @@ blocks:
             distractors: [[pulchrior, pulchriōrem]]
             mistakes:
               - { answer: pulchrior, message: "pulchrior ist maskulin oder feminin, dōnum neutrum." }
-          - cue: "corpora (Nom. Pl.) · stärker"
-            target: "corpora [fortiōra]"
-            distractors: [[fortiōrēs, fortia]]
+          - cue: "templa (Nom. Pl.) · heller"
+            target: "templa [clāriōra]"
+            distractors: [[clāriōrēs, clāra]]
             mistakes:
-              - { answer: fortia, message: "fortia heißt „stark“, ohne -iōr-." }
+              - { answer: clāra, message: "clāra heißt „hell“, ohne -iōr-." }
         hint: "Bestimme zuerst Kasus, Numerus und Genus des Nomens."
-        explanation: "puellae laetiōrēs (f.), dōnum pulchrius (n. Sg. auf -ius), corpora fortiōra (n. Pl. auf -a)."
+        explanation: "puellae laetiōrēs (f.), dōnum pulchrius (n. Sg. auf -ius), templa clāriōra (n. Pl. auf -a)."
       - type: language-task
         id: komp-bilden
         task: "Bilde die Form. Längenstriche musst du nicht schreiben."
@@ -267,4 +267,4 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Jetzt kannst du Adjektive steigern, auch mit -rimus und -limus. Im nächsten Saal: Wörter, die anders steigern, wie „gut, besser, am besten“.
+          Jetzt kannst du Adjektive steigern. Weiter hinten im Saal: Wörter, die anders steigern, wie „gut, besser, am besten“.
