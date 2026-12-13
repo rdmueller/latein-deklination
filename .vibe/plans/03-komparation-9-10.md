@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Increment: komparation-9-10
@@ -72,6 +72,11 @@ Kapitel `steigern-und-vergleichen` „Steigern und vergleichen“:
 ### Regel 96: Selbsteinschätzung der Kapitel 1–3 geprüft
 
 Wer die Selbsteinschätzung macht, hat den Wortblock nicht vor sich. Diese Schreibaufgaben nennen nur den Nominativ, brauchen aber den Genitiv (Fach, Stamm) oder die feminine Form (-er): `a-dekl-bilden` (Fach am Genitiv), `o-dekl-bilden` (puer/puerī, magister/magistrum), `dritte-bilden` (lēgis, mātris, mercātōris, corporis), `adj-bilden` (vōcis, pulchra, misera), `u-dekl-bilden`, `e-dekl-bilden`, `i-bilden` (montis, noctis, artis), `adj3-bilden` (vōcis, celeris, mīlitis, ingentis). Abhilfe: Lernangabe in den `cue` („mōns, montis · Genitiv Plural“), auf der Seite und damit in der Selbsteinschätzung. Die übrigen Aufgaben nennen Lernangabe oder Bedeutung schon im Text oder brauchen sie nicht (Optionen sind Formen desselben Worts).
+
+### Prüfungen der Musterseite (behoben)
+
+- Lernenden-Prüfung: Treppe (Stamm alt-) und Regal (Stamm altiōr-) widersprachen sich → Text erklärt altiōr- als Stamm der übrigen Fälle wie rēg- bei rēx. „-um“ und „-ōrum“ uneinheitlich → ganze Formen altiōrum, altiōra. m. und f. gleich → im Text gesagt. Einstieg per Augenschein lösbar → Vorhersage longior. Zuordnen per Wortanfang lösbar → Ablenker longior. Choice ohne Gründe → mistakes je Item. tristium ohne Meldung → ergänzt. Übersetzungs-Feedback „mit Vergleich“ verwirrend → umformuliert. trīstis, clārus ohne Bedeutung → in die Wörterliste.
+- Fachprüfung: „Alle drei haben denselben Stamm“ falsch bei -er (pulchrior/pulcherrimus) → „meist“. „Ab dem Genitiv ist das o lang“ falsch (altius) → „außer in altior und altius“. Merke altius nah an „nicht X, sondern Y“ → umformuliert. wahr/falsch nur Wiederholung → Fehlersuche komp-fehler.
 
 ### Quellen
 
