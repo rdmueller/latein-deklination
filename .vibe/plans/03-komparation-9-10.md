@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -109,8 +109,9 @@ Wer die Selbsteinschätzung macht, hat den Wortblock nicht vor sich. Diese Schre
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] (skipped: Keine neue Art von Inhalt: Komparativ im vorhandenen Regal (k-mf, k-n), sonst Tabellen und Übungsmuster des Leitfadens) The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Ja, der Zuschnitt mit drei Seiten passt, auch die Scheibe 0 (Regel 96 in Kap. 1–3) und die ehrlichen Funde (altiōre/altiōrī, plūrium, parum). Superlativ mehrdeutig: ohne Zusammenhang beide Übersetzungen akzeptieren. Adverb facillimē gehört zu den Sonderformen. Schilder: historische Angaben müssen stimmen, sonst als erfunden kennzeichnen. Go für Code mit Scheibe 0 und danach der Musterseite.
 
 ### Answers
 
@@ -134,24 +135,34 @@ Wer die Selbsteinschätzung macht, hat den Wortblock nicht vor sich. Diese Schre
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] (skipped: Keine neue Komponente und keine neue interaktive Übung: Regal und Muster wie bisher) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Go für Code mit Scheibe 0 und danach der Musterseite.
 
 ### Content method
 
-<!-- One line each: the guide's patterns, figures and components used, and where; anything new, what it does and
-cannot. Something new goes into the guide in the slice that adds it. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+**Gleich wie Kapitel 1–3:** Seitenaufbau `einstieg` (Museumsschild + Aufgabe) → `erklaerung` → `merke` → `woerter` → `uebung` (5–6 Übungen, Arten wechseln) → `rueckblick`. Muster: Form bilden, Form wählen (KNG), alle Möglichkeiten, Zuordnen, wahr/falsch, Formentabelle. Exercise-Präfixe: `komp-` (Seite 1), `unreg-` (Seite 2), `komp-adv-` (Seite 3).
+
+- **Scheibe 0:** cue „mōns, montis · Genitiv Plural“. Nur `cue`, Ziel und mistakes bleiben.
+- **Seite 1 `komparation-adjektive`:**
+  - Regal mit Wort altior: stamm `altiōr`, Varianten m. und f. in `k-mf` (Nominativ altior), n. in `k-n` (Nominativ altius); `zeigen: [k-mf, k-n]` plus a, o für Nachbarn (guess). Lernhandlung: Die Lernenden drehen Fall und Genus und sehen, dass der Komparativ dieselben Endungen hat wie rēx/nōmen, nicht die der i-Stämme. Das Regal erklärt den Stolperstein Abl. -e, Gen. Pl. -um, n. Pl. -a durch Anschauung.
+  - Bild `treppe-steigerung.svg`: drei Stufen altus → altior → altissimus mit Bausteinen Stamm + -ior / -issimus. Lernhandlung: Die Lernenden lesen ab, dass alle drei Stufen denselben Stamm haben und nur der Baustein wechselt; Farben und Linien wie im Regal (Stamm voll, Endung gestrichelt).
+  - Tabellen: Superlativ altissimus „wie bonus“ (eine Zeile pro Fall reicht nicht: ganze Tabelle Sg. und Pl. ist zu lang, darum nur Nom. Sg. der drei Genera und der Hinweis „wie bonus“); Sonderformen -errimus (ācer, celer, pulcher, miser) und -illimus (alle sechs).
+  - Übersetzung: quam = als; Superlativ ohne Zusammenhang „sehr hoch“ oder „der höchste“ (beide gelten); Komparativ ohne Vergleich „ziemlich/zu“. Ablativ des Vergleichs: ein Satz mit Link auf latein-faelle.
+- **Seite 2 `unregelmaessige-steigerung`:** Tabelle der fünf, Brücke gut – besser – am besten; plūs pecūniae, plūrēs, plūra, Gen. Pl. plūrium. Kein Regal (Formen nur gelernt); Komparative maior, melior laufen wie altior (Verweis auf Seite 1).
+- **Seite 3 `komparation-adverbien`:** Bausteintabelle wie in Kapitel 3: Positiv (aus Kapitel 3) → Komparativ = Neutrum (-ius) → Superlativ -issimē/-errimē/-illimē (facillimē); Unregelmäßige nach creator. Kein Regal: Adverbien werden nicht dekliniert.
+- **Schilder:** ausgedachte Schilder im Dachgeschoss „Saal der Sieger“, Caption sagt „ausgedachtes Schild“; keine Nachahmung echter Inschriften (kein Iuppiter Optimus Maximus, kein Kaisertitel). Seite 1 altior (zwei Säulen), Seite 2 optimus (Siegertafel eines Wettlaufs), Seite 3 celerius (Läufer-Relief).
+- **Übersetzungsaufgaben:** Superlativ ohne Zusammenhang: beide Lesarten richtig; eindeutig nur mit Zusammenhang („von allen Bergen“).
+- **Voraussetzungen:** adjektive-dritte-deklination und adverbien-bilden (Kapitel 3, in der App, Link im Einstieg); keine Wiederholungsseite.
+- **Selbsteinschätzung Kapitel 4:** je Seite zwei Aufgaben, jede nennt die Lernangabe im Text (Regel 96).
 
 ## Code
 
@@ -174,7 +185,12 @@ page, which a link. -->
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [ ] Scheibe 0, Regel 96: Lernangabe in die cue der acht Schreibaufgaben a-, o-, dritte-, adj-, u-, e-, i-, adj3-bilden (Kapitel 1–3). Selbst, kein Sub-Agent. Check, Commit.
+- [ ] Scheibe 1 (Musterseite), komparation-adjektive: Kapitel steigern-und-vergleichen anlegen, Seite komparation-adjektive mit Regal (altior in k-mf/k-n), Treppe-Bild, Schild altior, Übungen. Selbst, kein Sub-Agent (teilt Regal, app.yaml, chapter.yaml). Check, Commit.
+- [ ] Scheibe 2, komparation-adjektive: Seite unregelmaessige-steigerung (bonus … multus, plūs). Selbst, kein Sub-Agent. Check, Commit.
+- [ ] Scheibe 3, komparation-adverbien: Seite komparation-adverbien (-ius, -issimē, -errimē, facillimē, Unregelmäßige). Selbst, kein Sub-Agent. Check, Commit.
+- [ ] Scheibe 4: Selbsteinschätzung Kapitel 4 nach Regel 96, Rückblick des Kapitels. Selbst. Check, Commit.
+<!-- tasks: slices (5 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
