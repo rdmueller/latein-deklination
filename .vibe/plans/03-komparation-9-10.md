@@ -75,7 +75,18 @@ Wer die Selbsteinschätzung macht, hat den Wortblock nicht vor sich. Diese Schre
 
 - Lernlandkarte Latein, https://lernapps.net/apps/map/latein.json, geöffnet 2026-12-13: Kompetenzen und `requires`.
 - Wikipedia (de) „Lateinische Grammatik“, Abschnitte „Steigerung (Komparation)“ und Adverbien „Steigerung“, geöffnet 2026-12-13: Bildung, Deklination des Komparativs wie r-Stämme, Unregelmäßige. Nur Fakten.
-- Wiktionary (en), Kopfzeilen `la-adj`/`la-adv` der Lemmata, geöffnet 2026-12-13: Längen und Formen (siehe Prüfung unten).
+- Wiktionary (en), Kopfzeilen `la-adj`/`la-adv`/`la-adj-comp`/`la-adj-sup`/`la-adv-sup` und Formentabellen, geöffnet 2026-12-13.
+
+### Wiktionary-Prüfung (2026-12-13)
+
+- Komparativ altior: altior, altius; altiōris, altiōrī, altiōrem, altiōre (selten altiōrī), Pl. altiōrēs, altiōrum, altiōribus, altiōra. Nom. Sg. -ior mit kurzem o (creator bestätigt). Ebenso melior/meliōris, maior/maiōris (ohne Strich auf a), peior (ohne Strich).
+- Abl. Sg. des Komparativs: Regel -e; -ī kommt selten vor. Darum altiōrī nie als „falsch“ für den Ablativ ausgeben, in Schreibaufgaben beide gelten lassen oder den Ablativ meiden.
+- plūs: Sg. nur Neutrum plūs, plūris; Pl. plūrēs, plūra, **Gen. Pl. plūrium** (Ausnahme zu -um). Darum nie „jeder Komparativ hat -um“.
+- Superlative: altissimus (wie bonus), ācerrimus, celerrimus, pulcherrimus, miserrimus, facillimus, difficillimus, simillimus, dissimillimus, humillimus, gracillimus, optimus, pessimus, maximus, minimus, plūrimus; celer auch celerissimus (selten, nicht zeigen).
+- Komparative: ācrior, celerior, pulchrior, miserior, facilior, fēlīcior, prudentior (Wiktionary ohne Strich, Positiv prūdēns), trīstior, ingentior, laetior, longior, clārior, fortior.
+- Adverbien: celerius, celerrimē; fortius, fortissimē; facilius, facillimē; bene – melius – optimē; male – peius – pessimē; magnopere – magis – maximē; parum – minus – minimē; multum – plūs – plūrimum; saepe – saepius – saepissimē; diū – diūtius – diūtissimē.
+- Wikipedia nennt paulum – minus – minimē; Wiktionary führt bei paulum keine Steigerung, bei parum aber minus, minimē. Ich folge dem creator und Wiktionary: parum.
+- sapiēns: Kopfzeile nicht als la-adj gefunden (Seite listet es anders); sapientior nicht zeigen.
 
 ## Explore
 
@@ -93,10 +104,10 @@ Wer die Selbsteinschätzung macht, hat den Wortblock nicht vor sich. Diese Schre
 - [x] Interview, one topic per question, the creator's words under "Answers": which competencies, chapters or rounds,
       for which school years; hurdles and examples; the amount; any change of look and feel or of terms. No answer:
       ask once more, then write your assumption with "(guess)".
-- [ ] Load skill `lernapps-content-research`. Research what the content guide does not cover. Write under "Notes":
+- [x] Load skill `lernapps-content-research`. Research what the content guide does not cover. Write under "Notes":
       the new competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
-- [ ] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
+- [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
+- [x] (skipped: Keine neue Art von Inhalt: Komparativ im vorhandenen Regal (k-mf, k-n), sonst Tabellen und Übungsmuster des Leitfadens) The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
 - [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
