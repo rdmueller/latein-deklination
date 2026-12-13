@@ -27,15 +27,55 @@ correction. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners can do after this increment. -->
+Lernende der Stufe 9-10 bilden und erkennen Komparativ und Superlativ der Adjektive, auch -errimus, -illimus und die unregelmäßigen (bonus, melior, optimus …), und die gesteigerten Adverbien (celerius, celerrimē, melius, optimē …). Sie übersetzen sie passend: quam = als, Superlativ ohne Vergleich „sehr“, Komparativ ohne Vergleich „ziemlich/zu“.
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Your own choice without the creator: mark "(guess)". -->
+- Ein neues Kapitel 4 `steigern-und-vergleichen` „Steigern und vergleichen“ mit den beiden 9-10-Kompetenzen der Karte (creator: „die 9-10-Kompetenzen der Lernlandkarte, die #529 zugeordnet sind“).
+- Drei Seiten: regelmäßige Steigerung, unregelmäßige Steigerung (beide `komparation-adjektive`), Adverbien (`komparation-adverbien`). Grund: Alles auf einer Seite sprengt 350 Wörter Erklärtext (guess).
+- Der Komparativ läuft im Regal über die vorhandenen Fächer `k-mf` und `k-n` (konsonantische 3. Deklination), kein neues Fach, keine neue Logik. Der Superlativ geht nach a/o: Tabelle statt Regal (guess).
+- Keine Wiederholungsseite: `adjektive-dritte-deklination` und `adverbien-bilden` liegen in der App.
+- Ablativ des Vergleichs nur ein Satz mit Link auf latein-faelle (creator).
+- Selbsteinschätzung nach Regel 96: ohne Wortblock und Glossen der Seite lösbar; Kapitel 1–3 prüfe ich darauf mit (creator: „Prüfe deine Selbsteinschätzung darauf“).
+- Katalog: grades [6, 7, 8, 9, 10] (creator).
 
 ## Notes
 
-<!-- New competencies by chapter (ids of the strand), didactic approach, scope, sources and licences, open questions. -->
+### Neue Kompetenzen (Strang latein/formenlehre, Stufe 9-10)
+
+Kapitel `steigern-und-vergleichen` „Steigern und vergleichen“:
+
+| Seite | `competencies` | Ich kann … (Karte) |
+|---|---|---|
+| `komparation-adjektive` | `komparation-adjektive` | Komparativ und Superlativ von Adjektiven bilden und erkennen, auch bei unregelmäßigen wie bonus, melior, optimus. |
+| `unregelmaessige-steigerung` | `komparation-adjektive` | (dieselbe Kompetenz, zweiter Teil: unregelmäßige Steigerung) |
+| `komparation-adverbien` | `komparation-adverbien` | gesteigerte Adverbien bilden und erkennen, zum Beispiel celerius und celerrime. |
+
+`requires`: komparation-adjektive ← adjektive-dritte-deklination; komparation-adverbien ← komparation-adjektive, adverbien-bilden. Beide liegen in der App (Kapitel 3).
+
+### Didaktik
+
+- **Komparativ:** Stamm des Adjektivs (am Genitiv) + -ior (m., f.) / -ius (n.). Er ist ein Wort der konsonantischen 3. Deklination wie rēx, nicht wie die i-Stämme: Abl. Sg. -e, Gen. Pl. -um, Nom./Akk. Pl. n. -a (altiōra). Im Regal: Wort altior, altiōris, Fächer k-mf und k-n, Genus-Regler. Stolperstein: altius ist Neutrum, nicht u-Fach oder o-Fach; altiōrum ist Gen. Pl. der 3. Deklination, nicht o-Fach.
+- **Superlativ:** Stamm + -issimus, -a, -um, dekliniert wie bonus. Adjektive auf -er: -errimus (ācerrimus, celerrimus, pulcherrimus, miserrimus). Sechs Adjektive auf -lis: -illimus (facilis, difficilis, similis, dissimilis, humilis, gracilis) – alle sechs nennen, nie „nur“.
+- **Übersetzung:** quam = „als“. Superlativ ohne Vergleich oft „sehr/äußerst“ (Elativ). Komparativ ohne Vergleich oft „ziemlich/zu“. Ablativ des Vergleichs: ein Satz mit Link auf latein-faelle.
+- **Unregelmäßig:** bonus – melior – optimus; malus – peior – pessimus; magnus – maior – maximus; parvus – minor – minimus; multus – plūs – plūrimus. plūs im Sg. als Substantiv mit Genitiv (plūs pecūniae), Pl. plūrēs, plūra. Deutsch hat dasselbe Muster (gut – besser – am besten): als Brücke.
+- **Adverbien:** Komparativ = Neutrum Sg. des Komparativs (longius „länger“ als Adjektiv und als Adverb), Superlativ = Stamm des Superlativs + -ē (celerrimē, fortissimē). Unregelmäßig: bene – melius – optimē, male – peius – pessimē, magnopere – magis – maximē, parum – minus – minimē, multum – plūs – plūrimum.
+- Fehlvorstellungen: -ior als o-Fach lesen (altiōrī = Dat./Abl.?, hier nur Dat.), Abl. -ī statt -e (altiōrī), Gen. Pl. -ium statt -um, longius nur als Adjektiv sehen, optimus als „besser“ übersetzen.
+
+### Umfang
+
+- Drin: alles oben. Wörter aus der App (altus, longus, laetus, fortis, fēlīx, celer, ācer, pulcher, miser, facilis, trīstis, prūdēns, sapiēns) plus die Unregelmäßigen und difficilis, similis.
+- Nicht drin: Ablativ des Vergleichs (latein-faelle), Steigerung mit magis/maximē bei -eus/-ius-Adjektiven (idōneus), Superlativ-Ausnahmen wie superior/suprēmus, prior/prīmus, Steigerung der Partizipien.
+
+### Regel 96: Selbsteinschätzung der Kapitel 1–3 geprüft
+
+Wer die Selbsteinschätzung macht, hat den Wortblock nicht vor sich. Diese Schreibaufgaben nennen nur den Nominativ, brauchen aber den Genitiv (Fach, Stamm) oder die feminine Form (-er): `a-dekl-bilden` (Fach am Genitiv), `o-dekl-bilden` (puer/puerī, magister/magistrum), `dritte-bilden` (lēgis, mātris, mercātōris, corporis), `adj-bilden` (vōcis, pulchra, misera), `u-dekl-bilden`, `e-dekl-bilden`, `i-bilden` (montis, noctis, artis), `adj3-bilden` (vōcis, celeris, mīlitis, ingentis). Abhilfe: Lernangabe in den `cue` („mōns, montis · Genitiv Plural“), auf der Seite und damit in der Selbsteinschätzung. Die übrigen Aufgaben nennen Lernangabe oder Bedeutung schon im Text oder brauchen sie nicht (Optionen sind Formen desselben Worts).
+
+### Quellen
+
+- Lernlandkarte Latein, https://lernapps.net/apps/map/latein.json, geöffnet 2026-12-13: Kompetenzen und `requires`.
+- Wikipedia (de) „Lateinische Grammatik“, Abschnitte „Steigerung (Komparation)“ und Adverbien „Steigerung“, geöffnet 2026-12-13: Bildung, Deklination des Komparativs wie r-Stämme, Unregelmäßige. Nur Fakten.
+- Wiktionary (en), Kopfzeilen `la-adj`/`la-adv` der Lemmata, geöffnet 2026-12-13: Längen und Formen (siehe Prüfung unten).
 
 ## Explore
 
@@ -50,7 +90,7 @@ correction. The process is in AGENTS.md; this plan holds the method.
       Tell the creator what is new, if it matters for this increment.
 - [x] Load the content guide `.agents/skills/app-content/SKILL.md` and read the earlier plans in `.vibe/plans/`: what
       the app teaches, how its content is made, what is open.
-- [ ] Interview, one topic per question, the creator's words under "Answers": which competencies, chapters or rounds,
+- [x] Interview, one topic per question, the creator's words under "Answers": which competencies, chapters or rounds,
       for which school years; hurdles and examples; the amount; any change of look and feel or of terms. No answer:
       ask once more, then write your assumption with "(guess)".
 - [ ] Load skill `lernapps-content-research`. Research what the content guide does not cover. Write under "Notes":
@@ -67,6 +107,12 @@ correction. The process is in AGENTS.md; this plan holds the method.
 - Karte: „Die Karte führt `komparation-adjektive` in 9-10, #533 braucht sie für den Ablativ des Vergleichs schon in 7-8 – das ist als Nachtrag zur Karte notiert; ändere die Karte nicht.“ (creator)
 - Regeln und Eintrag: „Gemeinsame Regeln gelten weiter (Regel 96; Schulregel ‚v wie w‘). grades danach [6,7,8,9,10].“ (creator)
 - Ablauf: „Branch `increment/9-10` von origin/main (0929e87) … erste Aufgabe `npx --no -- lernapps update`. Checkpoints wie gehabt. Merge macht der Mensch.“ (creator)
+- Sonderfälle: „Umfang passt, mit diesen Korrekturen: -illimus: nicht ‚nur facilis, difficilis, similis‘ – das stimmt nicht. Es sind sechs: facilis, difficilis, similis, dissimilis, humilis, gracilis. Entweder alle sechs nennen oder ‚u. a.‘ sagen (Regel: Ausnahmen nie mit ‚nur/alle‘ falsch begrenzen).“ (creator)
+- Unregelmäßig: „bonus – melior – optimus, malus – peior – pessimus, magnus – maior – maximus, parvus – minor – minimus, multus – plūs – plūrimus (plūs im Sg. als Substantiv mit Genitiv: plūs pecūniae; Pl. plūrēs, plūra). Adverbien: bene – melius – optimē, male – peius – pessimē, magnopere – magis – maximē, parum – minus – minimē, multum – plūs – plūrimum.“ (creator)
+- Stolpersteine: „Der Komparativ geht nach der konsonantischen 3. Deklination (Abl. Sg. -e, Gen. Pl. -um, Nom./Akk. Pl. n. -a), nicht nach den i-Stämmen; der Superlativ nach a/o. Das Adverb im Komparativ ist gleich dem Neutrum Sg. (longius = ‚länger‘ als Adjektiv und als Adverb).“ (creator)
+- Übersetzung: „quam = ‚als‘; Superlativ ohne Vergleich oft ‚sehr/äußerst‘ (Elativ); Komparativ ohne Vergleich oft ‚ziemlich/zu‘. Den Ablativ des Vergleichs nicht erklären, aber in einem Satz mit Link auf #533 (https://rdmueller.github.io/latein-faelle/) nennen.“ (creator)
+- Makrons: „bei -iōr- (-iōris, -iōrem …) prüfen; im Nom. Sg. altior ist das o kurz.“ (creator)
+- Regel 96: „Aufgaben der Selbsteinschätzung müssen ohne den Wortblock, die Glossen und die Übersetzung der jeweiligen Seite lösbar sein; wer sie lösen soll, hat die Seite nicht vor sich. Prüfe deine Selbsteinschätzung darauf.“ Dazu: „Neu durch tooling 0.26.2 ist auch die Regel `exercise-needs-the-page` – bitte einhalten. Go für den Plan.“ (creator)
 
 ## Plan
 
