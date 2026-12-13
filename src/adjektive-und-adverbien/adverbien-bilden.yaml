@@ -68,7 +68,7 @@ blocks:
               Das Adverb hat ein langes ē und passt zu keinem Nomen.
 
 
-              **Den Stamm vom Genitiv nehmen:** bei einendigen Adjektiven steckt er nicht im Nominativ: *fēlīx,
+              **Den Stamm vom Genitiv nehmen:** bei Adjektiven mit einer Form für alle Geschlechter (einendig) steckt er nicht im Nominativ: *fēlīx,
               fēlīcis*.
 
 
@@ -161,7 +161,7 @@ blocks:
               - answer: miserum
                 message: "miserum ist eine Form des Adjektivs. Das Adverb bekommt -ē: miserē."
         hint: "Erst den Stamm finden, dann prüfen: a-/o-Deklination, 3. Deklination oder Stamm auf -nt-?"
-        explanation: "pulchrē, fēlīciter, sapienter, miserē (selten auch miseriter)."
+        explanation: "pulchrē, fēlīciter, sapienter, miserē. Neben miserē kommt selten auch miseriter vor."
       - type: single-choice
         id: adv-ausnahme
         text: "Das Adverb zu bonus heißt bene. Was folgt daraus?"

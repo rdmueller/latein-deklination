@@ -116,7 +116,7 @@ blocks:
         blocks:
           - type: text
             text: >-
-              **KNG heißt nicht: gleiche Endung.** Das Adjektiv nimmt die Endungen seines eigenen Fachs. Darum kann neben einem Nomen aus dem 3. Fach ein Adjektiv wie *bonus* mit Endungen aus dem a- oder o-Fach stehen: *rēgis bonī*.
+              **Übereinstimmung in Kasus, Numerus und Genus (KNG) heißt nicht: gleiche Endung.** Das Adjektiv nimmt die Endungen seines eigenen Fachs. Darum kann neben einem Nomen aus dem 3. Fach ein Adjektiv wie *bonus* mit Endungen aus dem a- oder o-Fach stehen: *rēgis bonī*.
 
 
               **Adjektive auf -er:** Wie bei den Nomen bleibt das e manchmal, manchmal fällt es weg. Die Lernangabe
@@ -242,5 +242,6 @@ blocks:
         licence: CC-BY-4.0
       - type: text
         text: >-
-          Geschafft! Du kannst Nomen in drei Fächern bilden und bestimmen und Adjektive nach der KNG-Regel dazustellen.
-          Später kommen neue Fächer dazu: das u-Fach und das e-Fach (u- und e-Deklination) und die i-Stämme, Sonderfälle des 3. Fachs.
+          Geschafft! Du kannst Nomen in drei Fächern bilden und bestimmen und Adjektive passend in Kasus, Numerus und Genus
+          (KNG-Regel) dazustellen. Später kommen neue Fächer dazu: das u-Fach und das e-Fach (u- und e-Deklination) und
+          Sonderfälle des 3. Fachs (i-Stämme).

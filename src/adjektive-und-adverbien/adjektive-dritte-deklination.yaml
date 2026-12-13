@@ -10,7 +10,7 @@ blocks:
       - type: text
         text: >-
           Im nächsten Saal hängt ein Siegerkranz aus Lorbeer. Auf dem Schild steht *mīles fortis*.
-          Nach dieser Seite kannst du Adjektive wie *fortis* bilden und zum passenden Nomen stellen. Du brauchst dafür die Adjektive auf -us, -a, -um aus dem Kapitel „Stamm und Endung“ und die i-Stämme aus dem Kapitel „Neue Fächer im Regal“.
+          Nach dieser Seite kannst du Adjektive wie *fortis* bilden und zum passenden Nomen stellen. Du brauchst dafür die Adjektive auf -us, -a, -um aus dem Kapitel „Stamm und Endung“ und die Wörter mit Genitiv Plural auf -ium (i-Stämme) aus dem Kapitel „Neue Fächer im Regal“.
       - type: figure
         image: images/schild-fortis.svg
         alt: Ein Siegerkranz aus Lorbeer, darunter ein Schild mit den Wörtern mīles fortis.
@@ -39,9 +39,9 @@ blocks:
       - type: text
         text: >-
           Die Adjektive der 3. Deklination unterscheidest du an der Lernangabe, also an ihren Formen im Nominativ:
-          **dreiendig** wie *ācer, ācris, ācre* (scharf) mit einer Form für jedes Geschlecht, **zweiendig** wie
-          *fortis, forte* mit *-is* für m. und f. und *-e* für n., **einendig** wie *fēlīx, fēlīcis* (glücklich) mit
-          einer Form für alle. Bei den einendigen steht der Genitiv dabei: Er zeigt den Stamm.
+          mit drei Formen (**dreiendig**) wie *ācer, ācris, ācre* (scharf), eine für jedes Geschlecht; mit zwei Formen
+          (**zweiendig**) wie *fortis, forte*, *-is* für m. und f. und *-e* für n.; mit einer Form für alle
+          (**einendig**) wie *fēlīx, fēlīcis* (glücklich). Bei den einendigen steht der Genitiv dabei: Er zeigt den Stamm.
 
 
           Fast alle diese Adjektive bekommen die Endungen der Neutra auf -e, -al, -ar: Ablativ Singular *-ī*, Genitiv Plural *-ium*, Neutrum
@@ -117,7 +117,7 @@ blocks:
         blocks:
           - type: text
             text: >-
-              **KNG über die Fächer hinweg:** Das Adjektiv nimmt die Endungen seines eigenen Fachs, egal in welchem Fach
+              **Übereinstimmung in Kasus, Numerus und Genus (KNG) über die Fächer hinweg:** Das Adjektiv nimmt die Endungen seines eigenen Fachs, egal in welchem Fach
               das Nomen steht: *puella fortis*, *dōnum forte*, *agricola fortis*.
 
 
@@ -232,7 +232,7 @@ blocks:
             target: mīlitum trīstium
             mistakes:
               - answer: militium tristium
-                message: "mīles ist kein Mischstamm: mīlitum. Das Adjektiv hat trotzdem -ium."
+                message: "mīles hat im Genitiv Plural -um (kein Mischstamm): mīlitum. Das Adjektiv hat trotzdem -ium."
         hint: "Bilde Nomen und Adjektiv getrennt, jedes in seinem eigenen Fach."
         explanation: "vōce celerī, corpora ingentia, mīlitum trīstium."
       - type: true-false
@@ -247,5 +247,5 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Du kannst jetzt Adjektive mit drei, zwei oder einer Endung erkennen und bilden und sie nach der KNG-Regel zu
-          jedem Nomen stellen. Am Siegerkranz heißt *mīles fortis* „ein tapferer Soldat“: fortis steht maskulin wie mīles. Im letzten Saal machst du aus Adjektiven Adverbien.
+          Du kannst jetzt Adjektive mit drei, zwei oder einer Endung erkennen und bilden und sie passend in Kasus, Numerus
+          und Genus (KNG-Regel) zu jedem Nomen stellen. Am Siegerkranz heißt *mīles fortis* „ein tapferer Soldat“: fortis steht maskulin wie mīles. Im letzten Saal machst du aus Adjektiven Adverbien.
