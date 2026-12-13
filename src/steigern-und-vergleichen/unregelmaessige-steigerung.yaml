@@ -1,0 +1,219 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Unregelmäßig steigern
+description: "Die unregelmäßige Steigerung von bonus, malus, magnus, parvus und multus erkennen und bilden, auch plūs."
+competencies: [komparation-adjektive]
+blocks:
+  - type: section
+    id: einstieg
+    title: "An der Siegertafel: der Beste"
+    blocks:
+      - type: text
+        text: >-
+          In der Mitte des Saals steht eine Siegertafel mit drei Stufen. Auf dem Schild steht *optimus*: „der Beste“.
+          Nach dieser Seite kannst du die Wörter erkennen und bilden, die anders steigern als *altus, altior,
+          altissimus*. Du brauchst dafür die Seite „Adjektive steigern“ davor.
+      - type: figure
+        image: images/schild-optimus.svg
+        alt: Eine Siegertafel mit drei Stufen, beschriftet mit I, II und III, darunter ein Schild mit dem Wort optimus.
+        caption: Ein ausgedachtes Schild an der Siegertafel.
+        source: eigene Zeichnung
+        author: Ralf D. Müller
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: unreg-einstieg
+        text: "Auf der Tafel steht beim Ersten optimus, beim Zweiten melior. Welches Wort ist die Höchststufe (Superlativ)?"
+        options:
+          - text: melior
+            correct: false
+            info: "melior endet auf -ior wie altior: Das ist die Vergleichsstufe (Komparativ)."
+          - text: optimus
+            correct: true
+            info: "Genau: -imus wie in altissimus. optimus ist die Höchststufe (Superlativ)."
+          - text: beide, weil sie den Stamm wechseln
+            correct: false
+            info: "Der Stamm wechselt bei beiden. Die Stufe zeigt aber der Baustein: -ior oder -imus."
+        explanation: "Auch bei neuem Stamm zeigen die Bausteine die Stufe: -ior für die Vergleichsstufe, -imus für die Höchststufe."
+  - type: section
+    id: erklaerung
+    title: Fünf Wörter wechseln den Stamm
+    blocks:
+      - type: text
+        text: >-
+          Im Deutschen heißt es nicht „gut, guter, am gutesten“, sondern **gut, besser, am besten**: Der Stamm wechselt.
+          Genauso ist es bei fünf häufigen lateinischen Adjektiven. Die Bausteine bleiben: *-ior* und *-ius* in der
+          Vergleichsstufe (Komparativ), *-imus* in der Höchststufe (Superlativ). Die Formen musst du als Wörter lernen.
+      - type: table
+        caption: "Grundstufe (Positiv), Vergleichsstufe (Komparativ), Höchststufe (Superlativ)"
+        header: ["Grund­stufe", "Vergleichs­stufe", "Höchst­stufe"]
+        rows:
+          - ["bonus (gut)", "melior, melius", optimus]
+          - ["malus (schlecht)", "peior, peius", pessimus]
+          - ["magnus (groß)", "maior, maius", maximus]
+          - ["parvus (klein)", "minor, minus", minimus]
+          - ["multus (viel)", plūs, plūrimus]
+      - type: text
+        text: >-
+          Die Vergleichsstufen gehen wie *altior*: *melior, meliōris*, *maior, maiōris*. Die Höchststufen gehen wie
+          *bonus*. Auch hier heißt die Höchststufe „der beste“ oder ohne Vergleich „sehr gut“.
+      - type: section
+        id: plus
+        title: "plūs: mehr"
+        blocks:
+          - type: text
+            text: >-
+              *plūs* hat im Singular nur das Neutrum. Es steht wie ein Nomen mit einem Genitiv: *plūs pecūniae* =
+              „mehr Geld“, wörtlich „mehr an Geld“. Im Plural gibt es *plūrēs* (m., f.) und *plūra* (n.): „mehr“ oder
+              „mehrere“.
+  - type: section
+    id: merke
+    title: Stolpersteine bei den unregelmäßigen
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              **minus, melius, maius, peius:** Das sind die Neutra der Vergleichsstufe (Komparativ), wie *altius*.
+
+
+              **plūrium:** Der Genitiv Plural von *plūs* hat als Ausnahme -ium. Die anderen Vergleichsstufen haben -um: *meliōrum*, *maiōrum*.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du sie aus: c wie k, ae wie „ai“. Also *pecūniae* wie „pekuuniai“. Ein Strich heißt: lang
+          sprechen. Die Adjektive stehen oben in der Tabelle.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: pecūnia, forms: [pecūniae], gender: f, source: Geld }
+          - { target: aqua, forms: [aquae], gender: f, source: Wasser }
+  - type: section
+    id: uebung
+    title: Unregelmäßige Formen erkennen und bilden
+    blocks:
+      - type: matching
+        id: unreg-zuordnen
+        text: Ordne jeder Grundstufe (Positiv) ihre Vergleichsstufe (Komparativ) zu.
+        pairs:
+          - { left: "bonus, bona, bonum", right: melior }
+          - { left: "malus, mala, malum", right: peior }
+          - { left: "magnus, magna, magnum", right: maior }
+          - { left: "parvus, parva, parvum", right: minor }
+          - { left: "multus, multa, multum", right: plūs }
+        distractors: [bonior, magnior]
+        explanation: "Die fünf wechseln den Stamm: melior, peior, maior, minor, plūs. Formen wie bonior gibt es nicht."
+      - type: language-task
+        id: unreg-tabelle
+        task: "Fülle die Höchststufe (Superlativ) aus, maskulin, Nominativ Singular. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok }
+        table:
+          caption: Grundstufe und Höchststufe
+          header: [Grundstufe (Positiv), Höchststufe (Superlativ)]
+          rows:
+            - [bonus, "[optimus]"]
+            - [malus, "[pessimus]"]
+            - [magnus, "[maximus]"]
+            - [parvus, "[minimus]"]
+            - [multus, "[plūrimus]"]
+        hint: "Der Baustein ist -imus, der Stamm ist neu."
+        explanation: "optimus, pessimus, maximus, minimus, plūrimus. Sie gehen alle wie bonus."
+      - type: multiple-choice
+        id: unreg-alle
+        text: "Bestimme meliōra, die Vergleichsstufe (Komparativ) von bonus. Kreuze alle Möglichkeiten an."
+        options:
+          - text: Nominativ Plural, neutrum
+            correct: true
+            info: "Ja: -a wie altiōra und nōmina."
+          - text: Genitiv Singular
+            correct: false
+            info: "Nein: Der Genitiv Singular heißt meliōris."
+          - text: Akkusativ Plural, neutrum
+            correct: true
+            info: "Ja: Beim Neutrum sind Nominativ und Akkusativ gleich."
+          - text: Ablativ Singular
+            correct: false
+            info: "Nein: Der Ablativ Singular heißt meliōre."
+          - text: Vokativ Plural, neutrum
+            correct: true
+            info: "Ja: Der Vokativ Plural ist gleich dem Nominativ Plural."
+        explanation: "meliōra: Nom., Akk. oder Vok. Plural, neutrum."
+      - type: language-task
+        id: unreg-kng
+        task: Wähle die Form, die in Kasus, Numerus und Genus zum Nomen passt.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - cue: "templum (Nom. Sg.) · größer"
+            target: "templum [maius]"
+            distractors: [[maior, maximum]]
+            mistakes:
+              - { answer: maior, message: "maior ist maskulin oder feminin, templum neutrum." }
+          - cue: "puellae (Nom. Pl.) · die besten"
+            target: "puellae [optimae]"
+            distractors: [[optimī, meliōrēs]]
+            mistakes:
+              - { answer: meliōrēs, message: "meliōrēs heißt „bessere“, gefragt ist die Höchststufe." }
+          - cue: "nautīs (Dat. Pl.) · kleineren"
+            target: "nautīs [minōribus]"
+            distractors: [[minimīs, minus]]
+            mistakes:
+              - { answer: minimīs, message: "minimīs heißt „den kleinsten“, gefragt ist die Vergleichsstufe." }
+        hint: "Bestimme zuerst Kasus, Numerus und Genus des Nomens, dann die Stufe."
+        explanation: "templum maius (n.), puellae optimae (f. Pl.), nautīs minōribus (Dat. Pl. wie altiōribus)."
+      - type: single-choice
+        id: unreg-plus
+        text: "Im Museumsladen sagt ein Schild: plūs aquae. Was ist gemeint?"
+        options:
+          - text: mehr Wasser
+            correct: true
+            info: "Genau: plūs mit Genitiv heißt „mehr an Wasser“, also „mehr Wasser“."
+          - text: das meiste Wasser
+            correct: false
+            info: "Das wäre die Höchststufe plūrimum aquae."
+          - text: mehrere Wasser
+            correct: false
+            info: "„mehrere“ heißt plūrēs oder plūra und steht im Plural."
+        explanation: "plūs steht im Singular wie ein Nomen mit Genitiv: plūs aquae = mehr Wasser."
+      - type: language-task
+        id: unreg-bilden
+        task: "Bilde die Form. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok }
+        items:
+          - cue: "bonus, bona, bonum · Vergleichsstufe (Komparativ), Genitiv Singular"
+            target: meliōris
+            mistakes:
+              - answer: bonioris
+                message: "bonus steigert unregelmäßig: melior, also Stamm meliōr-."
+          - cue: "malus, mala, malum · Höchststufe (Superlativ), feminin, Nominativ Singular"
+            target: pessima
+            mistakes:
+              - answer: malissima
+                message: "malus steigert unregelmäßig: pessimus, pessima, pessimum."
+          - cue: "parvus, parva, parvum · Vergleichsstufe (Komparativ), neutrum, Nominativ Singular"
+            target: minus
+            mistakes:
+              - answer: minor
+                message: "minor ist maskulin oder feminin. Das Neutrum heißt minus."
+          - cue: "multus, multa, multum · Vergleichsstufe (Komparativ), Genitiv Plural"
+            target: plūrium
+            mistakes:
+              - answer: plurum
+                message: "plūs ist die Ausnahme mit -ium im Genitiv Plural."
+        hint: "Erst den neuen Stamm aus der Tabelle nehmen, dann die Endung wie bei altior oder bonus."
+        explanation: "meliōris, pessima, minus, plūrium."
+  - type: section
+    id: rueckblick
+    title: Der Beste auf der Tafel
+    blocks:
+      - type: text
+        text: >-
+          Jetzt kennst du die fünf Wörter, die den Stamm wechseln, und *plūs* mit dem Genitiv. Auf der Siegertafel steht
+          *optimus* beim Ersten: der Beste. Im letzten Saal steigerst du Adverbien.

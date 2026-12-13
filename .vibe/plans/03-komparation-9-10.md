@@ -38,7 +38,7 @@ Lernende der Stufe 9-10 bilden und erkennen Komparativ und Superlativ der Adjekt
 - Ablativ des Vergleichs nur ein Satz mit Link auf latein-faelle (creator).
 - Selbsteinschätzung nach Regel 96: ohne Wortblock und Glossen der Seite lösbar; Kapitel 1–3 prüfe ich darauf mit (creator: „Prüfe deine Selbsteinschätzung darauf“).
 - Katalog: grades [6, 7, 8, 9, 10] (creator).
-- Bilder unter CC BY 4.0 bekommen `author: Ralf D. Müller` (Name aus dem Katalog-Eintrag), weil der Build seit tooling 0.26 den Namen verlangt; gilt für alle 15 Bilder (guess).
+- Bilder unter CC BY 4.0 bekommen `author: Ralf D. Müller` (Name aus dem Katalog-Eintrag), weil der Build seit tooling 0.26 den Namen verlangt; gilt für alle Bilder (creator: einverstanden).
 - Kein `scope`: kein `open-task`, kein Material des creators (wie Kapitel 1–3).
 
 ## Notes
@@ -131,6 +131,8 @@ Wer die Selbsteinschätzung macht, hat den Wortblock nicht vor sich. Diese Schre
 - Stolpersteine: „Der Komparativ geht nach der konsonantischen 3. Deklination (Abl. Sg. -e, Gen. Pl. -um, Nom./Akk. Pl. n. -a), nicht nach den i-Stämmen; der Superlativ nach a/o. Das Adverb im Komparativ ist gleich dem Neutrum Sg. (longius = ‚länger‘ als Adjektiv und als Adverb).“ (creator)
 - Übersetzung: „quam = ‚als‘; Superlativ ohne Vergleich oft ‚sehr/äußerst‘ (Elativ); Komparativ ohne Vergleich oft ‚ziemlich/zu‘. Den Ablativ des Vergleichs nicht erklären, aber in einem Satz mit Link auf #533 (https://rdmueller.github.io/latein-faelle/) nennen.“ (creator)
 - Makrons: „bei -iōr- (-iōris, -iōrem …) prüfen; im Nom. Sg. altior ist das o kurz.“ (creator)
+- Musterseite: „Ja, die Seiten 2 und 3 dürfen diesem Muster folgen. Scheibe 0 und die Korrekturen (‚meist‘, ‚außer in altior und altius‘, rēg-/rēx als Vergleich) sind gut. Bildautor ‚Ralf D. Müller‘: einverstanden. via longissima: Achte darauf, dass das Makron die Lesart festlegt (longissima Nom. ↔ longissimā Abl.). Steht die Form ohne Makron, nenne beide Fälle.“ (creator)
+- Regeln 97–99: „Ein Fachbegriff steht in Regeln, Meldungen und Aufgaben zuerst deutsch, der Fachbegriff in Klammern … Ein Beispiel darf eine Regel nicht vereinfacht aussehen lassen … Wo es zwei gültige Konventionen gibt, stehen sie optisch getrennt: zuerst die der App als klare Antwort, dann die andere.“ Dazu: „‚Vergleichsstufe (Komparativ)‘ passt besser als mein Beispiel; nimm es. Die Fallnamen bleiben wie bisher. Regel 97 gilt für Fachbegriffe, die Lernende neu antreffen.“ (creator)
 - Regel 96: „Aufgaben der Selbsteinschätzung müssen ohne den Wortblock, die Glossen und die Übersetzung der jeweiligen Seite lösbar sein; wer sie lösen soll, hat die Seite nicht vor sich. Prüfe deine Selbsteinschätzung darauf.“ Dazu: „Neu durch tooling 0.26.2 ist auch die Regel `exercise-needs-the-page` – bitte einhalten. Go für den Plan.“ (creator)
 
 ## Plan
@@ -194,7 +196,7 @@ Wer die Selbsteinschätzung macht, hat den Wortblock nicht vor sich. Diese Schre
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Scheibe 0, Regel 96: Lernangabe in die cue der acht Schreibaufgaben a-, o-, dritte-, adj-, u-, e-, i-, adj3-bilden (Kapitel 1–3). Selbst, kein Sub-Agent. Check, Commit.
 - [x] Scheibe 1 (Musterseite), komparation-adjektive: Kapitel steigern-und-vergleichen anlegen, Seite komparation-adjektive mit Regal (altior in k-mf/k-n), Treppe-Bild, Schild altior, Übungen. Selbst, kein Sub-Agent (teilt Regal, app.yaml, chapter.yaml). Check, Commit.
-- [ ] Scheibe 2, komparation-adjektive: Seite unregelmaessige-steigerung (bonus … multus, plūs). Selbst, kein Sub-Agent. Check, Commit.
+- [x] Scheibe 2, komparation-adjektive: Seite unregelmaessige-steigerung (bonus … multus, plūs). Selbst, kein Sub-Agent. Check, Commit.
 - [ ] Regeln 97–99 auf den Seiten der Kapitel 1–3 prüfen und anwenden (Fachbegriffe deutsch zuerst, zweites Beispiel, zwei Konventionen getrennt)
 - [ ] Scheibe 3, komparation-adverbien: Seite komparation-adverbien (-ius, -issimē, -errimē, facillimē, Unregelmäßige). Selbst, kein Sub-Agent. Check, Commit.
 - [ ] Scheibe 4: Selbsteinschätzung Kapitel 4 nach Regel 96, Rückblick des Kapitels. Selbst. Check, Commit.

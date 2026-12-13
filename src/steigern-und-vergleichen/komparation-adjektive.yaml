@@ -95,12 +95,12 @@ blocks:
           ihn anders: Adjektive auf *-er* hängen *-rimus* an den Nominativ. Sechs Adjektive auf *-lis* bekommen
           *-limus*: *facilis, difficilis, similis, dissimilis, humilis, gracilis*.
       - type: table
-        caption: Vergleichsstufe und Höchststufe
-        header: [Grundstufe (Positiv), Vergleichsstufe (Komparativ), Höchststufe (Superlativ)]
+        caption: "Grundstufe (Positiv), Vergleichsstufe (Komparativ), Höchststufe (Superlativ)"
+        header: ["Grund­stufe", "Vergleichs­stufe", "Höchst­stufe"]
         rows:
-          - ["altus, alta, altum", "alt**ior**, alt**ius**", "alt**issimus**, -a, -um"]
-          - ["pulcher, pulchra, pulchrum", "pulchr**ior**, pulchr**ius**", "pulcher**rimus**, -a, -um"]
-          - ["facilis, facile", "facil**ior**, facil**ius**", "facil**limus**, -a, -um"]
+          - [altus, "alt**ior**, alt**ius**", "alt**issimus**"]
+          - [pulcher, "pulchr**ior**, pulchr**ius**", "pulcher**rimus**"]
+          - [facilis, "facil**ior**, facil**ius**", "facil**limus**"]
       - type: section
         id: uebersetzen
         title: Steigerungsformen übersetzen
@@ -229,7 +229,7 @@ blocks:
         explanation: "longius, trīstiōrum, celerrimus, clārissimam."
       - type: multiple-choice
         id: komp-uebersetzen
-        text: "Wie kannst du via longissima ohne Zusammenhang übersetzen? Kreuze alle passenden an."
+        text: "Wie kannst du via longissima (Nominativ) ohne Zusammenhang übersetzen? Kreuze alle passenden an."
         options:
           - text: der längste Weg
             correct: true
