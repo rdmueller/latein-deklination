@@ -1,0 +1,216 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Adverbien steigern
+description: "Gesteigerte Adverbien bilden und erkennen: celerius, celerrimē, auch melius und optimē."
+competencies: [komparation-adverbien]
+blocks:
+  - type: section
+    id: einstieg
+    title: "Am Läufer-Relief: wer läuft schneller?"
+    blocks:
+      - type: text
+        text: >-
+          Im letzten Saal zeigt ein Relief zwei Läufer. Auf dem Schild steht *celerius*. Nach dieser Seite kannst du
+          Adverbien steigern und gesteigerte Adverbien erkennen. Du brauchst dafür die Adverbien auf *-ē* und *-iter*
+          aus Kapitel 3 und die Steigerung der Adjektive von den Seiten davor.
+      - type: figure
+        image: images/schild-celerius.svg
+        alt: Ein Relief mit zwei Läufern, darunter ein Schild mit dem Wort celerius.
+        caption: Ein ausgedachtes Schild am Läufer-Relief.
+        source: eigene Zeichnung
+        author: Ralf D. Müller
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: komp-adv-einstieg
+        text: "celerius gehört zu celer (schnell). Welche Stufe zeigt die Endung -ius?"
+        options:
+          - text: Grundstufe (Positiv)
+            correct: false
+            info: "Die Grundstufe heißt celer, als Adverb celeriter."
+          - text: Vergleichsstufe (Komparativ)
+            correct: true
+            info: "Genau: -ius wie bei altius. celerius heißt „schneller“."
+          - text: Höchststufe (Superlativ)
+            correct: false
+            info: "Die Höchststufe hat -rimus oder -issimus: celerrimus."
+        explanation: "-ius zeigt die Vergleichsstufe (Komparativ): celerius = schneller."
+  - type: section
+    id: erklaerung
+    title: Zwei neue Endungen für das Adverb
+    blocks:
+      - type: text
+        text: >-
+          Die Grundstufe des Adverbs kennst du aus Kapitel 3: *laetē*, *celeriter*. Für die beiden anderen Stufen
+          brauchst du die Steigerung des Adjektivs.
+
+
+          **Vergleichsstufe (Komparativ):** Das Adverb heißt genauso wie das Neutrum Singular der Vergleichsstufe:
+          *laetius*, *celerius*.
+
+
+          **Höchststufe (Superlativ):** Nimm die Höchststufe des Adjektivs und tausche *-us* gegen *-ē*:
+          *laetissimus* → *laetissimē*. Das gilt auch für *-rimus* und *-limus*: *celerrimē*, *facillimē*.
+      - type: table
+        caption: "Adverbien in Grundstufe (Positiv), Vergleichsstufe (Komparativ), Höchststufe (Superlativ)"
+        header: ["Grund­stufe", "Vergleichs­stufe", "Höchst­stufe"]
+        rows:
+          - [laetē, "laet**ius**", "laetissim**ē**"]
+          - [celeriter, "celer**ius**", "celerrim**ē**"]
+          - [facile, "facil**ius**", "facillim**ē**"]
+      - type: text
+        text: >-
+          Wo das Adjektiv unregelmäßig steigert, tut es das Adverb auch. Zwei Adverbien in der Grundstufe sind neu:
+          *magnopere* (sehr) und *parum* (zu wenig).
+      - type: table
+        caption: Unregelmäßige Adverbien
+        header: ["Grund­stufe", "Vergleichs­stufe", "Höchst­stufe"]
+        rows:
+          - [bene (gut), melius, optimē]
+          - [male (schlecht), peius, pessimē]
+          - [magnopere (sehr), magis, maximē]
+          - [parum (zu wenig), minus, minimē]
+          - [multum (viel), plūs, plūrimum]
+      - type: text
+        text: >-
+          Übersetzt wird wie beim Adjektiv: *celerius* = „schneller“ oder ohne Vergleich „ziemlich schnell“,
+          *celerrimē* = „am schnellsten“ oder ohne Vergleich „sehr schnell“.
+  - type: section
+    id: merke
+    title: Stolpersteine beim gesteigerten Adverb
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              **Gleiche Form, zwei Wortarten:** *altius* kann Adjektiv sein (*templum altius*, ein höherer Tempel) oder
+              Adverb (*altius volat*, er fliegt höher). Ob es zu einem Nomen gehört, zeigt der Satz.
+
+
+              **-ē am Ende:** *laetissimē* ist Adverb, *laetissimī* und *laetissimae* sind Formen des Adjektivs.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du sie aus: c wie k, v wie w. Also *ācriter* wie „aakriter“, *volat* wie „wolat“. Ein Strich
+          heißt: lang sprechen.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: nūntius, forms: [nūntiī], gender: m, source: Bote }
+          - { target: currit, source: er/sie läuft }
+          - { target: labōrat, source: er/sie arbeitet }
+          - { target: volat, source: er/sie fliegt }
+  - type: section
+    id: uebung
+    title: Adverbien steigern und erkennen
+    blocks:
+      - type: matching
+        id: komp-adv-superlativ
+        text: Ordne jedem Adverb seine Höchststufe (Superlativ) zu.
+        pairs:
+          - { left: ācriter, right: ācerrimē }
+          - { left: miserē, right: miserrimē }
+          - { left: fēlīciter, right: fēlīcissimē }
+          - { left: male, right: pessimē }
+        distractors: [ācrissimē, miserissimē]
+        explanation: "Die Höchststufe des Adjektivs mit -ē: ācerrimus → ācerrimē, miserrimus → miserrimē, fēlīcissimus → fēlīcissimē. male steigert unregelmäßig."
+      - type: multiple-choice
+        id: komp-adv-alle
+        text: "Was kann longius sein? Kreuze alle Möglichkeiten an."
+        options:
+          - text: Vergleichsstufe des Adjektivs, Nominativ Singular neutrum
+            correct: true
+            info: "Ja: wie altius."
+          - text: Adverb in der Vergleichsstufe (Komparativ)
+            correct: true
+            info: "Ja: Das Adverb hat dieselbe Form wie das Neutrum."
+          - text: Vergleichsstufe des Adjektivs, Nominativ Singular maskulin
+            correct: false
+            info: "Nein: Maskulin heißt es longior."
+          - text: Vergleichsstufe des Adjektivs, Akkusativ Singular neutrum
+            correct: true
+            info: "Ja: Beim Neutrum sind Nominativ und Akkusativ gleich."
+        explanation: "longius ist Adjektiv (Nom., Akk. oder Vok. Sg. neutrum) oder Adverb. Der Satz entscheidet."
+      - type: language-task
+        id: komp-adv-waehlen
+        task: Adjektiv oder Adverb? Wähle die passende Form.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - cue: "Der Bote läuft schneller."
+            target: "Nūntius [celerius] currit."
+            distractors: [[celerior, celerrimus]]
+            mistakes:
+              - { answer: celerior, message: "celerior gehört zu einem Nomen. Hier steht, wie er läuft: Adverb." }
+          - cue: "ein schnellerer Bote (Nominativ)"
+            target: "nūntius [celerior]"
+            distractors: [[celerius, celerrimē]]
+            mistakes:
+              - { answer: celerius, message: "Hier gehört das Wort zu nūntius (m.): Adjektiv auf -ior." }
+          - cue: "Die Sklavin arbeitet am besten."
+            target: "Serva [optimē] labōrat."
+            distractors: [[optima, melius]]
+            mistakes:
+              - { answer: optima, message: "optima gehört zu einem Nomen. Wie sie arbeitet, sagt das Adverb." }
+        hint: "Gehört das Wort zu einem Nomen, oder sagt es, wie etwas geschieht?"
+        explanation: "Nūntius celerius currit (Adverb), nūntius celerior (Adjektiv), Serva optimē labōrat (Adverb)."
+      - type: language-task
+        id: komp-adv-bilden
+        task: "Bilde das Adverb. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: write
+        form: { accents: ok }
+        items:
+          - cue: "fortiter (fortis, forte) · Höchststufe (Superlativ)"
+            target: fortissimē
+            mistakes:
+              - answer: fortissimus
+                message: "fortissimus ist das Adjektiv. Das Adverb tauscht -us gegen -ē."
+          - cue: "ācriter (ācer, ācris, ācre) · Vergleichsstufe (Komparativ)"
+            target: ācrius
+            mistakes:
+              - answer: acrior
+                message: "ācrior ist das Adjektiv (m., f.). Das Adverb hat die Form des Neutrums auf -ius."
+          - cue: "facile (facilis, facile) · Höchststufe (Superlativ)"
+            target: facillimē
+            mistakes:
+              - answer: facilissime
+                message: "facilis gehört zu den sechs auf -limus: facillimus, als Adverb facillimē."
+          - cue: "bene · Vergleichsstufe (Komparativ)"
+            target: melius
+            mistakes:
+              - answer: melior
+                message: "melior ist das Adjektiv (m., f.). Das Adverb heißt wie das Neutrum: melius."
+        hint: "Vergleichsstufe: wie das Neutrum auf -ius. Höchststufe: Adjektiv auf -us, dann -ē statt -us."
+        explanation: "fortissimē, ācrius, facillimē, melius."
+      - type: multiple-choice
+        id: komp-adv-uebersetzen
+        text: "Nūntius celerrimē currit. Wie kannst du celerrimē ohne Zusammenhang übersetzen? Kreuze alle passenden an."
+        options:
+          - text: am schnellsten
+            correct: true
+            info: "Ja: wenn er mit anderen Läufern verglichen wird."
+          - text: schneller
+            correct: false
+            info: "Nein: „schneller“ heißt celerius."
+          - text: sehr schnell
+            correct: true
+            info: "Ja: wenn kein Vergleich gemeint ist."
+        explanation: "Ohne Zusammenhang passen „am schnellsten“ und „sehr schnell“."
+      - type: true-false
+        id: komp-adv-donum
+        text: "In dōnum pulchrius (ein schöneres Geschenk) ist pulchrius ein Adverb."
+        answer: false
+        hint: Gehört pulchrius hier zu einem Nomen?
+        explanation: "Die Aussage stimmt nicht: pulchrius gehört zu dōnum (n.). Es ist das Adjektiv, Neutrum Singular."
+  - type: section
+    id: rueckblick
+    title: Der Rundgang ist zu Ende
+    blocks:
+      - type: text
+        text: >-
+          Geschafft! Am Relief heißt *celerius* „schneller“: Der eine Läufer läuft schneller als der andere. Du kannst
+          jetzt Nomen in fünf Fächern bilden und bestimmen, Adjektive und Adverbien bilden und beide steigern.
