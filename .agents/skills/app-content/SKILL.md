@@ -101,7 +101,7 @@ Antwort nennt die Regel. Übungswörter einer Seite ≠ Erklärwörter derselben
 
 - Formentabelle: `language-task`, `mode: table`, `languages: { source: de, target: la }`, `form: { accents: ok }`,
   eine Tabelle Singular oder Plural, Spalten [Fall, Form]. Beispiel `a-deklination.yaml`, `a-dekl-tabelle`.
-- Form bilden: `language-task` `mode: write` mit `cue` („īnsula · Akk. Pl.“), `form: { accents: ok }`, je Item 1–3
+- Form bilden: `language-task` `mode: write` mit `cue` samt Lernangabe („īnsula, īnsulae · Akkusativ Plural“; Regel 96); die Lernangabe darf die Lösung nicht schon enthalten (kein „puer, puerī · Genitiv Singular“), `form: { accents: ok }`, je Item 1–3
   `mistakes` (Endung aus dem falschen Fach, falscher Fall). Beispiel `a-dekl-bilden`.
 - Form wählen: `language-task` `mode: choice` mit `distractors` (KNG-Lücken auf der Adjektivseite).
 - Alle Möglichkeiten: `multiple-choice` „Kreuze alle Möglichkeiten an“; jede Option mit `info`, das die Regel nennt;
@@ -215,3 +215,5 @@ Wortliste (Bedeutung, Lernangabe) — Erklärwörter (E) und Übungswörter (Ü)
 - Regeln mit Bedingungen vollständig: Mischstamm „zwei Konsonanten“ nur, wenn der Genitiv eine Silbe mehr hat
   (sonst patrium); keine „alle“ bei Ausnahmen (celer: celerum) (Fund Fachprüfung).
 - Aufgaben mit KNG nicht so wählen, dass gleiche Endungen die Lösung verraten (duae puellae) (Fund Fachprüfung).
+- Aufgaben der Selbsteinschätzung sind ohne Wortblock, Glossen und Übersetzung der Seite lösbar: Schreibaufgaben
+  nennen die Lernangabe im `cue` (Regel 96 des Auftraggebers, Inkrement 9-10).

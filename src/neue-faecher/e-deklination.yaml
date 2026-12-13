@@ -223,22 +223,22 @@ blocks:
         mode: write
         form: { accents: ok }
         items:
-          - cue: "rēs · Genitiv Plural"
+          - cue: "rēs, reī · Genitiv Plural"
             target: rērum
             mistakes:
               - answer: rorum
                 message: "-ōrum gehört ins o-Fach. Im e-Fach endet der Genitiv Plural auf -ērum."
-          - cue: "spēs · Akkusativ Singular"
+          - cue: "spēs, speī · Akkusativ Singular"
             target: spem
             mistakes:
               - answer: spes
                 message: "spēs ist der Nominativ. Der Akkusativ Singular endet auf -em."
-          - cue: "faciēs · Ablativ Singular"
+          - cue: "faciēs, faciēī · Ablativ Singular"
             target: faciē
             mistakes:
               - answer: faciei
                 message: "-ēī ist Genitiv oder Dativ. Der Ablativ Singular endet auf -ē."
-          - cue: "rēs · Dativ Plural"
+          - cue: "rēs, reī · Dativ Plural"
             target: rēbus
             mistakes:
               - answer: reibus

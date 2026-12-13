@@ -217,17 +217,17 @@ blocks:
         mode: write
         form: { accents: ok }
         items:
-          - cue: "vōx + celer · Ablativ Singular"
+          - cue: "vōx, vōcis + celer, celeris, celere · Ablativ Singular"
             target: vōce celerī
             mistakes:
               - answer: voce celere
                 message: "Das Nomen hat den Ablativ auf -e, das Adjektiv der 3. Deklination auf -ī: celerī."
-          - cue: "corpus + ingēns · Nominativ Plural"
+          - cue: "corpus, corporis + ingēns, ingentis · Nominativ Plural"
             target: corpora ingentia
             mistakes:
               - answer: corpora ingentes
                 message: "corpus ist neutrum: Das Adjektiv braucht den Neutrum-Plural auf -ia."
-          - cue: "mīles + trīstis · Genitiv Plural"
+          - cue: "mīles, mīlitis + trīstis, trīste · Genitiv Plural"
             target: mīlitum trīstium
             mistakes:
               - answer: militium tristium

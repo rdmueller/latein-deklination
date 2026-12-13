@@ -209,36 +209,36 @@ blocks:
         mode: write
         form: { accents: ok }
         items:
-          - cue: "via · Akkusativ Singular"
+          - cue: "via, viae · Akkusativ Singular"
             target: viam
             mistakes:
               - answer: viās
                 message: "-ās ist Akkusativ Plural. Im Singular endet der Akkusativ auf -am."
               - answer: via
                 message: "via ist der Nominativ. Für den Akkusativ (Wen?) brauchst du die Endung -am."
-          - cue: "silva · Dativ Plural"
+          - cue: "silva, silvae · Dativ Plural"
             target: silvīs
             mistakes:
               - answer: silvae
                 message: "silvae ist Genitiv oder Dativ Singular oder Nominativ oder Vokativ Plural. Der Dativ Plural im a-Fach endet auf -īs."
               - answer: silvās
                 message: "silvās ist Akkusativ Plural. Der Dativ Plural im a-Fach endet auf -īs."
-          - cue: "nauta · Dativ Singular"
-            target: nautae
+          - cue: "nauta, nautae · Akkusativ Plural"
+            target: nautās
             mistakes:
-              - answer: nautō
-                message: "nauta ist maskulin, steht aber im a-Fach. Das Fach bestimmt die Endung: Dativ Singular -ae."
-              - answer: nautīs
-                message: "-īs ist Dativ Plural. Im Singular endet der Dativ im a-Fach auf -ae."
-          - cue: "agricola · Nominativ Plural"
-            target: agricolae
+              - answer: nautos
+                message: "nauta ist maskulin, steht aber im a-Fach. Das Fach bestimmt die Endung: Akkusativ Plural -ās."
+              - answer: nautam
+                message: "-am ist Akkusativ Singular. Im Plural endet der Akkusativ im a-Fach auf -ās."
+          - cue: "agricola, agricolae · Genitiv Plural"
+            target: agricolārum
             mistakes:
-              - answer: agricolī
-                message: "agricola ist maskulin, steht aber im a-Fach. Nominativ Plural dort: -ae."
-              - answer: agricolās
-                message: "-ās ist Akkusativ Plural. Der Nominativ Plural (Wer?) endet im a-Fach auf -ae."
+              - answer: agricolorum
+                message: "agricola ist maskulin, steht aber im a-Fach. Genitiv Plural dort: -ārum."
+              - answer: agricolum
+                message: "-um ist der Genitiv Plural des 3. Fachs. Im a-Fach endet er auf -ārum."
         hint: "Nimm den Stamm aus dem Genitiv (ohne -ae) und hänge die Endung aus dem a-Fach an."
-        explanation: "viam, silvīs, nautae, agricolae: Auch maskuline Wörter nehmen die Endungen des a-Fachs."
+        explanation: "viam, silvīs, nautās, agricolārum: Auch maskuline Wörter nehmen die Endungen des a-Fachs."
       - type: true-false
         id: a-dekl-genus
         text: "agricola ist maskulin. Darum bekommt er eine andere Endung als puella: Genitiv Plural agricolōrum."

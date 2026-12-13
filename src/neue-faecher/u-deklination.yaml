@@ -225,28 +225,28 @@ blocks:
         mode: write
         form: { accents: ok }
         items:
-          - cue: "adventus · Dativ Singular"
+          - cue: "adventus, adventūs · Dativ Singular"
             target: adventuī
             mistakes:
               - answer: advento
                 message: "-ō ist der Dativ im o-Fach. adventus, adventūs steht im u-Fach: Dativ -uī."
-          - cue: "cursus · Genitiv Plural"
+          - cue: "cursus, cursūs · Genitiv Plural"
             target: cursuum
             mistakes:
               - answer: cursorum
                 message: "-ōrum gehört ins o-Fach. Im u-Fach endet der Genitiv Plural auf -uum."
-          - cue: "genū · Nominativ Plural"
+          - cue: "genū, genūs · Nominativ Plural"
             target: genua
             mistakes:
               - answer: genus
                 message: "genū ist neutrum: Nominativ Plural auf -a."
-          - cue: "manus · Akkusativ Plural"
-            target: manūs
+          - cue: "manus, manūs · Dativ Plural"
+            target: manibus
             mistakes:
-              - answer: manos
-                message: "-ōs gehört ins o-Fach. manus, manūs steht im u-Fach: Akkusativ Plural -ūs."
+              - answer: manis
+                message: "-īs gehört ins a- und o-Fach. manus, manūs steht im u-Fach: Dativ Plural -ibus."
         hint: "Nimm den Stamm (Genitiv ohne -ūs) und hänge die Endung aus dem u-Fach an."
-        explanation: "adventuī, cursuum, genua, manūs."
+        explanation: "adventuī, cursuum, genua, manibus."
       - type: language-task
         id: u-dekl-kng
         task: Wähle die Form des Adjektivs, die in Kasus, Numerus und Genus zum Nomen passt.

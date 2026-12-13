@@ -231,28 +231,28 @@ blocks:
         mode: write
         form: { accents: ok }
         items:
-          - cue: "amīcus · Vokativ Singular"
+          - cue: "amīcus, amīcī · Vokativ Singular"
             target: amīce
             mistakes:
               - answer: amīcus
                 message: "Das ist der Nominativ. In der Anrede wird -us zu -e."
-          - cue: "puer · Genitiv Singular"
-            target: puerī
+          - cue: "puer, puerī · Akkusativ Plural"
+            target: puerōs
             mistakes:
-              - answer: purī
-                message: "puer behält sein e: Der Genitiv im Wörterbuch heißt puerī."
-          - cue: "magister · Akkusativ Singular"
+              - answer: puros
+                message: "puer behält sein e: Der Genitiv heißt puerī, der Stamm also puer-."
+          - cue: "magister, magistrī · Akkusativ Singular"
             target: magistrum
             mistakes:
               - answer: magisterum
                 message: "magister verliert das e, wie der Genitiv magistrī zeigt. Hänge -um an magistr- an."
-          - cue: "oppidum · Akkusativ Plural"
+          - cue: "oppidum, oppidī · Akkusativ Plural"
             target: oppida
             mistakes:
               - answer: oppidōs
                 message: "oppidum ist neutrum: Der Akkusativ ist gleich dem Nominativ, im Plural auf -a."
         hint: "Nimm den Stamm aus dem Genitiv (ohne -ī) und hänge die Endung an."
-        explanation: "amīce, puerī, magistrum, oppida."
+        explanation: "amīce, puerōs, magistrum, oppida."
       - type: true-false
         id: o-dekl-genus
         text: "fāgus (Buche) endet auf -us. Also ist fāgus maskulin."

@@ -38,6 +38,7 @@ Lernende der Stufe 9-10 bilden und erkennen Komparativ und Superlativ der Adjekt
 - Ablativ des Vergleichs nur ein Satz mit Link auf latein-faelle (creator).
 - Selbsteinschätzung nach Regel 96: ohne Wortblock und Glossen der Seite lösbar; Kapitel 1–3 prüfe ich darauf mit (creator: „Prüfe deine Selbsteinschätzung darauf“).
 - Katalog: grades [6, 7, 8, 9, 10] (creator).
+- Kein `scope`: kein `open-task`, kein Material des creators (wie Kapitel 1–3).
 
 ## Notes
 
@@ -175,17 +176,17 @@ Wer die Selbsteinschätzung macht, hat den Wortblock nicht vor sich. Diese Schre
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Scheibe 0, Regel 96: Lernangabe in die cue der acht Schreibaufgaben a-, o-, dritte-, adj-, u-, e-, i-, adj3-bilden (Kapitel 1–3). Selbst, kein Sub-Agent. Check, Commit.
+- [x] Scheibe 0, Regel 96: Lernangabe in die cue der acht Schreibaufgaben a-, o-, dritte-, adj-, u-, e-, i-, adj3-bilden (Kapitel 1–3). Selbst, kein Sub-Agent. Check, Commit.
 - [ ] Scheibe 1 (Musterseite), komparation-adjektive: Kapitel steigern-und-vergleichen anlegen, Seite komparation-adjektive mit Regal (altior in k-mf/k-n), Treppe-Bild, Schild altior, Übungen. Selbst, kein Sub-Agent (teilt Regal, app.yaml, chapter.yaml). Check, Commit.
 - [ ] Scheibe 2, komparation-adjektive: Seite unregelmaessige-steigerung (bonus … multus, plūs). Selbst, kein Sub-Agent. Check, Commit.
 - [ ] Scheibe 3, komparation-adverbien: Seite komparation-adverbien (-ius, -issimē, -errimē, facillimē, Unregelmäßige). Selbst, kein Sub-Agent. Check, Commit.

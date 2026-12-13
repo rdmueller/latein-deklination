@@ -200,28 +200,28 @@ blocks:
         mode: write
         form: { accents: ok }
         items:
-          - cue: "silva + magnus · Ablativ Plural"
+          - cue: "silva, silvae + magnus, magna, magnum · Ablativ Plural"
             target: silvīs magnīs
             mistakes:
               - answer: silvīs magnōs
                 message: "-ōs ist Akkusativ Plural. Für den Ablativ Plural brauchst du -īs."
-          - cue: "vōx + laetus · Akkusativ Singular"
+          - cue: "vōx, vōcis + laetus, laeta, laetum · Akkusativ Singular"
             target: vōcem laetam
             mistakes:
               - answer: vōcem laetem
                 message: "vōx ist feminin. Das Adjektiv nimmt die Endungen des a-Fachs: Akkusativ -am."
-          - cue: "puer + pulcher · Nominativ Plural"
-            target: puerī pulchrī
+          - cue: "puer, puerī + pulcher, pulchra, pulchrum · Akkusativ Plural"
+            target: puerōs pulchrōs
             mistakes:
-              - answer: puerī pulcherī
-                message: "pulcher verliert das e, wie pulchra zeigt: pulchrī."
-          - cue: "fēmina + miser · Genitiv Singular"
-            target: fēminae miserae
+              - answer: pueros pulcheros
+                message: "pulcher verliert das e, wie pulchra zeigt: Stamm pulchr-."
+          - cue: "fēmina, fēminae + miser, misera, miserum · Dativ Plural"
+            target: fēminīs miserīs
             mistakes:
-              - answer: fēminae misrae
-                message: "miser behält das e, wie misera zeigt: miserae."
+              - answer: feminis misris
+                message: "miser behält das e, wie misera zeigt: Stamm miser-."
         hint: "Erst das Geschlecht des Nomens, dann die Endung aus dem passenden Fach an den Stamm des Adjektivs."
-        explanation: "silvīs magnīs, vōcem laetam, puerī pulchrī, fēminae miserae."
+        explanation: "silvīs magnīs, vōcem laetam, puerōs pulchrōs, fēminīs miserīs."
       - type: true-false
         id: adj-endung
         text: Nomen und Adjektiv, die zusammengehören, haben immer dieselbe Endung.

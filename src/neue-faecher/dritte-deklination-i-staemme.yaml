@@ -223,24 +223,24 @@ blocks:
         mode: write
         form: { accents: ok }
         items:
-          - cue: "mōns · Genitiv Plural"
+          - cue: "mōns, montis · Genitiv Plural"
             target: montium
             mistakes:
               - answer: montum
                 message: "Der Stamm mont- endet auf zwei Konsonanten: Genitiv Plural -ium."
               - answer: monsium
                 message: "Nimm den Stamm aus dem Genitiv montis: mont-."
-          - cue: "nox · Akkusativ Singular"
+          - cue: "nox, noctis · Akkusativ Singular"
             target: noctem
             mistakes:
               - answer: noxem
                 message: "Der Stamm kommt aus dem Genitiv noctis: noct-."
-          - cue: "ars · Ablativ Singular"
+          - cue: "ars, artis · Ablativ Singular"
             target: arte
             mistakes:
               - answer: arti
                 message: "ars ist kein Neutrum auf -e, -al, -ar: Ablativ arte."
-          - cue: "hostis · Genitiv Plural"
+          - cue: "hostis, hostis · Genitiv Plural"
             target: hostium
             mistakes:
               - answer: hostum
