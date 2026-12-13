@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img">
+  <title>Ein Modell eines Hafens mit einem Schiff, darunter zwei Schilder: portus und portūs</title>
+  <rect width="640" height="360" fill="#f4efe6"/>
+  <rect x="170" y="20" width="300" height="150" fill="#dfe9ee" stroke="#5a4632" stroke-width="4"/><path d="M180 140 q20 -10 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#3f6e8c" stroke-width="4"/><path d="M260 120 h120 l-20 20 h-80 z" fill="#b5543c" stroke="#5a4632" stroke-width="2"/><line x1="320" y1="120" x2="320" y2="50" stroke="#5a4632" stroke-width="4"/><path d="M322 55 l40 50 h-40 z" fill="#f4efe6" stroke="#5a4632" stroke-width="2"/>
+  <rect x="80" y="200" width="230" height="70" rx="6" fill="#c9a24a" stroke="#5a4632" stroke-width="3"/><text x="195" y="247" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#2b2117">portus</text><rect x="330" y="200" width="230" height="70" rx="6" fill="#c9a24a" stroke="#5a4632" stroke-width="3"/><text x="445" y="247" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#2b2117">portūs</text>
+</svg>
