@@ -17,6 +17,7 @@ blocks:
         alt: Ein Steinrelief mit einem Mann und einem Weinstock, darunter ein Schild mit den Wörtern agricola bonus.
         caption: Das Schild am Relief.
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: single-choice
         id: adj-einstieg
@@ -237,6 +238,7 @@ blocks:
         alt: "Ein Regal mit vier Fächern: a-Fach mit puella, o-Fach mit dominus und dōnum, 3. Fach mit rēx und nōmen. Das vierte Fach ist grau beschriftet mit u-Fach, e-Fach und i-Stämme."
         caption: "Schwarz: deine drei vollen Fächer mit ihren Musterwörtern und den Endungen im Nominativ und Genitiv. Grau: Fächer, die später dazukommen. Unten: die Lernangabe, mit der du jedes Nomen lernst."
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: text
         text: >-

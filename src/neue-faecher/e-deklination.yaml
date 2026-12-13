@@ -17,6 +17,7 @@ blocks:
         alt: Ein römischer Kalenderstein mit Löchern für die Tage, darunter ein Schild mit dem Wort diēs.
         caption: Das Schild am Kalenderstein.
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: single-choice
         id: e-dekl-einstieg

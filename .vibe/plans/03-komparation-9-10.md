@@ -38,6 +38,7 @@ Lernende der Stufe 9-10 bilden und erkennen Komparativ und Superlativ der Adjekt
 - Ablativ des Vergleichs nur ein Satz mit Link auf latein-faelle (creator).
 - Selbsteinschätzung nach Regel 96: ohne Wortblock und Glossen der Seite lösbar; Kapitel 1–3 prüfe ich darauf mit (creator: „Prüfe deine Selbsteinschätzung darauf“).
 - Katalog: grades [6, 7, 8, 9, 10] (creator).
+- Bilder unter CC BY 4.0 bekommen `author: Ralf D. Müller` (Name aus dem Katalog-Eintrag), weil der Build seit tooling 0.26 den Namen verlangt; gilt für alle 15 Bilder (guess).
 - Kein `scope`: kein `open-task`, kein Material des creators (wie Kapitel 1–3).
 
 ## Notes
@@ -187,7 +188,7 @@ Wer die Selbsteinschätzung macht, hat den Wortblock nicht vor sich. Diese Schre
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Scheibe 0, Regel 96: Lernangabe in die cue der acht Schreibaufgaben a-, o-, dritte-, adj-, u-, e-, i-, adj3-bilden (Kapitel 1–3). Selbst, kein Sub-Agent. Check, Commit.
-- [ ] Scheibe 1 (Musterseite), komparation-adjektive: Kapitel steigern-und-vergleichen anlegen, Seite komparation-adjektive mit Regal (altior in k-mf/k-n), Treppe-Bild, Schild altior, Übungen. Selbst, kein Sub-Agent (teilt Regal, app.yaml, chapter.yaml). Check, Commit.
+- [x] Scheibe 1 (Musterseite), komparation-adjektive: Kapitel steigern-und-vergleichen anlegen, Seite komparation-adjektive mit Regal (altior in k-mf/k-n), Treppe-Bild, Schild altior, Übungen. Selbst, kein Sub-Agent (teilt Regal, app.yaml, chapter.yaml). Check, Commit.
 - [ ] Scheibe 2, komparation-adjektive: Seite unregelmaessige-steigerung (bonus … multus, plūs). Selbst, kein Sub-Agent. Check, Commit.
 - [ ] Scheibe 3, komparation-adverbien: Seite komparation-adverbien (-ius, -issimē, -errimē, facillimē, Unregelmäßige). Selbst, kein Sub-Agent. Check, Commit.
 - [ ] Scheibe 4: Selbsteinschätzung Kapitel 4 nach Regel 96, Rückblick des Kapitels. Selbst. Check, Commit.

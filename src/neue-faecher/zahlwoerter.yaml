@@ -18,6 +18,7 @@ blocks:
         alt: Ein Rechenbrett mit Kugeln auf drei Stangen, darunter ein Schild mit dem Wort trēs.
         caption: Das Schild am Rechenbrett.
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: single-choice
         id: zahl-einstieg
@@ -47,6 +48,7 @@ blocks:
         alt: "Zahlenstrahl von 1 bis 10. Darunter eingerahmt: 1 ūnus, 2 duo, 3 trēs. Grau daneben: 4 quattuor, 5 quīnque, 6 sex, 7 septem, 8 octō, 9 novem, 10 decem."
         caption: "Eingerahmt: wird dekliniert. Grau: bleibt immer gleich."
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: table
         caption: "ūnus (eins): wie bonus, aber Genitiv ūnīus und Dativ ūnī"

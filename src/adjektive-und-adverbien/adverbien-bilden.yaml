@@ -17,6 +17,7 @@ blocks:
         alt: Ein Relief mit einem Rennwagen und einem Pferd, darunter ein Schild mit dem Wort celeriter.
         caption: Das Schild am Relief.
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: single-choice
         id: adv-einstieg
@@ -183,16 +184,16 @@ blocks:
         explanation: "Die Aussage stimmt nicht: Ein Adverb hat nur eine Form und gehört zu keinem Nomen."
   - type: section
     id: rueckblick
-    title: Der Rundgang ist zu Ende
+    title: Das Kapitel ist geschafft
     blocks:
       - type: figure
         image: images/regal-kapitel-3.svg
         alt: "Ein Regal mit fünf Fächern: a-Fach, o-Fach, 3. Fach mit i-Stämmen, u-Fach und e-Fach, darunter die Adverb-Endungen -ē, -iter und -er."
         caption: "Dein Regal nach drei Kapiteln: fünf Fächer mit ihren Musterwörtern. Unten die Endungen, mit denen du Adverbien baust."
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: text
         text: >-
           Geschafft! Am Wagenrennen weißt du jetzt: *celeriter* sagt, wie der Wagen fährt. Dein Regal hat fünf Fächer,
-          und du kannst Adjektive der a-/o- und der 3. Deklination und Adverbien bilden. Als Nächstes könnten die Steigerungsformen kommen:
-          schneller, am schnellsten.
+          und du kannst Adjektive der a-/o- und der 3. Deklination und Adverbien bilden. Im nächsten Kapitel geht es unter das Dach des Museums, zu den Steigerungsformen: schneller, am schnellsten.

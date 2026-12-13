@@ -17,6 +17,7 @@ blocks:
         alt: Ein Modell eines Hafens mit einem Schiff, darunter zwei Schilder mit den Wörtern portus und portūs.
         caption: Die beiden Schilder am Hafenmodell.
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: single-choice
         id: u-dekl-einstieg

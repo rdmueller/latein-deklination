@@ -16,6 +16,7 @@ blocks:
         alt: Ein Siegerkranz aus Lorbeer, darunter ein Schild mit den Wörtern mīles fortis.
         caption: Das Schild am Siegerkranz.
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: single-choice
         id: adj3-einstieg

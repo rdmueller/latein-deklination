@@ -16,6 +16,7 @@ blocks:
         alt: Ein Mosaik aus bunten Steinchen, darunter ein Messingschild mit dem Wort puellae.
         caption: Das Schild unter dem Mosaik.
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: single-choice
         id: a-dekl-einstieg

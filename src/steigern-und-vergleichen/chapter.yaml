@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Steigern und vergleichen
+summary: Adjektive und Adverbien steigern, auch die unregelmäßigen wie bonus, melior, optimus.
+pages: [komparation-adjektive]

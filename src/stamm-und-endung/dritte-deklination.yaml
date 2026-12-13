@@ -17,6 +17,7 @@ blocks:
         alt: Eine Statue mit Krone, darunter zwei Schilder mit den Wörtern rēx und rēgis.
         caption: Die beiden Schilder an der Statue.
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: single-choice
         id: dritte-einstieg

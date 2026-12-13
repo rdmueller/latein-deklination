@@ -17,6 +17,7 @@ blocks:
         alt: Ein Stadtmodell mit Häusern und einem Tempel, darunter zwei Schilder mit den Wörtern urbs und urbium.
         caption: Die beiden Schilder am Stadtmodell.
         source: eigene Zeichnung
+        author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: single-choice
         id: i-einstieg
