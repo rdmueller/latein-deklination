@@ -2,3 +2,14 @@
 title: Steigern und vergleichen
 summary: Adjektive und Adverbien steigern, auch die unregelmäßigen wie bonus, melior, optimus.
 pages: [komparation-adjektive, unregelmaessige-steigerung, komparation-adverbien]
+selfAssessment:
+  pages:
+    - exercises:
+        - /steigern-und-vergleichen/komparation-adjektive/#komp-superlativ
+        - /steigern-und-vergleichen/komparation-adjektive/#komp-bilden
+    - exercises:
+        - /steigern-und-vergleichen/unregelmaessige-steigerung/#unreg-zuordnen
+        - /steigern-und-vergleichen/unregelmaessige-steigerung/#unreg-bilden
+    - exercises:
+        - /steigern-und-vergleichen/komparation-adverbien/#komp-adv-waehlen
+        - /steigern-und-vergleichen/komparation-adverbien/#komp-adv-bilden
